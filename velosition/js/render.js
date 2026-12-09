@@ -12,7 +12,10 @@ export const CAPTION_POSITIONS = ["b", "br", "bo", "t", "r", "l", "rt"];
 const MAX_WRAP = 1240; // doit correspondre à --wrap
 
 /* chemins des deux tailles d'une image (voir scripts/optimize-images.mjs) */
-export const imageSet = base => ({ small: `${base}-1000.webp`, large: `${base}-2400.webp` });
+/* IMG_V : à changer quand on remplace une image par une autre du même nom,
+   pour que les navigateurs ne gardent pas l'ancienne en cache */
+export const IMG_V = "2026-12-09";
+export const imageSet = base => ({ small: `${base}-1000.webp?v=${IMG_V}`, large: `${base}-2400.webp?v=${IMG_V}` });
 
 /* images d'une œuvre : une seule, ou une série (2 ou 3 images, en ligne ou empilées) */
 export const mediaItems = work => work.series?.items ?? [{ image: work.image, ratio: work.ratio, alt: work.alt }];
