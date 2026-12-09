@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Outil interne : ne pas indexer. Pour le retirer du site en ligne, voir le README (« Outil Agencer »). -->
+  <meta name="robots" content="noindex, nofollow">
+  <title>Agencer – Vélo'sition</title>
+  <!-- toutes les adresses relatives partent de la racine de l'expo -->
+  <base href="../">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* ============ OUTIL « AGENCER » ============ */
+    :root { --panel: 320px; --tool: #141c44; --tool-ink: #fbf7f0; --sel: #ff65e7; }
+    body { background: var(--c-navy); padding-top: 3.4rem; padding-right: var(--panel); }
+    .tb {
+      position: fixed; inset: 0 0 auto; z-index: 60; height: 3.4rem; display: flex; align-items: center; gap: .6rem;
+      padding: 0 1rem; background: var(--tool); color: var(--tool-ink); font-size: .85rem;
+    }
+    .tb h1 { font-size: 1rem; font-weight: 800; margin-right: auto; }
+    .tb .status { opacity: .75; margin-right: .6rem; }
+    .btn {
+      display: inline-flex; align-items: center; gap: .3rem; border: 2px solid currentColor; border-radius: 999px;
+      padding: .3rem .85rem; font-weight: 700; font-size: .8rem; min-height: 34px;
+    }
+    .btn:hover { background: var(--tool-ink); color: var(--tool); }
+    .panel {
+      position: fixed; top: 3.4rem; right: 0; bottom: 0; width: var(--panel); z-index: 60; overflow: auto;
+      background: var(--paper); color: var(--tool); padding: 1rem 1.1rem 2rem; font-size: .85rem;
+      border-left: 2px solid var(--tool);
+    }
+    .panel h2 { font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; margin: 1.2rem 0 .5rem; }
+    .panel h2:first-child { margin-top: 0; }
+    .panel label { display: grid; grid-template-columns: 6.2rem 1fr 3rem; align-items: center; gap: .5rem; margin: .35rem 0; }
+    .panel label.row { grid-template-columns: 6.2rem 1fr; }
+    .panel input[type="range"] { width: 100%; accent-color: var(--tool); }
+    .panel input[type="number"] { width: 100%; padding: .15rem .3rem; border: 1px solid #aaa; border-radius: 4px; font: inherit; }
+    .panel select { width: 100%; padding: .2rem; font: inherit; }
+    .panel output { font-variant-numeric: tabular-nums; text-align: right; }
+    .panel .btns { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .5rem; }
+    .panel .btn { border-color: var(--tool); }
+    .panel .btn:hover { background: var(--tool); color: var(--tool-ink); }
+    .panel .work { border-top: 1px solid #ddd; padding-top: .5rem; margin-top: .5rem; }
+    .panel .hint { color: #555; line-height: 1.45; }
+    .panel .warn { color: #a3001b; font-weight: 700; }
+
+    /* blocs éditables */
+    .blk { outline: 1px dashed color-mix(in srgb, var(--ink) 35%, transparent); outline-offset: 4px; cursor: grab; }
+    .blk.sel { outline: 3px solid var(--sel); }
+    .blk.dragging { cursor: grabbing; }
+    .frame { cursor: inherit; }
+    .h { position: absolute; z-index: 10; background: var(--sel); border-radius: 999px; touch-action: none; }
+    .h-w { top: 50%; right: -14px; width: 10px; height: 54px; transform: translateY(-50%); cursor: ew-resize; }
+    .h-g { left: 50%; top: -14px; height: 10px; width: 54px; transform: translateX(-50%); cursor: ns-resize; }
+    .gap-tag {
+      position: absolute; z-index: 10; left: 0; bottom: 100%; margin-bottom: .4rem; padding: .05rem .45rem; border-radius: 4px;
+      background: var(--sel); color: var(--tool); font: 700 .7rem var(--font); pointer-events: none;
+    }
+    .blk:not(.sel) .h, .blk:not(.sel) .gap-tag { display: none; }
+    .zone-tag {
+      position: absolute; top: .6rem; left: .6rem; padding: .1rem .5rem; border-radius: 4px;
+      background: rgba(255, 255, 255, .7); color: var(--c-navy); font: 700 .7rem var(--font); letter-spacing: .08em;
+    }
+    @media (max-width: 900px) { :root { --panel: 0px; } .panel { position: static; width: auto; } body { padding-right: 0; } }
+  </style>
+</head>
+<body>
+  <div class="tb">
+    <h1>Agencer · Vélo'sition</h1>
+    <span class="status" id="status" aria-live="polite"></span>
+    <button class="btn" type="button" id="export">Exporter</button>
+    <label class="btn" for="import">Importer<input type="file" id="import" accept="application/json,.json" hidden></label>
+    <button class="btn" type="button" id="reset">Réinitialiser</button>
+    <a class="btn" href="./" target="_blank" rel="noopener">Voir la page</a>
+  </div>
+
+  <aside class="panel" id="panel" aria-label="Réglages du bloc"></aside>
+
+  <main class="flow" id="route"></main>
+
+  <script type="module">
+    import { renderRoute, CAPTION_POSITIONS, mobileWidth } from "./js/render.js";
+
+    const STORE = "velosition-layout-draft";
+    const CAPTIONS = { b: "dessous", br: "dessous à droite", bo: "dessous décalé", t: "dessus", r: "à droite", l: "à gauche", rt: "à droite en haut" };
+    const COLORS = ["rose", "lilac", "sky", "cobalt", "blush", "flyer", "navy"];
+    const $ = s => document.querySelector(s);
+    const route = $("#route"), panel = $("#panel"), status = $("#status");
+
+    const [works, quotes, original] = await Promise.all(
+      ["works", "quotes", "layout"].map(f => fetch(`data/${f}.json`, { cache: "no-store" }).then(r => r.json()))
+    );
+    let layout = structuredClone(original);
+    let selected = 0;
+
+    // brouillon enregistré dans ce navigateur
+    try {
+      const draft = JSON.parse(localStorage.getItem(STORE));
+      if (draft?.zones) { layout = draft; status.textContent = "Brouillon local rechargé"; }
+    } catch { /* brouillon illisible : on part du fichier */ }
+
+    /* liste à plat des blocs : [{ z, i, block }] */
+    const flat = () => layout.zones.flatMap((zone, z) => zone.blocks.map((block, i) => ({ z, i, block })));
+
+    function save(msg = "Enregistré dans ce navigateur") {
+      try { localStorage.setItem(STORE, JSON.stringify(layout)); } catch { /* stockage plein ou bloqué */ }
+      status.textContent = msg;
+    }
+
+    /* ===== Affichage ===== */
+    function draw() {
+      renderRoute(route, { works, quotes, layout }, { lang: "fr", editable: true });
+      route.querySelectorAll(".zone").forEach(z => {
+        const tag = document.createElement("span");
+        tag.className = "zone-tag";
+        tag.textContent = `Bloc de couleur ${+z.dataset.z + 1} · ${z.dataset.zone}`;
+        z.prepend(tag);
+      });
+      route.querySelectorAll(".blk").forEach(el => {
+        el.insertAdjacentHTML("beforeend", `<span class="h h-w" data-h="w" title="Largeur"></span><span class="h h-g" data-h="g" title="Espace au-dessus"></span><span class="gap-tag"></span>`);
+        el.querySelectorAll("button").forEach(b => { b.tabIndex = -1; });
+      });
+      select(selected);
+    }
+
+    function select(index) {
+      const list = flat();
+      selected = Math.max(0, Math.min(index, list.length - 1));
+      route.querySelectorAll(".blk").forEach(el => el.classList.toggle("sel", +el.dataset.b === selected));
+      const el = route.querySelector(`.blk[data-b="${selected}"]`);
+      if (el) el.querySelector(".gap-tag").textContent = `↕ ${list[selected].block.gap} rem`;
+      drawPanel();
+    }
+
+    /* ===== Panneau de réglages ===== */
+    function slider(key, label, min, max, step, value) {
+      return `<label>${label}<input type="range" data-k="${key}" min="${min}" max="${max}" step="${step}" value="${value}"><output>${value}</output></label>`;
+    }
+    function drawPanel() {
+      const list = flat();
+      const { z, block } = list[selected];
+      const zone = layout.zones[z];
+      const name = block.type === "quote" ? `Citation ${block.id}` : `Œuvre${block.ids.length > 1 ? "s" : ""} ${block.ids.map(i => String(i).padStart(2, "0")).join(", ")}`;
+      let html = `<h2>Bloc ${selected + 1} / ${list.length} · ${name}</h2>
+        ${slider("w", "Largeur (%)", 10, 100, 1, block.w)}
+        ${slider("x", "Position", 0, 1, 0.01, block.x)}
+        ${slider("gap", "Espace (rem)", 0, 24, 0.5, block.gap)}
+        <label>Largeur mobile<input type="number" data-k="wm" min="20" max="100" step="1" value="${block.wm ?? ""}" placeholder="${mobileWidth({ ...block, wm: undefined })}"><output>%</output></label>
+        <p class="hint">Laisser « Largeur mobile » vide pour la valeur automatique.</p>
+        <div class="btns">
+          <button class="btn" type="button" data-act="up">↑ Monter</button>
+          <button class="btn" type="button" data-act="down">↓ Descendre</button>
+        </div>`;
+      if (block.type === "works") {
+        html += `<h2>Cartels et ordre</h2>`;
+        block.ids.forEach((id, k) => {
+          const w = works.find(x => x.id === id);
+          html += `<div class="work"><strong>(${String(id).padStart(2, "0")}) ${w ? w.title.fr : "?"}</strong>
+            <label class="row">Cartel<select data-cap="${k}">${CAPTION_POSITIONS.map(p => `<option value="${p}"${(block.captions?.[k] || "b") === p ? " selected" : ""}>${CAPTIONS[p]}</option>`).join("")}</select></label>
+            <label class="row">Rectangle<input type="checkbox" data-acc="${id}"${(block.accent || []).includes(id) ? " checked" : ""}></label>
+            ${block.ids.length > 1 ? `<div class="btns"><button class="btn" type="button" data-swap="${k}" data-dir="-1">← Avant</button><button class="btn" type="button" data-swap="${k}" data-dir="1">Après →</button><button class="btn" type="button" data-split="${k}">Isoler</button></div>` : ""}
+          </div>`;
+        });
+        html += `<div class="btns"><button class="btn" type="button" data-act="merge">Grouper avec le bloc suivant</button></div>`;
+      }
+      html += `<h2>Bloc de couleur ${z + 1}</h2>
+        <label class="row">Couleur<select data-zone="color">${COLORS.map(c => `<option${c === zone.color ? " selected" : ""}>${c}</option>`).join("")}</select></label>
+        <label class="row">Texte clair<input type="checkbox" data-zone="dark"${zone.dark ? " checked" : ""}></label>
+        <div class="btns"><button class="btn" type="button" data-act="newzone">Nouveau bloc de couleur ici</button></div>`;
+
+      // œuvres oubliées ou en double
+      const placed = flat().flatMap(f => f.block.ids || []);
+      const missing = works.filter(w => !placed.includes(w.id)).map(w => w.id);
+      const dupes = placed.filter((id, i) => placed.indexOf(id) !== i);
+      if (missing.length || dupes.length) {
+        html += `<h2>À vérifier</h2>`;
+        if (missing.length) html += `<p class="warn">Œuvres non placées : ${missing.join(", ")}</p><div class="btns"><button class="btn" type="button" data-act="addmissing">Les ajouter à la fin</button></div>`;
+        if (dupes.length) html += `<p class="warn">Œuvres en double : ${[...new Set(dupes)].join(", ")}</p>`;
+      }
+      html += `<h2>Aide</h2><p class="hint">Cliquez un bloc pour le choisir. Faites-le glisser à gauche ou à droite pour le déplacer, tirez la poignée rose de droite pour la largeur, celle du haut pour l'espace au-dessus. Tout est enregistré dans ce navigateur ; « Exporter » télécharge le fichier <code>layout.json</code> à remettre dans <code>data/</code>.</p>`;
+      panel.innerHTML = html;
+    }
+
+    function change(fn) {
+      fn(flat()[selected]);
+      save();
+      draw();
+    }
+
+    panel.addEventListener("input", e => {
+      const t = e.target;
+      if (t.dataset.k) {
+        const v = t.value === "" ? undefined : +t.value;
+        if (t.nextElementSibling?.tagName === "OUTPUT" && t.type === "range") t.nextElementSibling.textContent = v;
+        const b = flat()[selected].block;
+        if (v === undefined) delete b[t.dataset.k]; else b[t.dataset.k] = v;
+        save();
+        // mise à jour directe du bloc, sans tout reconstruire (le curseur reste en main)
+        const el = route.querySelector(`.blk[data-b="${selected}"]`);
+        el.style.setProperty("--w", b.w); el.style.setProperty("--x", b.x); el.style.setProperty("--g", b.gap);
+        el.style.setProperty("--wm", mobileWidth(b));
+        el.querySelector(".gap-tag").textContent = `↕ ${b.gap} rem`;
+      }
+    });
+    panel.addEventListener("change", e => {
+      const t = e.target;
+      if (t.dataset.cap) change(({ block }) => { block.captions[+t.dataset.cap] = t.value; });
+      else if (t.dataset.acc) change(({ block }) => {
+        const id = +t.dataset.acc;
+        block.accent = (block.accent || []).filter(a => a !== id);
+        if (t.checked) block.accent.push(id);
+      });
+      else if (t.dataset.zone) change(({ z }) => {
+        layout.zones[z][t.dataset.zone] = t.type === "checkbox" ? t.checked : t.value;
+      });
+    });
+    panel.addEventListener("click", e => {
+      const t = e.target.closest("button");
+      if (!t) return;
+      const list = flat();
+      const cur = list[selected];
+      const zoneBlocks = layout.zones[cur.z].blocks;
+      if (t.dataset.act === "up" || t.dataset.act === "down") {
+        // déplacement d'un cran, en passant d'un bloc de couleur à l'autre si besoin
+        const d = t.dataset.act === "up" ? -1 : 1;
+        const target = cur.i + d;
+        zoneBlocks.splice(cur.i, 1);
+        if (target >= 0 && target <= zoneBlocks.length) zoneBlocks.splice(target, 0, cur.block);
+        else if (layout.zones[cur.z + d]) {
+          const other = layout.zones[cur.z + d].blocks;
+          if (d < 0) other.push(cur.block); else other.unshift(cur.block);
+        } else zoneBlocks.splice(cur.i, 0, cur.block);
+        selected = Math.max(0, Math.min(list.length - 1, selected + d));
+        save(); draw();
+      } else if (t.dataset.swap) {
+        const k = +t.dataset.swap, j = k + +t.dataset.dir, b = cur.block;
+        if (j < 0 || j >= b.ids.length) return;
+        [b.ids[k], b.ids[j]] = [b.ids[j], b.ids[k]];
+        [b.captions[k], b.captions[j]] = [b.captions[j], b.captions[k]];
+        save(); draw();
+      } else if (t.dataset.split) {
+        const k = +t.dataset.split, b = cur.block;
+        const id = b.ids.splice(k, 1)[0], cap = b.captions.splice(k, 1)[0];
+        const acc = (b.accent || []).includes(id) ? [id] : [];
+        b.accent = (b.accent || []).filter(a => a !== id);
+        zoneBlocks.splice(cur.i + 1, 0, { type: "works", ids: [id], w: 36, x: 0.5, gap: 8, captions: [cap || "b"], accent: acc });
+        save(); draw();
+      } else if (t.dataset.act === "merge") {
+        const next = zoneBlocks[cur.i + 1];
+        if (!next || next.type !== "works" || cur.block.ids.length + next.ids.length > 3) {
+          status.textContent = "Impossible : le bloc suivant doit être une œuvre, et 3 œuvres au maximum par groupe";
+          return;
+        }
+        cur.block.ids.push(...next.ids);
+        cur.block.captions.push(...next.captions);
+        cur.block.accent = [...(cur.block.accent || []), ...(next.accent || [])];
+        zoneBlocks.splice(cur.i + 1, 1);
+        save(); draw();
+      } else if (t.dataset.act === "newzone") {
+        // coupe le bloc de couleur courant : ce bloc et les suivants passent dans un nouveau bloc
+        const rest = zoneBlocks.splice(cur.i);
+        if (!zoneBlocks.length) { zoneBlocks.push(...rest); status.textContent = "Ce bloc est déjà le premier de sa couleur"; return; }
+        layout.zones.splice(cur.z + 1, 0, { color: "sky", dark: false, blocks: rest });
+        save(); draw();
+      } else if (t.dataset.act === "addmissing") {
+        const placed = flat().flatMap(f => f.block.ids || []);
+        const last = layout.zones[layout.zones.length - 1].blocks;
+        works.filter(w => !placed.includes(w.id)).forEach(w => last.push({ type: "works", ids: [w.id], w: 36, x: 0.5, gap: 8, captions: ["b"], accent: [] }));
+        save(); draw();
+      }
+    });
+
+    /* ===== Manipulation directe : glisser, largeur, espace ===== */
+    route.addEventListener("pointerdown", e => {
+      const el = e.target.closest(".blk");
+      if (!el) return;
+      e.preventDefault();
+      const index = +el.dataset.b;
+      if (index !== selected) select(index);
+      const block = flat()[index].block;
+      const handle = e.target.dataset.h;
+      const parentW = el.parentElement.clientWidth;
+      const start = { x: e.clientX, y: e.clientY, w: block.w, xpos: block.x, gap: block.gap };
+      const remPx = parseFloat(getComputedStyle(document.documentElement).fontSize);
+      el.setPointerCapture(e.pointerId);
+      el.classList.add("dragging");
+
+      const move = ev => {
+        const dx = ev.clientX - start.x, dy = ev.clientY - start.y;
+        if (handle === "w") {
+          block.w = Math.round(Math.min(100, Math.max(10, start.w + (dx / parentW) * 100)));
+        } else if (handle === "g") {
+          block.gap = Math.max(0, Math.round((start.gap - dy / remPx) * 2) / 2);
+        } else {
+          const free = parentW * (1 - block.w / 100);
+          if (free > 0) block.x = Math.round(Math.min(1, Math.max(0, start.xpos + dx / free)) * 100) / 100;
+        }
+        el.style.setProperty("--w", block.w);
+        el.style.setProperty("--x", block.x);
+        el.style.setProperty("--g", block.gap);
+        el.querySelector(".gap-tag").textContent = `↕ ${block.gap} rem`;
+      };
+      const up = () => {
+        el.removeEventListener("pointermove", move);
+        el.classList.remove("dragging");
+        save();
+        draw();
+      };
+      el.addEventListener("pointermove", move);
+      el.addEventListener("pointerup", up, { once: true });
+      el.addEventListener("pointercancel", up, { once: true });
+    });
+
+    /* ===== Exporter / importer / réinitialiser ===== */
+    function serialize(l) {
+      // un bloc par ligne, comme le fichier d'origine
+      const zs = l.zones.map(z => `    {\n      "color": "${z.color}", "dark": ${!!z.dark},\n      "blocks": [\n${z.blocks.map(b => "        " + JSON.stringify(b)).join(",\n")}\n      ]\n    }`);
+      return `{\n  "version": 1,\n  "zones": [\n${zs.join(",\n")}\n  ]\n}\n`;
+    }
+    $("#export").addEventListener("click", () => {
+      const url = URL.createObjectURL(new Blob([serialize(layout)], { type: "application/json" }));
+      const a = Object.assign(document.createElement("a"), { href: url, download: "layout.json" });
+      a.click();
+      URL.revokeObjectURL(url);
+      status.textContent = "layout.json téléchargé : à copier dans le dossier data/";
+    });
+    $("#import").addEventListener("change", async e => {
+      const file = e.target.files[0];
+      if (!file) return;
+      try {
+        const data = JSON.parse(await file.text());
+        if (!Array.isArray(data.zones)) throw new Error("zones manquantes");
+        layout = data; selected = 0;
+        save("Fichier importé"); draw();
+      } catch (err) {
+        status.textContent = `Import impossible : ${err.message}`;
+      }
+      e.target.value = "";
+    });
+    $("#reset").addEventListener("click", () => {
+      layout = structuredClone(original); selected = 0;
+      try { localStorage.removeItem(STORE); } catch { /* rien à effacer */ }
+      draw();
+      status.textContent = "Revenu au fichier data/layout.json";
+    });
+
+    draw();
+  </script>
+</body>
+</html>

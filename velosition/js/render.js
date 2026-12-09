@@ -1,0 +1,118 @@
+/* =====================================================================
+   Construction du parcours à partir des données :
+   data/works.json (œuvres), data/quotes.json (citations), data/layout.json (mise en page).
+   Les textes portent des attributs data-* pour pouvoir changer de langue
+   sans reconstruire la page (et donc sans perdre la position de défilement).
+   ===================================================================== */
+import { blockDoodles, edge, BIKE_ICON } from "./doodles.js";
+import { UI, pick } from "./i18n.js";
+
+export const pad = n => String(n).padStart(2, "0");
+export const CAPTION_POSITIONS = ["b", "br", "bo", "t", "r", "l", "rt"];
+const MAX_WRAP = 1240; // doit correspondre à --wrap
+
+/* chemins des deux tailles d'une image (voir scripts/optimize-images.mjs) */
+export const imageSet = base => ({ small: `${base}-1000.webp`, large: `${base}-2400.webp` });
+
+/* largeur sur mobile : élargie par défaut, ou valeur "wm" fixée dans layout.json */
+export const mobileWidth = b => b.wm ?? Math.min(100, Math.max(b.type === "quote" ? 80 : 52, Math.round(b.w * (b.type === "quote" ? 1.9 : 1.7))));
+
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+/* ===== Mini-cartel ===== */
+function caption(work, lang) {
+  const title = pick(work.title, lang);
+  return `<figcaption class="cap">
+    <div class="txt"><span class="n">(${pad(work.id)})</span><span class="ti" data-w="${work.id}" data-f="title">${esc(title)}</span><span class="ar">${esc(work.artist)} · ${work.year}</span></div>
+    <button class="bike" type="button" data-open="${work.id}" data-w="${work.id}" data-f="open" aria-label="${esc(`${UI[lang].open} ${title}`)}">${BIKE_ICON}</button>
+  </figcaption>`;
+}
+
+/* ===== Une œuvre ===== */
+function figure(work, pos, { accent, share, block, eager, lang }) {
+  const { small, large } = imageSet(work.image);
+  const w = work.ratio >= 1 ? 1000 : Math.round(1000 * work.ratio);
+  const h = work.ratio >= 1 ? Math.round(1000 / work.ratio) : 1000;
+  // largeur affichée approximative, pour que le navigateur choisisse la bonne taille d'image
+  const vwDesk = Math.max(10, Math.round(block.w * share * 0.9));
+  const vwMob = Math.max(30, Math.round(mobileWidth(block) * share * 0.9));
+  const px = Math.round((MAX_WRAP * block.w * share) / 100);
+  const sizes = `(max-width: 720px) ${vwMob}vw, min(${vwDesk}vw, ${px}px)`;
+  const frameCls = `frame${accent ? " bk" : ""}${work.type === "video" ? " v" : ""}`;
+  return `<figure class="fig c-${pos}" data-i="${work.id}" style="--r:${work.ratio}">
+    <div class="${frameCls}" data-open="${work.id}">
+      <img src="${small}" srcset="${small} 1000w, ${large} 2400w" sizes="${sizes}" width="${w}" height="${h}"
+        alt="${esc(pick(work.alt, lang))}" data-w="${work.id}" data-f="alt" loading="${eager ? "eager" : "lazy"}" decoding="async">
+    </div>
+    ${caption(work, lang)}
+  </figure>`;
+}
+
+/* ===== Un bloc (1 à 3 œuvres, ou une citation) ===== */
+export function blockHTML(block, data, { lang, first = false, editable = false, index = 0 }) {
+  const style = `--w:${block.w};--wm:${mobileWidth(block)};--x:${block.x};--g:${block.gap}`;
+  const seed = block.type === "quote" ? 1000 + block.id : block.ids[0] * 31 + block.ids.length;
+  // autocollant sur le coin haut gauche, ou haut droit si un cartel occupe le haut à gauche
+  const corner = block.captions?.[0] === "t" ? "tr" : "tl";
+  const dd = editable ? "" : blockDoodles(seed, block.gap, { stickers: block.type !== "quote", corner });
+  const attrs = `class="blk${block.type === "quote" ? " q" : ""}" style="${style}" data-b="${index}"`;
+
+  if (block.type === "quote") {
+    const q = data.quotes.find(x => x.id === block.id);
+    if (!q) return "";
+    return `<div ${attrs}>${dd}<blockquote>
+      <p data-q="${q.id}" data-f="text">${esc(UI[lang].quote(pick(q.text, lang)))}</p>
+      <footer data-q="${q.id}" data-f="who">${esc(pick(q.who, lang))}</footer>
+    </blockquote></div>`;
+  }
+
+  const works = block.ids.map(id => data.works.find(w => w.id === id)).filter(Boolean);
+  const total = works.reduce((s, w) => s + w.ratio, 0);
+  const figs = works.map((w, k) => figure(w, block.captions?.[k] || "b", {
+    accent: (block.accent || []).includes(w.id),
+    share: works.length > 1 ? w.ratio / total : 1,
+    block, lang, eager: first && k === 0
+  })).join("");
+  const inner = works.length > 1 ? `<div class="grp${works.length > 2 ? " g3" : ""}">${figs}</div>` : figs;
+  return `<div ${attrs}>${dd}${inner}</div>`;
+}
+
+/**
+ * Construit tout le parcours dans `container`.
+ * @param {HTMLElement} container
+ * @param {{works:Array, quotes:Array, layout:{zones:Array}}} data
+ * @param {{lang:string, editable?:boolean}} opt
+ */
+export function renderRoute(container, data, { lang, editable = false }) {
+  let index = 0;
+  container.innerHTML = data.layout.zones.map((zone, z) => {
+    const blocks = zone.blocks.map(b => blockHTML(b, data, { lang, editable, first: index === 0, index: index++ })).join("");
+    return `<section class="zone e${zone.dark ? " dark" : ""}" data-zone="${zone.color}" data-z="${z}" style="--zb:var(--c-${zone.color});--edge:${edge(z + 3)}">
+      <div class="wrap">${blocks}</div>
+    </section>`;
+  }).join("");
+}
+
+/* Change la langue des textes du parcours, sans reconstruire */
+export function translateRoute(root, data, lang) {
+  const u = UI[lang];
+  const byId = new Map(data.works.map(w => [w.id, w]));
+  root.querySelectorAll("[data-w]").forEach(el => {
+    const w = byId.get(+el.dataset.w);
+    if (!w) return;
+    const title = pick(w.title, lang);
+    if (el.dataset.f === "title") el.textContent = title;
+    else if (el.dataset.f === "alt") el.alt = pick(w.alt, lang);
+    else if (el.dataset.f === "open") el.setAttribute("aria-label", `${u.open} ${title}`);
+  });
+  root.querySelectorAll("[data-q]").forEach(el => {
+    const q = data.quotes.find(x => x.id === +el.dataset.q);
+    if (!q) return;
+    el.textContent = el.dataset.f === "text" ? u.quote(pick(q.text, lang)) : pick(q.who, lang);
+  });
+}
+
+/* Liste des œuvres dans l'ordre du parcours (pour le compteur et « précédente / suivante ») */
+export function routeOrder(layout) {
+  return layout.zones.flatMap(z => z.blocks.filter(b => b.type === "works").flatMap(b => b.ids));
+}
