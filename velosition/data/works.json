@@ -483,8 +483,8 @@
     "artist": "Salomé",
     "year": 2025,
     "technique": {
-      "fr": "",
-      "en": ""
+      "fr": "Feutres sur papier",
+      "en": "Felt-tip pens on paper"
     },
     "text": {
       "fr": "Ce triptyque emblématique marque un tournant dans le travail de l'artiste. Elle le considère comme le point de départ d'une série consacrée au vélo, motif qui deviendra central dans son œuvre. Particulièrement cher à ses yeux, il a longtemps été exposé dans l'appartement qu'elle partageait avec ses colocataires, s'inscrivant ainsi dans leur quotidien et leur histoire commune.",
@@ -552,11 +552,36 @@
             "fr": "Photo de groupe des participant·es devant un mur peint « C'était le Vire Girondin 2025 ».",
             "en": "Group photo of the participants in front of a mural reading “C'était le Vire Girondin 2025”."
           }
+        },
+        {
+          "image": "images/works/18h",
+          "ratio": 0.75,
+          "alt": {
+            "fr": "Une cycliste casquée pose avec son vélo devant les vignes du Château Beau-Séjour Bécot.",
+            "en": "A helmeted cyclist poses with her bike in front of the Château Beau-Séjour Bécot vineyards."
+          }
+        },
+        {
+          "image": "images/works/18i",
+          "ratio": 1.33,
+          "alt": {
+            "fr": "Quatre cyclistes en lunettes de soleil posent avec leurs vélos devant des vignes aux feuilles jaunies, sous un ciel bleu.",
+            "en": "Four cyclists in sunglasses pose with their bikes in front of yellowing vines, under a blue sky."
+          }
+        },
+        {
+          "image": "images/works/18j",
+          "ratio": 0.75,
+          "alt": {
+            "fr": "Une cycliste rit en se retournant, sur une route de campagne au coucher du soleil.",
+            "en": "A cyclist laughs as she looks back, on a country road at sunset."
+          }
         }
       ],
       "rows": [
         3,
-        4
+        4,
+        3
       ]
     },
     "title": {
@@ -720,8 +745,8 @@
     "artist": "Clara",
     "year": 2024,
     "technique": {
-      "fr": "",
-      "en": ""
+      "fr": "Photographie",
+      "en": "Photograph"
     },
     "text": {
       "fr": "",
@@ -744,8 +769,8 @@
     "artist": "Salomé",
     "year": 2026,
     "technique": {
-      "fr": "",
-      "en": ""
+      "fr": "Sculpture en fer",
+      "en": "Iron sculpture"
     },
     "text": {
       "fr": "Cette sculpture explore la matérialité du vélo à travers un jeu de matières et de couleurs. Le fil de fer évoque le métal du cadre, tandis que les fils colorés rappellent les vélos qui peuplent l'univers de l'artiste.",
