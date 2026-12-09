@@ -237,9 +237,14 @@ a { color: inherit; }
 .c-l .cap { order: -1; align-items: flex-end; text-align: right; }
 .c-r .cap, .c-l .cap { align-self: flex-end; }
 
-/* citations */
+/* citations : texte surligné de bandes blanches, ligne par ligne */
 .q blockquote { position: relative; z-index: 1; }
-.q p { font-weight: 800; font-size: clamp(1.7rem, 3.8vw, 3.2rem); line-height: 1.04; letter-spacing: -.025em; }
+.q p {
+  display: inline; padding: .06em .3em;
+  font-weight: 800; font-size: clamp(1.6rem, 3.5vw, 2.9rem); line-height: 1.36; letter-spacing: -.025em;
+  background: var(--paper); color: var(--c-navy);
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+}
 .q footer { margin-top: 1.1rem; font: 400 1.15rem var(--font-marker); }
 
 /* ============ REMERCIEMENTS ============ */

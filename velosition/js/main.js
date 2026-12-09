@@ -56,7 +56,7 @@ function update() {
   const p = Math.min(1, Math.max(0, scrollY / max));
 
   root.style.setProperty("--bgc", `var(--c-${zone.dataset.zone})`);
-  // ton du bloc (clair / sombre) déclaré en CSS par --tone : la barre suit, même avec la variante « collage »
+  // ton du bloc (clair / sombre) déclaré en CSS par --tone : la barre suit
   const tone = getComputedStyle(zone).getPropertyValue("--tone").trim() || "light";
   if (root.dataset.tone !== tone) root.dataset.tone = tone;
   prog.style.transform = `scaleX(${p})`;

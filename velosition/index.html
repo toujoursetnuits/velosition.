@@ -37,16 +37,11 @@
 
   <link rel="preload" href="fonts/dm-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
-  <!-- variante « collage » (inspirations Pinterest) : visible avec ?style=collage dans l'adresse -->
-  <link rel="stylesheet" href="css/theme-collage.css">
   <link rel="modulepreload" href="js/render.js">
   <link rel="modulepreload" href="js/doodles.js">
   <link rel="modulepreload" href="js/i18n.js">
   <link rel="modulepreload" href="js/modal.js">
-  <script>
-    document.documentElement.classList.add("js");
-    if (new URLSearchParams(location.search).get("style") === "collage") document.documentElement.dataset.theme = "collage";
-  </script>
+  <script>document.documentElement.classList.add("js")</script>
   <script type="module" src="js/main.js"></script>
 </head>
 <body>
