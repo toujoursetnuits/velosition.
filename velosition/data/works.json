@@ -2,11 +2,26 @@
   {
     "id": 1,
     "type": "photo",
-    "image": "images/works/01",
-    "ratio": 2.72,
-    "alt": {
-      "fr": "Diptyque nocturne : deux personnes près de vélos garés contre une barrière, rue Buhan à Bordeaux, puis deux cyclistes flous sous les lumières de la ville.",
-      "en": "Night diptych: two people by bikes parked against a railing on rue Buhan in Bordeaux, then two blurred cyclists under the city lights."
+    "series": {
+      "layout": "row",
+      "items": [
+        {
+          "image": "images/works/01a",
+          "ratio": 1.33,
+          "alt": {
+            "fr": "De nuit, rue Buhan à Bordeaux : deux personnes penchées sur des vélos garés contre une barrière.",
+            "en": "At night on rue Buhan in Bordeaux: two people leaning over bikes parked against a railing."
+          }
+        },
+        {
+          "image": "images/works/01b",
+          "ratio": 1.33,
+          "alt": {
+            "fr": "Deux cyclistes flous filent de nuit sous les lumières de la ville et les arbres éclairés.",
+            "en": "Two blurred cyclists ride at night under the city lights and illuminated trees."
+          }
+        }
+      ]
     },
     "title": {
       "fr": "Salida del Chicho",
@@ -165,6 +180,268 @@
     "text": {
       "fr": "Librement inspirée de trois balades à vélo effectuées par l'artiste (aux Pays-Bas, à Annecy et au lac du Bourget), cette œuvre se présente comme une carte postale, un souvenir de vacances qui invite à prendre l'air, à prendre la route et à s'évader.",
       "en": "Loosely inspired by three bike rides the artist took (in the Netherlands, in Annecy and at Lac du Bourget), this work takes the form of a postcard, a holiday keepsake that invites you to get some fresh air, hit the road and get away."
+    }
+  },
+  {
+    "id": 8,
+    "type": "photo",
+    "image": "images/works/08",
+    "ratio": 0.75,
+    "alt": {
+      "fr": "De nuit, une personne accroupie peint à la bombe un vélo en rose ; le phare du vélo éclaire la scène.",
+      "en": "At night, a crouching person spray-paints a bike pink; the bike's headlight lights up the scene."
+    },
+    "title": {
+      "fr": "attention, peinture fraîche !",
+      "en": "attention, peinture fraîche !"
+    },
+    "artist": "V.B.",
+    "year": 2024,
+    "technique": {
+      "fr": "Photographie numérique",
+      "en": "Digital photograph"
+    },
+    "text": {
+      "fr": "Prise à la volée lors d'une intervention nocturne, cette photographie saisit la transformation spontanée d'un vélo peint en rose à la bombe. Elle conserve la trace d'un geste furtif et révèle, dans l'obscurité, l'éclat inattendu de la couleur.",
+      "en": "Taken on the fly during a night-time intervention, this photograph captures the spontaneous transformation of a bike spray-painted pink. It keeps the trace of a furtive gesture and reveals, in the dark, the unexpected brightness of the colour."
+    }
+  },
+  {
+    "id": 9,
+    "type": "photo",
+    "image": "images/works/09",
+    "ratio": 0.75,
+    "alt": {
+      "fr": "En plein jour, une jeune femme allongée sur le trottoir repeint à la bombe le vélo rose qu'une autre personne tient debout.",
+      "en": "In broad daylight, a young woman lying on the pavement spray-paints the pink bike that someone else holds upright."
+    },
+    "title": {
+      "fr": "peinture (encore) fraîche !",
+      "en": "peinture (encore) fraîche !"
+    },
+    "artist": "V.B.",
+    "year": 2024,
+    "technique": {
+      "fr": "Photographie numérique",
+      "en": "Digital photograph"
+    },
+    "text": {
+      "fr": "",
+      "en": ""
+    }
+  },
+  {
+    "id": 10,
+    "type": "photo",
+    "image": "images/works/10",
+    "ratio": 0.75,
+    "alt": {
+      "fr": "Un homme en djellaba passe à vélo devant un rempart crénelé ocre et des maisons blanches aux volets bleus, à Essaouira.",
+      "en": "A man in a djellaba cycles past an ochre crenellated rampart and white houses with blue shutters in Essaouira."
+    },
+    "title": {
+      "fr": "Sans nom",
+      "en": "Sans nom"
+    },
+    "artist": "Salomé",
+    "year": 2026,
+    "technique": {
+      "fr": "Photographie numérique, Essaouira",
+      "en": "Digital photograph, Essaouira"
+    },
+    "text": {
+      "fr": "",
+      "en": ""
+    }
+  },
+  {
+    "id": 11,
+    "type": "photo",
+    "image": "images/works/11",
+    "ratio": 1.33,
+    "alt": {
+      "fr": "Photographie de famille : une petite fille casquée sur son vélo à côté de son grand-père sur un VTT, devant une maison.",
+      "en": "Family photograph: a little girl in a helmet on her bike next to her grandfather on a mountain bike, in front of a house."
+    },
+    "title": {
+      "fr": "Sans nom",
+      "en": "Sans nom"
+    },
+    "artist": "Andrée Henard, dite Dédée",
+    "year": "années 2000",
+    "technique": {
+      "fr": "",
+      "en": ""
+    },
+    "text": {
+      "fr": "À droite, Daniel Henard ; à gauche, Salomé Frieh.",
+      "en": "On the right, Daniel Henard; on the left, Salomé Frieh."
+    }
+  },
+  {
+    "id": 12,
+    "type": "photo",
+    "image": "images/works/12",
+    "ratio": 1.5,
+    "alt": {
+      "fr": "Gros plan d'un cycliste en cuissard noir sur un vélo blanc, un croissant glissé dans la poche arrière, devant un mur rouge.",
+      "en": "Close-up of a cyclist in black bib shorts on a white bike, a croissant tucked into the back pocket, against a red wall."
+    },
+    "title": {
+      "fr": "French morning ride",
+      "en": "French morning ride"
+    },
+    "artist": "Tolo",
+    "year": 2026,
+    "technique": {
+      "fr": "Photographie numérique",
+      "en": "Digital photograph"
+    },
+    "text": {
+      "fr": "",
+      "en": ""
+    }
+  },
+  {
+    "id": 13,
+    "type": "photo",
+    "series": {
+      "layout": "row",
+      "items": [
+        {
+          "image": "images/works/13a",
+          "ratio": 1.5,
+          "alt": {
+            "fr": "Deux cyclistes sur une piste bordée de pins, sous un ciel bleu.",
+            "en": "Two cyclists on a path lined with pine trees, under a blue sky."
+          }
+        },
+        {
+          "image": "images/works/13b",
+          "ratio": 1.5,
+          "alt": {
+            "fr": "Le visage souriant d'une cycliste reflété dans le rétroviseur rond d'un vélo.",
+            "en": "A cyclist's smiling face reflected in a bike's round mirror."
+          }
+        },
+        {
+          "image": "images/works/13c",
+          "ratio": 1.5,
+          "alt": {
+            "fr": "Deux cyclistes traversent une forêt de pins sur une piste ombragée.",
+            "en": "Two cyclists ride through a pine forest on a shaded path."
+          }
+        }
+      ]
+    },
+    "title": {
+      "fr": "Balades",
+      "en": "Balades"
+    },
+    "artist": "Tolo",
+    "year": 2026,
+    "technique": {
+      "fr": "Série de photographies numériques",
+      "en": "Series of digital photographs"
+    },
+    "text": {
+      "fr": "",
+      "en": ""
+    }
+  },
+  {
+    "id": 14,
+    "type": "photo",
+    "series": {
+      "layout": "stack",
+      "items": [
+        {
+          "image": "images/works/14a",
+          "ratio": 1.5,
+          "alt": {
+            "fr": "Silhouette d'un cycliste sur un vélo de route au coucher du soleil, fond flou de vitesse.",
+            "en": "Silhouette of a cyclist on a road bike at sunset, background blurred by speed."
+          }
+        },
+        {
+          "image": "images/works/14b",
+          "ratio": 1.5,
+          "alt": {
+            "fr": "Vue plongeante sur le guidon d'un vélo de route et son compteur, la route filant en dessous.",
+            "en": "Looking down at a road bike's handlebars and computer, the road rushing by below."
+          }
+        },
+        {
+          "image": "images/works/14c",
+          "ratio": 1.5,
+          "alt": {
+            "fr": "Une cycliste casquée file sur une route forestière, la végétation floue autour d'elle.",
+            "en": "A helmeted cyclist speeds along a forest road, the greenery blurred around her."
+          }
+        }
+      ]
+    },
+    "title": {
+      "fr": "Vitesse",
+      "en": "Vitesse"
+    },
+    "artist": "Tolo",
+    "year": 2026,
+    "technique": {
+      "fr": "Série de photographies numériques",
+      "en": "Series of digital photographs"
+    },
+    "text": {
+      "fr": "",
+      "en": ""
+    }
+  },
+  {
+    "id": 15,
+    "type": "photo",
+    "image": "images/works/15",
+    "ratio": 1.33,
+    "alt": {
+      "fr": "Gros plan d'une roue de vélo aux rayons cassés et tordus.",
+      "en": "Close-up of a bicycle wheel with broken, twisted spokes."
+    },
+    "title": {
+      "fr": "Fragiles rayons",
+      "en": "Fragiles rayons"
+    },
+    "artist": "Margaux V.",
+    "year": 2026,
+    "technique": {
+      "fr": "Photographie numérique, Grenoble",
+      "en": "Digital photograph, Grenoble"
+    },
+    "text": {
+      "fr": "Dans cette photographie, les rayons brisés interrompent la mécanique du mouvement. Habituellement synonymes d'élan et de liberté, ils révèlent ici la vulnérabilité du vélo, objet fragile malgré la solidité apparente de sa structure.",
+      "en": "In this photograph, the broken spokes interrupt the mechanics of movement. Usually synonymous with momentum and freedom, here they reveal the vulnerability of the bike, a fragile object despite the apparent solidity of its structure."
+    }
+  },
+  {
+    "id": 16,
+    "type": "photo",
+    "image": "images/works/16",
+    "ratio": 1.34,
+    "alt": {
+      "fr": "Jambes d'une personne en jupe et mocassins sur un appareil de fitness vert d'un parc public.",
+      "en": "Legs of a person in a skirt and loafers on a green fitness machine in a public park."
+    },
+    "title": {
+      "fr": "Mobilier urbain",
+      "en": "Mobilier urbain"
+    },
+    "artist": "Margaux V.",
+    "year": 2026,
+    "technique": {
+      "fr": "Photographie numérique, Paris",
+      "en": "Digital photograph, Paris"
+    },
+    "text": {
+      "fr": "",
+      "en": ""
     }
   }
 ]

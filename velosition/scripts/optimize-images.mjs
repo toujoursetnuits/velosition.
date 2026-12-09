@@ -24,7 +24,9 @@ if (!files.length) {
 for (const file of files) {
   const name = path.parse(file).name;
   const input = sharp(path.join(src, file)).rotate(); // .rotate() applique l'orientation EXIF
-  const { width, height } = await input.metadata();
+  const meta = await input.metadata();
+  // orientation EXIF 5 à 8 : l'image est tournée d'un quart de tour, largeur et hauteur s'inversent
+  const [width, height] = (meta.orientation || 1) >= 5 ? [meta.height, meta.width] : [meta.width, meta.height];
   for (const size of SIZES) {
     await input
       .clone()

@@ -13,19 +13,27 @@
       "color": "lilac", "dark": false,
       "blocks": [
         {"type":"works","ids":[3,4],"w":60,"x":0.3,"gap":2,"captions":["b","br"],"accent":[]},
-        {"type":"works","ids":[5],"w":32,"x":0.08,"gap":11,"captions":["r"],"accent":[5]}
+        {"type":"works","ids":[5],"w":32,"x":0.08,"gap":11,"captions":["r"],"accent":[5]},
+        {"type":"works","ids":[6],"w":46,"x":0.9,"gap":10,"captions":["bo"],"accent":[]}
       ]
     },
     {
       "color": "sky", "dark": false,
       "blocks": [
-        {"type":"works","ids":[6],"w":48,"x":0.86,"gap":2,"captions":["bo"],"accent":[]}
+        {"type":"works","ids":[7],"w":54,"x":0.15,"gap":2,"captions":["rt"],"accent":[7]},
+        {"type":"works","ids":[8,9],"w":54,"x":0.85,"gap":11,"captions":["b","br"],"accent":[]},
+        {"type":"works","ids":[10],"w":32,"x":0.1,"gap":10,"captions":["r"],"accent":[10]},
+        {"type":"works","ids":[11],"w":44,"x":0.75,"gap":9,"captions":["b"],"accent":[]}
       ]
     },
     {
       "color": "cobalt", "dark": true,
       "blocks": [
-        {"type":"works","ids":[7],"w":56,"x":0.2,"gap":2,"captions":["rt"],"accent":[7]}
+        {"type":"works","ids":[12],"w":84,"x":0.5,"gap":2,"captions":["b"],"accent":[]},
+        {"type":"works","ids":[13],"w":94,"x":0.5,"gap":12,"captions":["br"],"accent":[]},
+        {"type":"works","ids":[14],"w":36,"x":0.2,"gap":12,"captions":["r"],"accent":[]},
+        {"type":"works","ids":[15],"w":44,"x":0.9,"gap":10,"captions":["bo"],"accent":[15]},
+        {"type":"works","ids":[16],"w":40,"x":0.3,"gap":10,"captions":["rt"],"accent":[]}
       ]
     }
   ]

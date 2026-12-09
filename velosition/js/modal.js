@@ -2,7 +2,7 @@
    Cartel complet : fenêtre <dialog> avec zoom, vidéo, précédente / suivante.
    ===================================================================== */
 import { UI, pick } from "./i18n.js";
-import { imageSet, pad } from "./render.js";
+import { imageSet, pad, mediaItems } from "./render.js";
 
 const PLAY_ICON = `<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4.5v15l12.5-7.5z"/></svg>`;
 const FOCUSABLE = 'button:not([disabled]):not([hidden]), [href], video[controls], [tabindex]:not([tabindex="-1"])';
@@ -17,6 +17,7 @@ export function initModal({ works, order, getLang }) {
   const zbtn = $("m-zbtn"), sound = $("m-sound");
   const byId = new Map(works.map(w => [w.id, w]));
   let current = order[0];
+  let sub = 0; // image affichée, pour une œuvre en série
   let opener = null; // élément qui a ouvert le cartel (le focus y revient)
   let video = null;
 
@@ -104,11 +105,13 @@ export function initModal({ works, order, getLang }) {
 
   function fillMedia() {
     const work = byId.get(current), t = u();
+    const items = mediaItems(work), item = items[sub] || items[0];
     stopVideo();
     setZoom(false);
-    const { small, large } = imageSet(work.image);
+    const { small, large } = imageSet(item.image);
     const isVideo = work.type === "video" && !!work.video;
-    zw.style.setProperty("--r", work.ratio);
+    zw.style.setProperty("--r", item.ratio);
+    drawSeriesNav(items.length);
     zw.classList.toggle("is-video", isVideo);
     zbtn.hidden = isVideo;
 
@@ -138,9 +141,27 @@ export function initModal({ works, order, getLang }) {
     }
   }
 
+  /* boutons 1, 2, 3 pour passer d'une image à l'autre dans une série */
+  function drawSeriesNav(n) {
+    const nav = $("m-series");
+    nav.hidden = n < 2;
+    nav.setAttribute("aria-label", u().seriesGroup);
+    nav.replaceChildren(...(n < 2 ? [] : Array.from({ length: n }, (_, k) => {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "pillbtn";
+      b.textContent = k + 1;
+      b.setAttribute("aria-label", u().seriesItem(k + 1, n));
+      b.setAttribute("aria-pressed", String(k === sub));
+      b.addEventListener("click", () => { sub = k; fillMedia(); fillText(); nav.children[k].focus(); });
+      return b;
+    })));
+  }
+
   function fillText() {
     const work = byId.get(current), lang = getLang(), t = UI[lang];
-    if (img) img.alt = pick(work.alt, lang);
+    const items = mediaItems(work);
+    if (img) img.alt = pick((items[sub] || items[0]).alt, lang);
     $("m-num").textContent = `(${pad(work.id)}) / ${pad(order.length)}`;
     $("m-num").setAttribute("aria-label", t.position(order.indexOf(current) + 1, order.length));
     $("m-title").textContent = pick(work.title, lang);
@@ -164,14 +185,16 @@ export function initModal({ works, order, getLang }) {
   function go(step) {
     const i = order.indexOf(current);
     current = order[(i + step + order.length) % order.length];
+    sub = 0;
     fill();
     $("m-live").textContent = `${pick(byId.get(current).title, getLang())}, ${u().position(order.indexOf(current) + 1, order.length)}`;
   }
 
   /* ----- ouverture / fermeture ----- */
-  function open(id, trigger) {
+  function open(id, trigger, k = 0) {
     if (!byId.has(id)) return;
     current = id;
+    sub = k;
     opener = trigger || document.activeElement;
     labels();
     fill();
@@ -214,6 +237,6 @@ export function initModal({ works, order, getLang }) {
   return {
     open,
     /* changement de langue pendant que le cartel est ouvert : on met à jour sans rouvrir */
-    refresh() { labels(); if (dlg.open) fillText(); }
+    refresh() { labels(); if (dlg.open) { fillText(); drawSeriesNav(mediaItems(byId.get(current)).length); } }
   };
 }

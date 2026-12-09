@@ -40,6 +40,8 @@ export const UI = {
     soundOn: "Activer le son",
     soundOff: "Couper le son",
     position: (n, total) => `Œuvre ${n} sur ${total}`,
+    seriesGroup: "Images de la série",
+    seriesItem: (k, n) => `Image ${k} sur ${n}`,
     quote: q => `« ${q} »`
   },
   en: {
@@ -74,6 +76,8 @@ export const UI = {
     soundOn: "Turn sound on",
     soundOff: "Turn sound off",
     position: (n, total) => `Work ${n} of ${total}`,
+    seriesGroup: "Images in the series",
+    seriesItem: (k, n) => `Image ${k} of ${n}`,
     quote: q => `“${q}”`
   }
 };
