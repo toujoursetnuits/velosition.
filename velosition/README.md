@@ -172,7 +172,7 @@ L'adresse de l'exposition doit finir par `/` (`/velosition/`) : si quelqu'un tap
 
 ### Nom de domaine
 
-Une fois le domaine choisi, remplacer `example.com` dans `index.html` (balises `canonical`, `hreflang`, `og:url`, `og:image`, `twitter:image`) ; l'adresse complète de la page sera `https://votre-domaine/velosition/`. L'image de partage doit être une adresse complète pour s'afficher sur les réseaux.
+Adresse actuelle : `https://velosition-rust.vercel.app/velosition/`. En cas de nom de domaine personnalisé, remplacer `velosition-rust.vercel.app` dans `index.html` (balises `canonical`, `hreflang`, `og:url`, `og:image`, `twitter:image`). L'image de partage doit être une adresse complète pour s'afficher sur les réseaux.
 
 ## Langues
 
