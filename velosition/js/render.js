@@ -14,7 +14,7 @@ const MAX_WRAP = 1240; // doit correspondre à --wrap
 /* chemins des deux tailles d'une image (voir scripts/optimize-images.mjs) */
 /* IMG_V : à changer quand on remplace une image par une autre du même nom,
    pour que les navigateurs ne gardent pas l'ancienne en cache */
-export const IMG_V = "2026-12-09";
+export const IMG_V = "2026-12-09b";
 export const imageSet = base => ({ small: `${base}-1000.webp?v=${IMG_V}`, large: `${base}-2400.webp?v=${IMG_V}` });
 
 /* images d'une œuvre : une seule, ou une série (2 ou 3 images, en ligne ou empilées) */
@@ -45,10 +45,10 @@ export const mobileWidth = b => b.wm ?? Math.min(100, Math.max(b.type === "quote
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
 /* ===== Mini-cartel ===== */
-function caption(work, lang) {
+function caption(work, lang, num) {
   const title = pick(work.title, lang);
   return `<figcaption class="cap">
-    <div class="txt"><span class="n">(${pad(work.id)})</span><span class="ti" data-w="${work.id}" data-f="title">${esc(title)}</span><span class="ar">${esc(work.artist)} · ${work.year}</span></div>
+    <div class="txt"><span class="n">(${pad(num ?? work.id)})</span><span class="ti" data-w="${work.id}" data-f="title">${esc(title)}</span><span class="ar">${esc(work.artist)} · ${work.year}</span></div>
     <button class="bike" type="button" data-open="${work.id}" data-w="${work.id}" data-f="open" aria-label="${esc(`${UI[lang].open} ${title}`)}">${BIKE_ICON}</button>
   </figcaption>`;
 }
@@ -68,7 +68,7 @@ function picture(work, item, k, { share, block, eager, lang }) {
 }
 
 /* ===== Une œuvre ===== */
-function figure(work, pos, { accent, share, block, eager, lang }) {
+function figure(work, pos, { accent, share, block, eager, lang, num }) {
   const ratio = workRatio(work);
   const frameCls = `frame${accent ? " bk" : ""}${work.type === "video" ? " v" : ""}`;
   let media;
@@ -90,13 +90,19 @@ function figure(work, pos, { accent, share, block, eager, lang }) {
     } else {
       subs = work.series.items.map((it, k) => sub(it, k, layout === "stack" ? share : share * (it.ratio / ratio))).join("");
     }
-    media = `<div class="${frameCls} series s-${layout === "stack" ? "stack" : layout === "grid" ? "grid" : "row"}" data-open="${work.id}">${subs}</div>`;
+    const sg = work.series.gap != null ? ` style="--series-gap:${work.series.gap}rem"` : "";
+    media = `<div class="${frameCls} series s-${layout === "stack" ? "stack" : layout === "grid" ? "grid" : "row"}" data-open="${work.id}"${sg}>${subs}</div>`;
   } else {
     media = `<div class="${frameCls}" data-open="${work.id}">${picture(work, mediaItems(work)[0], 0, { share, block, eager, lang })}</div>`;
   }
-  return `<figure class="fig c-${pos}" data-i="${work.id}" style="--r:${ratio}">
-    ${media}
-    ${caption(work, lang)}
+  // œuvre mise en avant : étiquette au-dessus, texte du cartel affiché sous l'œuvre
+  const feat = block.feature
+    ? `<p class="kick" data-w="${work.id}" data-f="kicker">${esc(UI[lang].feature)}</p>` : "";
+  const ftxt = block.feature && pick(work.text, lang)
+    ? `<p class="ftxt" data-w="${work.id}" data-f="text">${esc(pick(work.text, lang))}</p>` : "";
+  return `<figure class="fig c-${pos}${block.feature ? " feat" : ""}" data-i="${work.id}" style="--r:${ratio}">
+    ${feat}${media}
+    ${caption(work, lang, num)}${ftxt}
   </figure>`;
 }
 
@@ -123,7 +129,7 @@ export function blockHTML(block, data, { lang, first = false, editable = false, 
   const figs = works.map((w, k) => figure(w, block.captions?.[k] || "b", {
     accent: (block.accent || []).includes(w.id),
     share: works.length > 1 ? workRatio(w) / total : 1,
-    block, lang, eager: first && k === 0
+    block, lang, eager: first && k === 0, num: data.nums?.get(w.id)
   })).join("");
   const inner = works.length > 1 ? `<div class="grp${works.length > 2 ? " g3" : ""}">${figs}</div>` : figs;
   return `<div ${attrs}>${dd}${inner}</div>`;
@@ -137,6 +143,8 @@ export function blockHTML(block, data, { lang, first = false, editable = false, 
  */
 export function renderRoute(container, data, { lang, editable = false }) {
   let index = 0;
+  // numéro affiché = position dans le parcours (et non l'identifiant de l'œuvre)
+  data = { ...data, nums: new Map(routeOrder(data.layout).map((id, i) => [id, i + 1])) };
   container.innerHTML = data.layout.zones.map((zone, z) => {
     const blocks = zone.blocks.map(b => blockHTML(b, data, { lang, editable, first: index === 0, index: index++ })).join("");
     return `<section class="zone e${zone.dark ? " dark" : ""}" data-zone="${zone.color}" data-z="${z}" style="--zb:var(--c-${zone.color});--edge:${edge(z + 3)}">
@@ -155,6 +163,8 @@ export function translateRoute(root, data, lang) {
     const title = pick(w.title, lang);
     if (el.dataset.f === "title") el.textContent = title;
     else if (el.dataset.f === "alt") el.alt = pick(mediaItems(w)[+el.dataset.k || 0].alt, lang);
+    else if (el.dataset.f === "text") el.textContent = pick(w.text, lang);
+    else if (el.dataset.f === "kicker") el.textContent = u.feature;
     else if (el.dataset.f === "open") el.setAttribute("aria-label", `${u.open} ${title}`);
   });
   root.querySelectorAll("[data-q]").forEach(el => {

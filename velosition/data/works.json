@@ -860,5 +860,180 @@
       "fr": "Cette série est constituée d'archives personnelles du premier « vrai » voyage à vélo de l'artiste, avec son amie Chloé. Entre challenge sportif, surtout l'occasion de traverser deux pays, de découvrir les joies de prendre le temps, et de vivre dehors le temps d'une semaine.",
       "en": "This series is made up of personal archives from the artist's first “real” cycling trip, with her friend Chloé. Part sporting challenge, it was above all a chance to cross two countries, to discover the joys of taking one's time, and to live outdoors for a week."
     }
+  },
+  {
+    "id": 25,
+    "type": "drawing",
+    "series": {
+      "layout": "grid",
+      "rows": [
+        4,
+        4,
+        4,
+        4,
+        2
+      ],
+      "gap": 1.2,
+      "items": [
+        {
+          "image": "images/works/25a",
+          "ratio": 1.43,
+          "alt": {
+            "fr": "Dessin d'enfant n° 1 : un vélo en papiers colorés découpés et collés, sur un fond aux craies grasses.",
+            "en": "Child's drawing no. 1: a bike made of cut-out coloured paper, on an oil-pastel background."
+          }
+        },
+        {
+          "image": "images/works/25b",
+          "ratio": 1.43,
+          "alt": {
+            "fr": "Dessin d'enfant n° 2 : un vélo en papiers colorés découpés et collés, sur un fond aux craies grasses.",
+            "en": "Child's drawing no. 2: a bike made of cut-out coloured paper, on an oil-pastel background."
+          }
+        },
+        {
+          "image": "images/works/25c",
+          "ratio": 1.43,
+          "alt": {
+            "fr": "Dessin d'enfant n° 3 : un vélo en papiers colorés découpés et collés, sur un fond aux craies grasses.",
+            "en": "Child's drawing no. 3: a bike made of cut-out coloured paper, on an oil-pastel background."
+          }
+        },
+        {
+          "image": "images/works/25d",
+          "ratio": 1.43,
+          "alt": {
+            "fr": "Dessin d'enfant n° 4 : un vélo en papiers colorés découpés et collés, sur un fond aux craies grasses.",
+            "en": "Child's drawing no. 4: a bike made of cut-out coloured paper, on an oil-pastel background."
+          }
+        },
+        {
+          "image": "images/works/25e",
+          "ratio": 1.43,
+          "alt": {
+            "fr": "Dessin d'enfant n° 5 : un vélo en papiers colorés découpés et collés, sur un fond aux craies grasses.",
+            "en": "Child's drawing no. 5: a bike made of cut-out coloured paper, on an oil-pastel background."
+          }
+        },
+        {
+          "image": "images/works/25f",
+          "ratio": 1.43,
+          "alt": {
+            "fr": "Dessin d'enfant n° 6 : un vélo en papiers colorés découpés et collés, sur un fond aux craies grasses.",
+            "en": "Child's drawing no. 6: a bike made of cut-out coloured paper, on an oil-pastel background."
+          }
+        },
+        {
+          "image": "images/works/25g",
+          "ratio": 1.43,
+          "alt": {
+            "fr": "Dessin d'enfant n° 7 : un vélo en papiers colorés découpés et collés, sur un fond aux craies grasses.",
+            "en": "Child's drawing no. 7: a bike made of cut-out coloured paper, on an oil-pastel background."
+          }
+        },
+        {
+          "image": "images/works/25h",
+          "ratio": 1.43,
+          "alt": {
+            "fr": "Dessin d'enfant n° 8 : un vélo en papiers colorés découpés et collés, sur un fond aux craies grasses.",
+            "en": "Child's drawing no. 8: a bike made of cut-out coloured paper, on an oil-pastel background."
+          }
+        },
+        {
+          "image": "images/works/25i",
+          "ratio": 1.43,
+          "alt": {
+            "fr": "Dessin d'enfant n° 9 : un vélo en papiers colorés découpés et collés, sur un fond aux craies grasses.",
+            "en": "Child's drawing no. 9: a bike made of cut-out coloured paper, on an oil-pastel background."
+          }
+        },
+        {
+          "image": "images/works/25j",
+          "ratio": 1.43,
+          "alt": {
+            "fr": "Dessin d'enfant n° 10 : un vélo en papiers colorés découpés et collés, sur un fond aux craies grasses.",
+            "en": "Child's drawing no. 10: a bike made of cut-out coloured paper, on an oil-pastel background."
+          }
+        },
+        {
+          "image": "images/works/25k",
+          "ratio": 1.43,
+          "alt": {
+            "fr": "Dessin d'enfant n° 11 : un vélo en papiers colorés découpés et collés, sur un fond aux craies grasses.",
+            "en": "Child's drawing no. 11: a bike made of cut-out coloured paper, on an oil-pastel background."
+          }
+        },
+        {
+          "image": "images/works/25l",
+          "ratio": 1.43,
+          "alt": {
+            "fr": "Dessin d'enfant n° 12 : un vélo en papiers colorés découpés et collés, sur un fond aux craies grasses.",
+            "en": "Child's drawing no. 12: a bike made of cut-out coloured paper, on an oil-pastel background."
+          }
+        },
+        {
+          "image": "images/works/25m",
+          "ratio": 1.43,
+          "alt": {
+            "fr": "Dessin d'enfant n° 13 : un vélo en papiers colorés découpés et collés, sur un fond aux craies grasses.",
+            "en": "Child's drawing no. 13: a bike made of cut-out coloured paper, on an oil-pastel background."
+          }
+        },
+        {
+          "image": "images/works/25n",
+          "ratio": 1.43,
+          "alt": {
+            "fr": "Dessin d'enfant n° 14 : un vélo en papiers colorés découpés et collés, sur un fond aux craies grasses.",
+            "en": "Child's drawing no. 14: a bike made of cut-out coloured paper, on an oil-pastel background."
+          }
+        },
+        {
+          "image": "images/works/25o",
+          "ratio": 1.43,
+          "alt": {
+            "fr": "Dessin d'enfant n° 15 : un vélo en papiers colorés découpés et collés, sur un fond aux craies grasses.",
+            "en": "Child's drawing no. 15: a bike made of cut-out coloured paper, on an oil-pastel background."
+          }
+        },
+        {
+          "image": "images/works/25p",
+          "ratio": 1.43,
+          "alt": {
+            "fr": "Dessin d'enfant n° 16 : un vélo en papiers colorés découpés et collés, sur un fond aux craies grasses.",
+            "en": "Child's drawing no. 16: a bike made of cut-out coloured paper, on an oil-pastel background."
+          }
+        },
+        {
+          "image": "images/works/25q",
+          "ratio": 1.43,
+          "alt": {
+            "fr": "Dessin d'enfant n° 17 : un vélo en papiers colorés découpés et collés, sur un fond aux craies grasses.",
+            "en": "Child's drawing no. 17: a bike made of cut-out coloured paper, on an oil-pastel background."
+          }
+        },
+        {
+          "image": "images/works/25r",
+          "ratio": 1.43,
+          "alt": {
+            "fr": "Dessin d'enfant n° 18 : un vélo en papiers colorés découpés et collés, sur un fond aux craies grasses.",
+            "en": "Child's drawing no. 18: a bike made of cut-out coloured paper, on an oil-pastel background."
+          }
+        }
+      ]
+    },
+    "title": {
+      "fr": "Sans nom",
+      "en": "Sans nom"
+    },
+    "artist": "École de Stosswihr",
+    "year": 2026,
+    "technique": {
+      "fr": "Œuvre collective, papiers découpés et craies grasses",
+      "en": "Collective work, cut paper and oil pastels"
+    },
+    "text": {
+      "fr": "Cette œuvre collective réunit dix-sept dessins réalisés par les dix-sept élèves de moyenne et grande sections de l'école de Stosswihr, sous la conduite de leur enseignante, Margaux. Par la diversité des formes, des couleurs et des regards, elle montre combien le vélo occupe, dès l'enfance, une place particulière dans l'imaginaire.",
+      "en": "This collective work brings together seventeen drawings made by the seventeen pupils in the middle and upper kindergarten classes at the Stosswihr school, under the guidance of their teacher, Margaux. Through the diversity of its shapes, colours and perspectives, it shows how the bike holds a special place in the imagination from childhood onwards."
+    }
   }
 ]

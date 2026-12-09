@@ -162,7 +162,7 @@ export function initModal({ works, order, getLang }) {
     const work = byId.get(current), lang = getLang(), t = UI[lang];
     const items = mediaItems(work);
     if (img) img.alt = pick((items[sub] || items[0]).alt, lang);
-    $("m-num").textContent = `(${pad(work.id)}) / ${pad(order.length)}`;
+    $("m-num").textContent = `(${pad(order.indexOf(current) + 1)}) / ${pad(order.length)}`;
     $("m-num").setAttribute("aria-label", t.position(order.indexOf(current) + 1, order.length));
     $("m-title").textContent = pick(work.title, lang);
     $("m-artist").textContent = `${work.artist} · ${work.year}`;
