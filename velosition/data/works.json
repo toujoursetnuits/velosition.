@@ -1,0 +1,1039 @@
+[
+  {
+    "id": 1,
+    "type": "photo",
+    "series": {
+      "layout": "row",
+      "items": [
+        {
+          "image": "images/works/01a",
+          "ratio": 1.33,
+          "alt": {
+            "fr": "De nuit, rue Buhan à Bordeaux : deux personnes penchées sur des vélos garés contre une barrière.",
+            "en": "At night on rue Buhan in Bordeaux: two people leaning over bikes parked against a railing."
+          }
+        },
+        {
+          "image": "images/works/01b",
+          "ratio": 1.33,
+          "alt": {
+            "fr": "Deux cyclistes flous filent de nuit sous les lumières de la ville et les arbres éclairés.",
+            "en": "Two blurred cyclists ride at night under the city lights and illuminated trees."
+          }
+        }
+      ]
+    },
+    "title": {
+      "fr": "Salida del Chicho",
+      "en": "Salida del Chicho"
+    },
+    "artist": "Margaux V.",
+    "year": 2025,
+    "technique": {
+      "fr": "Photographie numérique, Bordeaux",
+      "en": "Digital photograph, Bordeaux"
+    },
+    "text": {
+      "fr": "",
+      "en": ""
+    }
+  },
+  {
+    "id": 2,
+    "type": "photo",
+    "image": "images/works/02",
+    "ratio": 0.75,
+    "alt": {
+      "fr": "Affichette sur une porte verte : « Merci de ne pas poser votre vélo sur la façade ».",
+      "en": "Sign on a green door: “Please do not lean your bike against the façade”."
+    },
+    "title": {
+      "fr": "Vélophobie",
+      "en": "Vélophobie"
+    },
+    "artist": "Salomé",
+    "year": 2025,
+    "technique": {
+      "fr": "Photographie numérique, Bordeaux",
+      "en": "Digital photograph, Bordeaux"
+    },
+    "text": {
+      "fr": "",
+      "en": ""
+    }
+  },
+  {
+    "id": 3,
+    "type": "photo",
+    "image": "images/works/03",
+    "ratio": 0.75,
+    "alt": {
+      "fr": "Vélo garé dans l'herbe, une sacoche accrochée au porte-bagages remplie de branches de mimosa.",
+      "en": "Bike parked on the grass, a pannier on the rack filled with sprigs of mimosa."
+    },
+    "title": {
+      "fr": "Cycliste amoureux.se",
+      "en": "Cycliste amoureux.se"
+    },
+    "artist": "Salomé",
+    "year": 2025,
+    "technique": {
+      "fr": "Photographie numérique, Pessac",
+      "en": "Digital photograph, Pessac"
+    },
+    "text": {
+      "fr": "",
+      "en": ""
+    }
+  },
+  {
+    "id": 4,
+    "type": "photo",
+    "image": "images/works/04",
+    "ratio": 0.75,
+    "alt": {
+      "fr": "Vélos turquoise à panier en osier alignés contre un muret de pierres, sous des pins.",
+      "en": "Turquoise bikes with wicker baskets lined up against a low stone wall, under pine trees."
+    },
+    "title": {
+      "fr": "Sans nom",
+      "en": "Sans nom"
+    },
+    "artist": "Salomé",
+    "year": 2024,
+    "technique": {
+      "fr": "Photographie numérique, Île de Bréhat",
+      "en": "Digital photograph, Île de Bréhat"
+    },
+    "text": {
+      "fr": "",
+      "en": ""
+    }
+  },
+  {
+    "id": 5,
+    "type": "painting",
+    "image": "images/works/05",
+    "ratio": 0.67,
+    "alt": {
+      "fr": "Collage de papier bleu marine découpé sur fond jaune : un cycliste au chapeau vu de face, silhouette simplifiée bordée de blanc.",
+      "en": "Collage of cut navy paper on a yellow background: a cyclist in a hat seen from the front, a simplified silhouette edged in white."
+    },
+    "title": {
+      "fr": "Vélo bleu sur fond jaune",
+      "en": "Vélo bleu sur fond jaune"
+    },
+    "artist": "Baptiste",
+    "year": 2026,
+    "technique": {
+      "fr": "Collage",
+      "en": "Collage"
+    },
+    "text": {
+      "fr": "Cette œuvre reproduit un collage réalisé un an plus tôt par la sœur de l'artiste, au Hamburger Bahnhof. L'original ayant été égaré, elle lui a demandé de le recréer à partir d'une photographie. Entre copie et réinterprétation, ce nouveau collage fait revivre une œuvre disparue tout en témoignant d'un lien fraternel.",
+      "en": "This work reproduces a collage made a year earlier by the artist's sister at the Hamburger Bahnhof. As the original had been lost, she asked him to recreate it from a photograph. Somewhere between copy and reinterpretation, this new collage brings a vanished work back to life while bearing witness to a bond between siblings."
+    }
+  },
+  {
+    "id": 6,
+    "type": "painting",
+    "image": "images/works/06",
+    "ratio": 1.36,
+    "alt": {
+      "fr": "Vélo découpé dans du papier noir et rouge, au cadre orné d'étoiles blanches et argentées, collé sur une page de carnet.",
+      "en": "Bicycle cut from black and red paper, its frame decorated with white and silver stars, glued onto a sketchbook page."
+    },
+    "title": {
+      "fr": "Vélo pour cubiste",
+      "en": "Vélo pour cubiste"
+    },
+    "artist": "Salomé",
+    "year": 2026,
+    "technique": {
+      "fr": "Technique mixte",
+      "en": "Mixed media"
+    },
+    "text": {
+      "fr": "",
+      "en": ""
+    }
+  },
+  {
+    "id": 7,
+    "type": "painting",
+    "image": "images/works/07",
+    "ratio": 1.37,
+    "alt": {
+      "fr": "Linogravure gris foncé sur papier beige : trois vélos identiques alignés, dans un cadre ondulé façon timbre-poste.",
+      "en": "Dark grey linocut on beige paper: three identical bikes in a row, inside a wavy frame like a postage stamp."
+    },
+    "title": {
+      "fr": "D'étapes en étapes",
+      "en": "D'étapes en étapes"
+    },
+    "artist": "Morgane",
+    "year": 2026,
+    "technique": {
+      "fr": "Linogravure sur papier",
+      "en": "Linocut on paper"
+    },
+    "text": {
+      "fr": "Librement inspirée de trois balades à vélo effectuées par l'artiste (aux Pays-Bas, à Annecy et au lac du Bourget), cette œuvre se présente comme une carte postale, un souvenir de vacances qui invite à prendre l'air, à prendre la route et à s'évader.",
+      "en": "Loosely inspired by three bike rides the artist took (in the Netherlands, in Annecy and at Lac du Bourget), this work takes the form of a postcard, a holiday keepsake that invites you to get some fresh air, hit the road and get away."
+    }
+  },
+  {
+    "id": 8,
+    "type": "photo",
+    "image": "images/works/08",
+    "ratio": 0.75,
+    "alt": {
+      "fr": "De nuit, une personne accroupie peint à la bombe un vélo en rose ; le phare du vélo éclaire la scène.",
+      "en": "At night, a crouching person spray-paints a bike pink; the bike's headlight lights up the scene."
+    },
+    "title": {
+      "fr": "attention, peinture fraîche !",
+      "en": "attention, peinture fraîche !"
+    },
+    "artist": "V.B.",
+    "year": 2024,
+    "technique": {
+      "fr": "Photographie numérique",
+      "en": "Digital photograph"
+    },
+    "text": {
+      "fr": "Prise à la volée lors d'une intervention nocturne, cette photographie saisit la transformation spontanée d'un vélo peint en rose à la bombe. Elle conserve la trace d'un geste furtif et révèle, dans l'obscurité, l'éclat inattendu de la couleur.",
+      "en": "Taken on the fly during a night-time intervention, this photograph captures the spontaneous transformation of a bike spray-painted pink. It keeps the trace of a furtive gesture and reveals, in the dark, the unexpected brightness of the colour."
+    }
+  },
+  {
+    "id": 9,
+    "type": "photo",
+    "image": "images/works/09",
+    "ratio": 0.75,
+    "alt": {
+      "fr": "En plein jour, une jeune femme allongée sur le trottoir repeint à la bombe le vélo rose qu'une autre personne tient debout.",
+      "en": "In broad daylight, a young woman lying on the pavement spray-paints the pink bike that someone else holds upright."
+    },
+    "title": {
+      "fr": "peinture (encore) fraîche !",
+      "en": "peinture (encore) fraîche !"
+    },
+    "artist": "V.B.",
+    "year": 2024,
+    "technique": {
+      "fr": "Photographie numérique",
+      "en": "Digital photograph"
+    },
+    "text": {
+      "fr": "",
+      "en": ""
+    }
+  },
+  {
+    "id": 10,
+    "type": "photo",
+    "image": "images/works/10",
+    "ratio": 0.75,
+    "alt": {
+      "fr": "Un homme en djellaba passe à vélo devant un rempart crénelé ocre et des maisons blanches aux volets bleus, à Essaouira.",
+      "en": "A man in a djellaba cycles past an ochre crenellated rampart and white houses with blue shutters in Essaouira."
+    },
+    "title": {
+      "fr": "Sans nom",
+      "en": "Sans nom"
+    },
+    "artist": "Salomé",
+    "year": 2026,
+    "technique": {
+      "fr": "Photographie numérique, Essaouira",
+      "en": "Digital photograph, Essaouira"
+    },
+    "text": {
+      "fr": "",
+      "en": ""
+    }
+  },
+  {
+    "id": 11,
+    "type": "photo",
+    "image": "images/works/11",
+    "ratio": 1.33,
+    "alt": {
+      "fr": "Photographie de famille : une petite fille casquée sur son vélo à côté de son grand-père sur un VTT, devant une maison.",
+      "en": "Family photograph: a little girl in a helmet on her bike next to her grandfather on a mountain bike, in front of a house."
+    },
+    "title": {
+      "fr": "Sans nom",
+      "en": "Sans nom"
+    },
+    "artist": "Andrée Henard, dite Dédée",
+    "year": "années 2000",
+    "technique": {
+      "fr": "",
+      "en": ""
+    },
+    "text": {
+      "fr": "À droite, Daniel Henard ; à gauche, Salomé Frieh.",
+      "en": "On the right, Daniel Henard; on the left, Salomé Frieh."
+    }
+  },
+  {
+    "id": 12,
+    "type": "photo",
+    "image": "images/works/12",
+    "ratio": 1.5,
+    "alt": {
+      "fr": "Gros plan d'un cycliste en cuissard noir sur un vélo blanc, un croissant glissé dans la poche arrière, devant un mur rouge.",
+      "en": "Close-up of a cyclist in black bib shorts on a white bike, a croissant tucked into the back pocket, against a red wall."
+    },
+    "title": {
+      "fr": "French morning ride",
+      "en": "French morning ride"
+    },
+    "artist": "Tolo",
+    "year": 2026,
+    "technique": {
+      "fr": "Photographie numérique",
+      "en": "Digital photograph"
+    },
+    "text": {
+      "fr": "",
+      "en": ""
+    }
+  },
+  {
+    "id": 13,
+    "type": "photo",
+    "series": {
+      "layout": "row",
+      "items": [
+        {
+          "image": "images/works/13a",
+          "ratio": 1.5,
+          "alt": {
+            "fr": "Deux cyclistes sur une piste bordée de pins, sous un ciel bleu.",
+            "en": "Two cyclists on a path lined with pine trees, under a blue sky."
+          }
+        },
+        {
+          "image": "images/works/13b",
+          "ratio": 1.5,
+          "alt": {
+            "fr": "Le visage souriant d'une cycliste reflété dans le rétroviseur rond d'un vélo.",
+            "en": "A cyclist's smiling face reflected in a bike's round mirror."
+          }
+        },
+        {
+          "image": "images/works/13c",
+          "ratio": 1.5,
+          "alt": {
+            "fr": "Deux cyclistes traversent une forêt de pins sur une piste ombragée.",
+            "en": "Two cyclists ride through a pine forest on a shaded path."
+          }
+        }
+      ]
+    },
+    "title": {
+      "fr": "Balades",
+      "en": "Balades"
+    },
+    "artist": "Tolo",
+    "year": 2026,
+    "technique": {
+      "fr": "Série de photographies numériques",
+      "en": "Series of digital photographs"
+    },
+    "text": {
+      "fr": "",
+      "en": ""
+    }
+  },
+  {
+    "id": 14,
+    "type": "photo",
+    "series": {
+      "layout": "stack",
+      "items": [
+        {
+          "image": "images/works/14a",
+          "ratio": 1.5,
+          "alt": {
+            "fr": "Silhouette d'un cycliste sur un vélo de route au coucher du soleil, fond flou de vitesse.",
+            "en": "Silhouette of a cyclist on a road bike at sunset, background blurred by speed."
+          }
+        },
+        {
+          "image": "images/works/14b",
+          "ratio": 1.5,
+          "alt": {
+            "fr": "Vue plongeante sur le guidon d'un vélo de route et son compteur, la route filant en dessous.",
+            "en": "Looking down at a road bike's handlebars and computer, the road rushing by below."
+          }
+        },
+        {
+          "image": "images/works/14c",
+          "ratio": 1.5,
+          "alt": {
+            "fr": "Une cycliste casquée file sur une route forestière, la végétation floue autour d'elle.",
+            "en": "A helmeted cyclist speeds along a forest road, the greenery blurred around her."
+          }
+        }
+      ]
+    },
+    "title": {
+      "fr": "Vitesse",
+      "en": "Vitesse"
+    },
+    "artist": "Tolo",
+    "year": 2026,
+    "technique": {
+      "fr": "Série de photographies numériques",
+      "en": "Series of digital photographs"
+    },
+    "text": {
+      "fr": "",
+      "en": ""
+    }
+  },
+  {
+    "id": 15,
+    "type": "photo",
+    "image": "images/works/15",
+    "ratio": 1.33,
+    "alt": {
+      "fr": "Gros plan d'une roue de vélo aux rayons cassés et tordus.",
+      "en": "Close-up of a bicycle wheel with broken, twisted spokes."
+    },
+    "title": {
+      "fr": "Fragiles rayons",
+      "en": "Fragiles rayons"
+    },
+    "artist": "Margaux V.",
+    "year": 2026,
+    "technique": {
+      "fr": "Photographie numérique, Grenoble",
+      "en": "Digital photograph, Grenoble"
+    },
+    "text": {
+      "fr": "Dans cette photographie, les rayons brisés interrompent la mécanique du mouvement. Habituellement synonymes d'élan et de liberté, ils révèlent ici la vulnérabilité du vélo, objet fragile malgré la solidité apparente de sa structure.",
+      "en": "In this photograph, the broken spokes interrupt the mechanics of movement. Usually synonymous with momentum and freedom, here they reveal the vulnerability of the bike, a fragile object despite the apparent solidity of its structure."
+    }
+  },
+  {
+    "id": 16,
+    "type": "photo",
+    "image": "images/works/16",
+    "ratio": 1.34,
+    "alt": {
+      "fr": "Jambes d'une personne en jupe et mocassins sur un appareil de fitness vert d'un parc public.",
+      "en": "Legs of a person in a skirt and loafers on a green fitness machine in a public park."
+    },
+    "title": {
+      "fr": "Mobilier urbain",
+      "en": "Mobilier urbain"
+    },
+    "artist": "Margaux V.",
+    "year": 2026,
+    "technique": {
+      "fr": "Photographie numérique, Paris",
+      "en": "Digital photograph, Paris"
+    },
+    "text": {
+      "fr": "",
+      "en": ""
+    }
+  },
+  {
+    "id": 17,
+    "type": "drawing",
+    "series": {
+      "layout": "row",
+      "items": [
+        {
+          "image": "images/works/17a",
+          "ratio": 0.64,
+          "alt": {
+            "fr": "Dessin : une cycliste vue de face, silhouette bleu nuit sur une roue verte, encadrée de rouge, sur un fond semé de petites croix.",
+            "en": "Drawing: a cyclist seen from the front, a navy silhouette on a green wheel, framed in red, on a background scattered with small crosses."
+          }
+        },
+        {
+          "image": "images/works/17b",
+          "ratio": 0.69,
+          "alt": {
+            "fr": "Dessin : un vélo bordeaux vu de trois quarts, grande roue aux rayons bleus, encadré de bleu, sur un fond à pois rouges.",
+            "en": "Drawing: a burgundy bike seen at an angle, a large wheel with blue spokes, framed in blue, on a red polka-dot background."
+          }
+        },
+        {
+          "image": "images/works/17c",
+          "ratio": 0.69,
+          "alt": {
+            "fr": "Dessin : une cycliste vue d'en haut, short bleu et jambes rouges, guidon au premier plan, encadrée de bordeaux, sous une pluie de traits verts.",
+            "en": "Drawing: a cyclist seen from above, blue shorts and red legs, handlebars in the foreground, framed in burgundy, under a rain of green dashes."
+          }
+        }
+      ]
+    },
+    "title": {
+      "fr": "Triptyque cycliste",
+      "en": "Triptyque cycliste"
+    },
+    "artist": "Salomé",
+    "year": 2025,
+    "technique": {
+      "fr": "Feutres sur papier",
+      "en": "Felt-tip pens on paper"
+    },
+    "text": {
+      "fr": "Ce triptyque emblématique marque un tournant dans le travail de l'artiste. Elle le considère comme le point de départ d'une série consacrée au vélo, motif qui deviendra central dans son œuvre. Particulièrement cher à ses yeux, il a longtemps été exposé dans l'appartement qu'elle partageait avec ses colocataires, s'inscrivant ainsi dans leur quotidien et leur histoire commune.",
+      "en": "This emblematic triptych marks a turning point in the artist's work. She sees it as the starting point of a series devoted to the bicycle, a motif that would become central to her practice. Particularly dear to her, it hung for a long time in the flat she shared with her flatmates, becoming part of their daily life and shared history."
+    }
+  },
+  {
+    "id": 18,
+    "type": "photo",
+    "series": {
+      "layout": "grid",
+      "items": [
+        {
+          "image": "images/works/18a",
+          "ratio": 1.34,
+          "alt": {
+            "fr": "Deux cyclistes en ponchos de pluie, capuche sur la tête, sur un bac, sous un ciel nuageux.",
+            "en": "Two cyclists in rain ponchos, hoods up, on a ferry under a cloudy sky."
+          }
+        },
+        {
+          "image": "images/works/18b",
+          "ratio": 1.34,
+          "alt": {
+            "fr": "Un groupe de cyclistes avec un drapeau à un carrefour de campagne, près des panneaux Bourg et Le Rigalet.",
+            "en": "A group of cyclists with a flag at a country crossroads, by the signs for Bourg and Le Rigalet."
+          }
+        },
+        {
+          "image": "images/works/18c",
+          "ratio": 1.34,
+          "alt": {
+            "fr": "Pause en terrasse : cinq cyclistes souriantes autour d'une table de café, un casque posé au milieu.",
+            "en": "A café stop: five smiling cyclists around a terrace table, a helmet in the middle."
+          }
+        },
+        {
+          "image": "images/works/18d",
+          "ratio": 1.33,
+          "alt": {
+            "fr": "Vue floue vers le bas sur une pédale et une sacoche bleue, la route défilant sous le vélo.",
+            "en": "A blurred view down at a pedal and a blue pannier, the road rushing beneath the bike."
+          }
+        },
+        {
+          "image": "images/works/18e",
+          "ratio": 0.75,
+          "alt": {
+            "fr": "Vue plongeante sur une roue avant et un porte-bagages chargé d'un sac jaune, au bord de l'herbe.",
+            "en": "Looking down at a front wheel and a rack loaded with a yellow bag, at the edge of the grass."
+          }
+        },
+        {
+          "image": "images/works/18f",
+          "ratio": 1.33,
+          "alt": {
+            "fr": "Ravitaillement au coucher du soleil : une bénévole en veste rouge sert des boissons aux cyclistes casquées, près d'un panneau vélo.",
+            "en": "A refreshment stop at sunset: a volunteer in a red jacket serves drinks to helmeted cyclists, next to a bike-route sign."
+          }
+        },
+        {
+          "image": "images/works/18g",
+          "ratio": 1.42,
+          "alt": {
+            "fr": "Photo de groupe des participant·es devant un mur peint « C'était le Vire Girondin 2025 ».",
+            "en": "Group photo of the participants in front of a mural reading “C'était le Vire Girondin 2025”."
+          }
+        },
+        {
+          "image": "images/works/18h",
+          "ratio": 0.75,
+          "alt": {
+            "fr": "Une cycliste casquée pose avec son vélo devant les vignes du Château Beau-Séjour Bécot.",
+            "en": "A helmeted cyclist poses with her bike in front of the Château Beau-Séjour Bécot vineyards."
+          }
+        },
+        {
+          "image": "images/works/18i",
+          "ratio": 1.33,
+          "alt": {
+            "fr": "Quatre cyclistes en lunettes de soleil posent avec leurs vélos devant des vignes aux feuilles jaunies, sous un ciel bleu.",
+            "en": "Four cyclists in sunglasses pose with their bikes in front of yellowing vines, under a blue sky."
+          }
+        },
+        {
+          "image": "images/works/18j",
+          "ratio": 0.75,
+          "alt": {
+            "fr": "Une cycliste rit en se retournant, sur une route de campagne au coucher du soleil.",
+            "en": "A cyclist laughs as she looks back, on a country road at sunset."
+          }
+        }
+      ],
+      "rows": [
+        3,
+        4,
+        3
+      ]
+    },
+    "title": {
+      "fr": "AVMC",
+      "en": "AVMC"
+    },
+    "artist": "Salomé, V.B.",
+    "year": 2025,
+    "technique": {
+      "fr": "Série de photographies numériques",
+      "en": "Series of digital photographs"
+    },
+    "text": {
+      "fr": "Cette série retrace les trois jours de l'édition 2025 « À vélo contre la muco », course girondine, menés au profit de la recherche contre la mucoviscidose. Au-delà de la performance sportive, ces images témoignent surtout d'une aventure collective faisant du vélo un instrument de solidarité et d'engagement.",
+      "en": "This series follows the three days of the 2025 edition of “À vélo contre la muco”, a ride across the Gironde held to raise funds for cystic fibrosis research. Beyond the sporting achievement, these images above all bear witness to a collective adventure that makes the bike an instrument of solidarity and commitment."
+    }
+  },
+  {
+    "id": 19,
+    "type": "print",
+    "image": "images/works/19",
+    "ratio": 1.37,
+    "alt": {
+      "fr": "Quatre impressions de linogravure noires sur papier jaune, chacune montrant un vélo aux roues en spirale ; les encrages sont irréguliers.",
+      "en": "Four black linocut prints on yellow paper, each showing a bike with spiral wheels; the inking is uneven."
+    },
+    "title": {
+      "fr": "Lino façon pop art",
+      "en": "Lino façon pop art"
+    },
+    "artist": "Salomé",
+    "year": 2026,
+    "technique": {
+      "fr": "Linogravure sur papier",
+      "en": "Linocut on paper"
+    },
+    "text": {
+      "fr": "Inspirée par l'esthétique du pop art, l'œuvre marque aussi un retour à une pratique directe et spontanée. Les encrages irréguliers, les impressions brouillonnes et les essais manqués sont volontairement exposés : loin d'être dissimulés, ces accidents témoignent du processus de création.",
+      "en": "Inspired by the pop art aesthetic, the work also marks a return to a direct, spontaneous practice. The uneven inking, messy prints and failed attempts are deliberately on show: far from being hidden, these accidents bear witness to the creative process."
+    }
+  },
+  {
+    "id": 20,
+    "type": "photo",
+    "series": {
+      "layout": "grid",
+      "items": [
+        {
+          "image": "images/works/20a",
+          "ratio": 1.5,
+          "alt": {
+            "fr": "Dans un cortège de manifestation, un homme pousse un vélo noir au milieu de la foule, un drapeau vert flotte à droite.",
+            "en": "In a protest march, a man pushes a black bike through the crowd, a green flag flying on the right."
+          }
+        },
+        {
+          "image": "images/works/20b",
+          "ratio": 1.5,
+          "alt": {
+            "fr": "Des manifestant·es s'embrassent et discutent sur le trottoir, un vélo blanc à leurs côtés.",
+            "en": "Protesters hug and chat on the pavement, a white bike beside them."
+          }
+        },
+        {
+          "image": "images/works/20c",
+          "ratio": 1.5,
+          "alt": {
+            "fr": "Devant une banque, des cyclistes, dont un enfant casqué, distribuent des tracts.",
+            "en": "In front of a bank, cyclists, including a child in a helmet, hand out leaflets."
+          }
+        },
+        {
+          "image": "images/works/20d",
+          "ratio": 1.5,
+          "alt": {
+            "fr": "Un jeune homme fait une roue arrière sur un vélo bleu devant la foule d'un rassemblement.",
+            "en": "A young man pulls a wheelie on a blue bike in front of a rally crowd."
+          }
+        },
+        {
+          "image": "images/works/20e",
+          "ratio": 1.5,
+          "alt": {
+            "fr": "Le même cycliste en roue arrière, souriant, devant les drapeaux du rassemblement.",
+            "en": "The same cyclist mid-wheelie, smiling, in front of the rally flags."
+          }
+        }
+      ],
+      "rows": [
+        3,
+        2
+      ]
+    },
+    "title": {
+      "fr": "Sans nom",
+      "en": "Sans nom"
+    },
+    "artist": "Clara",
+    "year": "2023–2025",
+    "technique": {
+      "fr": "Série photographique, Bordeaux",
+      "en": "Photographic series, Bordeaux"
+    },
+    "text": {
+      "fr": "Prises lors de différentes manifestations à Bordeaux, ces photographies montrent le vélo au cœur des mobilisations collectives. Moyen de déplacement, compagnon de cortège ou support de revendication, il devient un acteur à part entière de l'espace public.",
+      "en": "Taken at various protests in Bordeaux, these photographs show the bike at the heart of collective action. A means of transport, a companion in the march or a support for demands, it becomes a full player in public space."
+    }
+  },
+  {
+    "id": 21,
+    "type": "drawing",
+    "image": "images/works/21",
+    "ratio": 0.8,
+    "alt": {
+      "fr": "Dessin aux feutres violet et rose : une personne à vélo porte une baguette géante, au-dessus d'une grille de calendrier.",
+      "en": "Purple and pink marker drawing: a person on a bike carries a giant baguette, above a calendar grid."
+    },
+    "title": {
+      "fr": "Calendrier",
+      "en": "Calendrier"
+    },
+    "artist": "Salomé",
+    "year": 2025,
+    "technique": {
+      "fr": "Dessin aux feutres",
+      "en": "Marker drawing"
+    },
+    "text": {
+      "fr": "",
+      "en": ""
+    }
+  },
+  {
+    "id": 22,
+    "type": "photo",
+    "series": {
+      "layout": "row",
+      "items": [
+        {
+          "image": "images/works/22a",
+          "ratio": 1.5,
+          "alt": {
+            "fr": "Dans une rue de Bordeaux, deux jeunes femmes souriantes en écharpe, l'une à pied, l'autre sur un vélo à panier.",
+            "en": "On a Bordeaux street, two smiling young women in scarves, one walking, the other on a bike with a basket."
+          }
+        },
+        {
+          "image": "images/works/22b",
+          "ratio": 1.5,
+          "alt": {
+            "fr": "De profil, une jeune femme emmitouflée dans une grande écharpe pousse son vélo à panier devant une façade en pierre.",
+            "en": "In profile, a young woman wrapped in a large scarf walks her basket bike past a stone façade."
+          }
+        }
+      ]
+    },
+    "title": {
+      "fr": "Sans nom",
+      "en": "Sans nom"
+    },
+    "artist": "Clara",
+    "year": 2024,
+    "technique": {
+      "fr": "Photographie",
+      "en": "Photograph"
+    },
+    "text": {
+      "fr": "",
+      "en": ""
+    }
+  },
+  {
+    "id": 23,
+    "type": "sculpture",
+    "image": "images/works/23",
+    "ratio": 1.18,
+    "alt": {
+      "fr": "Petite sculpture de vélo en fil de fer accrochée à une porte blanche ; le cadre est entouré de fil bleu et une perle orange orne le guidon.",
+      "en": "Small wire bicycle sculpture hung on a white door; the frame is wrapped in blue thread and an orange bead decorates the handlebars."
+    },
+    "title": {
+      "fr": "Fer vêtu",
+      "en": "Fer vêtu"
+    },
+    "artist": "Salomé",
+    "year": 2026,
+    "technique": {
+      "fr": "Sculpture en fer",
+      "en": "Iron sculpture"
+    },
+    "text": {
+      "fr": "Cette sculpture explore la matérialité du vélo à travers un jeu de matières et de couleurs. Le fil de fer évoque le métal du cadre, tandis que les fils colorés rappellent les vélos qui peuplent l'univers de l'artiste.",
+      "en": "This sculpture explores the materiality of the bike through an interplay of materials and colours. The wire evokes the metal of the frame, while the coloured threads recall the bikes that populate the artist's world."
+    }
+  },
+  {
+    "id": 24,
+    "type": "photo",
+    "series": {
+      "layout": "grid",
+      "items": [
+        {
+          "image": "images/works/24a",
+          "ratio": 0.75,
+          "alt": {
+            "fr": "Le pont d'un ferry sous un ciel bleu, chaises et tables vides face à la mer.",
+            "en": "A ferry deck under a blue sky, empty chairs and tables facing the sea."
+          }
+        },
+        {
+          "image": "images/works/24b",
+          "ratio": 1.33,
+          "alt": {
+            "fr": "Une jeune femme en lunettes de soleil de sport sourit sur le pont du ferry.",
+            "en": "A young woman in sports sunglasses smiles on the ferry deck."
+          }
+        },
+        {
+          "image": "images/works/24c",
+          "ratio": 0.75,
+          "alt": {
+            "fr": "Vue d'en haut d'un petit-déjeuner de camping sur une table de pique-nique : muesli, café, réchaud.",
+            "en": "Top-down view of a camping breakfast on a picnic table: muesli, coffee, camping stove."
+          }
+        },
+        {
+          "image": "images/works/24d",
+          "ratio": 0.75,
+          "alt": {
+            "fr": "Assise sur une passerelle au-dessus d'un ruisseau, une jeune femme prépare son repas sur un réchaud.",
+            "en": "Sitting on a footbridge over a stream, a young woman prepares her meal on a camping stove."
+          }
+        },
+        {
+          "image": "images/works/24e",
+          "ratio": 1.33,
+          "alt": {
+            "fr": "Au camping, une jeune femme mange assise dans l'herbe, devant deux vélos chargés et une tente.",
+            "en": "At a campsite, a young woman eats sitting on the grass, in front of two loaded bikes and a tent."
+          }
+        },
+        {
+          "image": "images/works/24f",
+          "ratio": 0.75,
+          "alt": {
+            "fr": "Deux amies souriantes posent avec leurs vélos chargés de sacoches sur la pelouse d'un camping.",
+            "en": "Two smiling friends pose with their pannier-laden bikes on a campsite lawn."
+          }
+        },
+        {
+          "image": "images/works/24g",
+          "ratio": 0.75,
+          "alt": {
+            "fr": "Des vélos garés en désordre devant une façade de briques à Copenhague.",
+            "en": "Bikes parked haphazardly in front of a brick façade in Copenhagen."
+          }
+        }
+      ],
+      "rows": [
+        2,
+        5
+      ],
+      "justify": true
+    },
+    "title": {
+      "fr": "Hambourg à Copenhague",
+      "en": "Hambourg à Copenhague"
+    },
+    "artist": "Salomé",
+    "year": 2026,
+    "technique": {
+      "fr": "Série de photographies numériques, Allemagne, Danemark",
+      "en": "Series of digital photographs, Germany, Denmark"
+    },
+    "text": {
+      "fr": "Cette série est constituée d'archives personnelles du premier « vrai » voyage à vélo de l'artiste, avec son amie Chloé. Entre challenge sportif, surtout l'occasion de traverser deux pays, de découvrir les joies de prendre le temps, et de vivre dehors le temps d'une semaine.",
+      "en": "This series is made up of personal archives from the artist's first “real” cycling trip, with her friend Chloé. Part sporting challenge, it was above all a chance to cross two countries, to discover the joys of taking one's time, and to live outdoors for a week."
+    }
+  },
+  {
+    "id": 25,
+    "type": "drawing",
+    "series": {
+      "layout": "grid",
+      "rows": [
+        4,
+        4,
+        4,
+        4,
+        2
+      ],
+      "gap": 1.2,
+      "items": [
+        {
+          "image": "images/works/25a",
+          "ratio": 1.43,
+          "alt": {
+            "fr": "Dessin d'enfant n° 1 : un vélo en papiers colorés découpés et collés, sur un fond aux craies grasses.",
+            "en": "Child's drawing no. 1: a bike made of cut-out coloured paper, on an oil-pastel background."
+          }
+        },
+        {
+          "image": "images/works/25b",
+          "ratio": 1.43,
+          "alt": {
+            "fr": "Dessin d'enfant n° 2 : un vélo en papiers colorés découpés et collés, sur un fond aux craies grasses.",
+            "en": "Child's drawing no. 2: a bike made of cut-out coloured paper, on an oil-pastel background."
+          }
+        },
+        {
+          "image": "images/works/25c",
+          "ratio": 1.43,
+          "alt": {
+            "fr": "Dessin d'enfant n° 3 : un vélo en papiers colorés découpés et collés, sur un fond aux craies grasses.",
+            "en": "Child's drawing no. 3: a bike made of cut-out coloured paper, on an oil-pastel background."
+          }
+        },
+        {
+          "image": "images/works/25d",
+          "ratio": 1.43,
+          "alt": {
+            "fr": "Dessin d'enfant n° 4 : un vélo en papiers colorés découpés et collés, sur un fond aux craies grasses.",
+            "en": "Child's drawing no. 4: a bike made of cut-out coloured paper, on an oil-pastel background."
+          }
+        },
+        {
+          "image": "images/works/25e",
+          "ratio": 1.43,
+          "alt": {
+            "fr": "Dessin d'enfant n° 5 : un vélo en papiers colorés découpés et collés, sur un fond aux craies grasses.",
+            "en": "Child's drawing no. 5: a bike made of cut-out coloured paper, on an oil-pastel background."
+          }
+        },
+        {
+          "image": "images/works/25f",
+          "ratio": 1.43,
+          "alt": {
+            "fr": "Dessin d'enfant n° 6 : un vélo en papiers colorés découpés et collés, sur un fond aux craies grasses.",
+            "en": "Child's drawing no. 6: a bike made of cut-out coloured paper, on an oil-pastel background."
+          }
+        },
+        {
+          "image": "images/works/25g",
+          "ratio": 1.43,
+          "alt": {
+            "fr": "Dessin d'enfant n° 7 : un vélo en papiers colorés découpés et collés, sur un fond aux craies grasses.",
+            "en": "Child's drawing no. 7: a bike made of cut-out coloured paper, on an oil-pastel background."
+          }
+        },
+        {
+          "image": "images/works/25h",
+          "ratio": 1.43,
+          "alt": {
+            "fr": "Dessin d'enfant n° 8 : un vélo en papiers colorés découpés et collés, sur un fond aux craies grasses.",
+            "en": "Child's drawing no. 8: a bike made of cut-out coloured paper, on an oil-pastel background."
+          }
+        },
+        {
+          "image": "images/works/25i",
+          "ratio": 1.43,
+          "alt": {
+            "fr": "Dessin d'enfant n° 9 : un vélo en papiers colorés découpés et collés, sur un fond aux craies grasses.",
+            "en": "Child's drawing no. 9: a bike made of cut-out coloured paper, on an oil-pastel background."
+          }
+        },
+        {
+          "image": "images/works/25j",
+          "ratio": 1.43,
+          "alt": {
+            "fr": "Dessin d'enfant n° 10 : un vélo en papiers colorés découpés et collés, sur un fond aux craies grasses.",
+            "en": "Child's drawing no. 10: a bike made of cut-out coloured paper, on an oil-pastel background."
+          }
+        },
+        {
+          "image": "images/works/25k",
+          "ratio": 1.43,
+          "alt": {
+            "fr": "Dessin d'enfant n° 11 : un vélo en papiers colorés découpés et collés, sur un fond aux craies grasses.",
+            "en": "Child's drawing no. 11: a bike made of cut-out coloured paper, on an oil-pastel background."
+          }
+        },
+        {
+          "image": "images/works/25l",
+          "ratio": 1.43,
+          "alt": {
+            "fr": "Dessin d'enfant n° 12 : un vélo en papiers colorés découpés et collés, sur un fond aux craies grasses.",
+            "en": "Child's drawing no. 12: a bike made of cut-out coloured paper, on an oil-pastel background."
+          }
+        },
+        {
+          "image": "images/works/25m",
+          "ratio": 1.43,
+          "alt": {
+            "fr": "Dessin d'enfant n° 13 : un vélo en papiers colorés découpés et collés, sur un fond aux craies grasses.",
+            "en": "Child's drawing no. 13: a bike made of cut-out coloured paper, on an oil-pastel background."
+          }
+        },
+        {
+          "image": "images/works/25n",
+          "ratio": 1.43,
+          "alt": {
+            "fr": "Dessin d'enfant n° 14 : un vélo en papiers colorés découpés et collés, sur un fond aux craies grasses.",
+            "en": "Child's drawing no. 14: a bike made of cut-out coloured paper, on an oil-pastel background."
+          }
+        },
+        {
+          "image": "images/works/25o",
+          "ratio": 1.43,
+          "alt": {
+            "fr": "Dessin d'enfant n° 15 : un vélo en papiers colorés découpés et collés, sur un fond aux craies grasses.",
+            "en": "Child's drawing no. 15: a bike made of cut-out coloured paper, on an oil-pastel background."
+          }
+        },
+        {
+          "image": "images/works/25p",
+          "ratio": 1.43,
+          "alt": {
+            "fr": "Dessin d'enfant n° 16 : un vélo en papiers colorés découpés et collés, sur un fond aux craies grasses.",
+            "en": "Child's drawing no. 16: a bike made of cut-out coloured paper, on an oil-pastel background."
+          }
+        },
+        {
+          "image": "images/works/25q",
+          "ratio": 1.43,
+          "alt": {
+            "fr": "Dessin d'enfant n° 17 : un vélo en papiers colorés découpés et collés, sur un fond aux craies grasses.",
+            "en": "Child's drawing no. 17: a bike made of cut-out coloured paper, on an oil-pastel background."
+          }
+        },
+        {
+          "image": "images/works/25r",
+          "ratio": 1.43,
+          "alt": {
+            "fr": "Dessin d'enfant n° 18 : un vélo en papiers colorés découpés et collés, sur un fond aux craies grasses.",
+            "en": "Child's drawing no. 18: a bike made of cut-out coloured paper, on an oil-pastel background."
+          }
+        }
+      ]
+    },
+    "title": {
+      "fr": "Sans nom",
+      "en": "Sans nom"
+    },
+    "artist": "École de Stosswihr",
+    "year": 2026,
+    "technique": {
+      "fr": "Œuvre collective, papiers découpés et craies grasses",
+      "en": "Collective work, cut paper and oil pastels"
+    },
+    "text": {
+      "fr": "Cette œuvre collective réunit dix-sept dessins réalisés par les dix-sept élèves de moyenne et grande sections de l'école de Stosswihr, sous la conduite de leur enseignante, Margaux. Par la diversité des formes, des couleurs et des regards, elle montre combien le vélo occupe, dès l'enfance, une place particulière dans l'imaginaire.",
+      "en": "This collective work brings together seventeen drawings made by the seventeen pupils in the middle and upper kindergarten classes at the Stosswihr school, under the guidance of their teacher, Margaux. Through the diversity of its shapes, colours and perspectives, it shows how the bike holds a special place in the imagination from childhood onwards."
+    }
+  }
+]

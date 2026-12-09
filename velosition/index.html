@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr" data-tone="light">
+<head>
+  <meta charset="UTF-8">
+  <!-- l'adresse doit finir par « / » pour que les chemins relatifs (css/, js/, data/) fonctionnent -->
+  <script>if (!location.pathname.endsWith("/") && !location.pathname.endsWith(".html")) location.replace(location.pathname + "/" + location.search + location.hash)</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Vélo'sition – Étage Voltaire</title>
+  <meta name="description" content="Vélo'sition, exposition virtuelle de l'Étage Voltaire : une vingtaine d'œuvres autour du vélo en ville, présentées du 18 au 29 novembre 2026 au 210 Bd Voltaire, Paris 11.">
+  <meta name="theme-color" content="#ff65e7">
+
+  <link rel="canonical" href="https://velosition-rust.vercel.app/velosition/">
+  <link rel="alternate" hreflang="fr" href="https://velosition-rust.vercel.app/velosition/?lang=fr">
+  <link rel="alternate" hreflang="en" href="https://velosition-rust.vercel.app/velosition/?lang=en">
+  <link rel="alternate" hreflang="x-default" href="https://velosition-rust.vercel.app/velosition/">
+
+  <!-- Partage sur les réseaux -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Étage Voltaire">
+  <meta property="og:title" content="Vélo'sition – Étage Voltaire">
+  <meta property="og:description" content="Vélo'sition, exposition virtuelle de l'Étage Voltaire : une vingtaine d'œuvres autour du vélo en ville, présentées du 18 au 29 novembre 2026 au 210 Bd Voltaire, Paris 11.">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:url" content="https://velosition-rust.vercel.app/velosition/">
+  <meta property="og:image" content="https://velosition-rust.vercel.app/velosition/images/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Vélo'sition, 18 au 29 novembre 2026, Étage Voltaire">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Vélo'sition – Étage Voltaire">
+  <meta name="twitter:description" content="Vélo'sition, exposition virtuelle de l'Étage Voltaire : une vingtaine d'œuvres autour du vélo en ville, présentées du 18 au 29 novembre 2026 au 210 Bd Voltaire, Paris 11.">
+  <meta name="twitter:image" content="https://velosition-rust.vercel.app/velosition/images/og.jpg">
+
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+  <link rel="preload" href="fonts/dm-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="modulepreload" href="js/render.js">
+  <link rel="modulepreload" href="js/doodles.js">
+  <link rel="modulepreload" href="js/i18n.js">
+  <link rel="modulepreload" href="js/modal.js">
+  <script>document.documentElement.classList.add("js")</script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#route" data-i18n="skip">Aller au parcours</a>
+
+  <!-- filtres « tracé à la main » des gribouillis -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <filter id="rough" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="4"/></filter>
+    <filter id="rough2" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".06" numOctaves="2" seed="9" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.6"/></filter>
+  </svg>
+
+  <!-- ========== BARRE DU HAUT ========== -->
+  <header class="bar">
+    <a class="brand" href="#top">Étage Voltaire.</a>
+    <div class="bar-r">
+      <span class="cnt" id="cnt" aria-hidden="true"></span>
+      <div class="lang" role="group" aria-label="Langue" data-i18n-aria="langGroup">
+        <button type="button" data-l="fr" lang="fr" aria-pressed="true">FR</button>
+        <button type="button" data-l="en" lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+    <div class="prog" id="prog" aria-hidden="true"></div>
+  </header>
+
+  <!-- Les textes ci-dessous sont un repli en français (page lisible avant le JavaScript) :
+       la source à modifier est js/i18n.js -->
+  <main id="main">
+    <!-- ========== HERO ========== -->
+    <section class="hero zone" id="top" data-zone="flyer">
+      <div class="dd-layer" data-scene="hero"></div>
+      <div class="wrap">
+        <h1 class="title">Vélo'sition</h1>
+        <div class="hero-row">
+          <p class="sub" data-i18n="sub">Une exposition intimiste pour les amoureux.ses du vélo et de ce qu'il représente : liberté, créativité, évasion.</p>
+          <div class="info">
+            <p class="pill" data-i18n="date">18 au 29 novembre 2026</p>
+            <address class="addr"><span data-i18n="addr1">ÉTAGE VOLTAIRE,</span><span data-i18n="addr2">210 Bd Voltaire, Paris 11.</span></address>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== MOT DE LA COMMISSAIRE ========== -->
+    <section class="intro zone e" data-zone="blush" data-edge="1" aria-labelledby="intro-title">
+      <div class="dd-layer" data-scene="intro"></div>
+      <div class="wrap">
+        <h2 class="label" id="intro-title" data-i18n="cur">Mot de la commissaire</h2>
+        <div>
+          <p class="big" data-i18n="c1">Sortir du vélo-sport, voire vélo-performance, et célébrer le tous.tes-à-vélo, toujours-vélo. Du vélo-matin à la vélo-balade, en vélo-mocassins, ou en vélib-couinant. Vélo-vélo-vélo.</p>
+          <p class="big" data-i18n="c2">Telle est l'ambition de la Vélo'sition, qui expose une vingtaine d'œuvres soigneusement sélectionnées pour leur illustration des plus diverses de la pratique cycliste urbaine.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PARCOURS (construit depuis data/*.json) ========== -->
+    <section class="flow" id="route" tabindex="-1" aria-labelledby="route-title">
+      <h2 class="sr-only" id="route-title" data-i18n="route">Le parcours des œuvres</h2>
+      <noscript><p class="noscript">Le parcours des œuvres a besoin de JavaScript pour s'afficher.</p></noscript>
+    </section>
+
+    <!-- ========== REMERCIEMENTS ========== -->
+    <section class="thx zone e dark" data-zone="navy" data-edge="9" aria-labelledby="thx-title">
+      <div class="dd-layer" data-scene="thx"></div>
+      <div class="wrap">
+        <h2 id="thx-title" data-i18n="thx">Remerciements</h2>
+        <p data-i18n="t1">Un immense merci à tous.tes les artistes qui ont confié leurs œuvres à la Vélo’sition, ainsi qu’à tous.tes les curieux.ses venu.e.s au vernissage.</p>
+        <p data-i18n="t2">Merci aussi à celles et ceux qui ont cru en ce projet dès la première idée : votre enthousiasme a été précieux pour donner vie à cette exposition, la première, je l’espère, d’une longue série.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== PIED DE PAGE ========== -->
+  <footer class="end zone dark" data-zone="navy">
+    <div class="wrap">
+      <div>
+        <p>© 2026 Étage Voltaire · <span data-i18n="rights">Œuvres et photographies © les artistes</span></p>
+        <a href="#top"><span data-i18n="top">Retour en haut</span> <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== CARTEL COMPLET ========== -->
+  <dialog id="dlg" aria-labelledby="m-title" aria-describedby="m-text">
+    <div class="mw">
+      <button class="x" id="m-close" type="button" aria-label="Fermer"><span aria-hidden="true">×</span></button>
+      <div class="zcol">
+        <div class="zw" id="m-zoom" tabindex="-1"><div class="zin" id="m-zin"></div></div>
+        <div class="ztools">
+          <div class="snav" id="m-series" role="group" hidden></div>
+          <button class="pillbtn" id="m-zbtn" type="button" aria-pressed="false">Zoomer</button>
+          <button class="pillbtn" id="m-sound" type="button" aria-pressed="false" hidden>Activer le son</button>
+        </div>
+      </div>
+      <div class="mtxt">
+        <p class="mn" id="m-num"></p>
+        <h2 class="mt" id="m-title"></h2>
+        <p class="ma" id="m-artist"></p>
+        <p class="mtech" id="m-tech"></p>
+        <p class="mx" id="m-text"></p>
+        <div class="mnav">
+          <button class="pillbtn" id="m-prev" type="button">← Précédente</button>
+          <button class="pillbtn" id="m-next" type="button">Suivante →</button>
+        </div>
+      </div>
+      <p class="sr-only" id="m-live" aria-live="polite"></p>
+    </div>
+  </dialog>
+</body>
+</html>

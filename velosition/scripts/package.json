@@ -1,0 +1,13 @@
+{
+  "name": "velosition-scripts",
+  "private": true,
+  "type": "module",
+  "description": "Outils locaux (non déployés) : optimisation des images et images provisoires",
+  "scripts": {
+    "images": "node optimize-images.mjs",
+    "placeholders": "node make-placeholders.mjs"
+  },
+  "devDependencies": {
+    "sharp": "^0.34.0"
+  }
+}
