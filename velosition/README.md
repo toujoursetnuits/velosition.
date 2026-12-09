@@ -4,6 +4,8 @@ Page d'archive de l'exposition **Vélo'sition**, présentée à l'Étage Voltair
 
 Site statique : HTML, CSS et JavaScript, **sans framework ni étape de build**. Le dossier `velosition/` est autonome : il pourra devenir une page du futur site qui regroupera toutes les expositions virtuelles.
 
+Le dépôt forme **un seul site** : l'ancien site reste à la racine (`/`) et l'exposition est servie sous `/velosition/`.
+
 ## Arborescence
 
 ```
@@ -27,21 +29,22 @@ velosition/
 ├── fonts/                DM Sans et Permanent Marker (WOFF2, auto-hébergées)
 ├── admin/layout.html     outil interne « Agencer »
 ├── scripts/              outils locaux (non nécessaires en ligne)
-├── robots.txt
-└── vercel.json
+
+(à la racine du dépôt : vercel.json et robots.txt, communs aux deux pages)
 ```
 
 ## Lancer en local
 
 Les données sont chargées avec `fetch`, il faut donc un petit serveur (ouvrir `index.html` en double-cliquant ne suffit pas).
 
+Depuis la racine du dépôt (comme en ligne) :
+
 ```bash
-cd velosition
 python3 -m http.server 8000
 # ou : npx serve .
 ```
 
-Puis ouvrir <http://localhost:8000>. L'outil d'agencement est sur <http://localhost:8000/admin/layout.html>.
+Puis ouvrir <http://localhost:8000/velosition/> (l'ancien site reste sur <http://localhost:8000/>). L'outil d'agencement est sur <http://localhost:8000/velosition/admin/layout.html>.
 
 ## Remplacer les images
 
@@ -150,26 +153,26 @@ Page interne, non liée depuis le site, qui affiche le parcours avec les vraies 
 - **Exporter** télécharge `layout.json` : le copier dans `data/` (en remplaçant l'ancien), puis publier ;
 - **Importer** recharge un fichier, **Réinitialiser** revient au fichier `data/layout.json`.
 
-La page porte une balise `noindex` et Vercel envoie aussi un en-tête `X-Robots-Tag: noindex` sur `/admin/`. Elle reste cependant accessible à qui connaît l'adresse. Pour la **retirer du site en ligne**, créer à la racine de `velosition/` un fichier `.vercelignore` contenant :
+La page porte une balise `noindex` et Vercel envoie aussi un en-tête `X-Robots-Tag: noindex` sur `/velosition/admin/`. Elle reste cependant accessible à qui connaît l'adresse. Pour la **retirer du site en ligne**, créer à la racine du dépôt un fichier `.vercelignore` contenant :
 
 ```
-admin
+velosition/admin
+velosition/scripts
 ```
 
 Elle restera utilisable en local.
 
 ## Déployer sur Vercel
 
-1. Pousser le dépôt sur GitHub.
-2. Sur <https://vercel.com/new>, importer le dépôt.
-3. Dans **Root Directory**, choisir `velosition`. **Framework Preset** : « Other ». Laisser **Build Command** et **Output Directory** vides.
-4. Déployer. Chaque `git push` met ensuite la page à jour.
+Le projet Vercel existant sert tout le dépôt : **ne pas changer le Root Directory**. L'ancien site reste sur `/`, l'exposition est sur `/velosition/`. Aucun réglage supplémentaire : chaque `git push` sur la branche principale met les deux pages à jour.
 
-`vercel.json` active les adresses propres et des en-têtes de cache (images une semaine, polices un an, données toujours revalidées).
+Le fichier `vercel.json` à la racine du dépôt ajoute seulement des en-têtes pour `/velosition/` (cache des images une semaine, des polices un an, données toujours revalidées, `noindex` sur l'outil Agencer). Il ne change rien pour l'ancien site.
+
+L'adresse de l'exposition doit finir par `/` (`/velosition/`) : si quelqu'un tape `/velosition`, la page s'y redirige d'elle-même.
 
 ### Nom de domaine
 
-Une fois le domaine choisi, remplacer `https://example.com/` dans `index.html` (balises `canonical`, `hreflang`, `og:url`, `og:image`, `twitter:image`). L'image de partage doit être une adresse complète pour s'afficher sur les réseaux.
+Une fois le domaine choisi, remplacer `example.com` dans `index.html` (balises `canonical`, `hreflang`, `og:url`, `og:image`, `twitter:image`) ; l'adresse complète de la page sera `https://votre-domaine/velosition/`. L'image de partage doit être une adresse complète pour s'afficher sur les réseaux.
 
 ## Langues
 

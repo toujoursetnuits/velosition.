@@ -1,0 +1,87 @@
+/* =====================================================================
+   Variante « collage » (inspirations Pinterest) – en essai.
+   Activée par ?style=collage dans l'adresse. Toutes les règles sont
+   limitées à html[data-theme="collage"] : sans ce réglage, rien ne change.
+   Photos de travers, scotch, pastilles sur les images, légendes manuscrites
+   fléchées, citations en bandes de papier, couleurs plus franches.
+   ===================================================================== */
+
+html[data-theme="collage"] {
+  /* les mêmes noms de blocs, d'autres teintes */
+  --c-blush: #f3ecdf;   /* papier crème (mot de la commissaire) */
+  --c-rose: #ffd3f4;    /* rose pâle */
+  --c-lilac: #dfe45c;   /* jaune acide */
+  --c-sky: #2443d6;     /* bleu tableau (texte clair) */
+  --c-cobalt: #ff65e7;  /* retour au rose du flyer (texte marine) */
+  --hl: #f5e663;        /* pastilles jaunes */
+  --tape: rgba(255, 255, 255, .55);
+}
+
+/* le bleu devient un bloc sombre, le rose flyer un bloc clair */
+html[data-theme="collage"] .zone[data-zone="sky"] { --tone: dark; --ink: var(--ink-dark); --accent: var(--hl); }
+html[data-theme="collage"] .zone[data-zone="cobalt"] { --tone: light; --ink: var(--ink-light); --accent: var(--accent-light); }
+
+/* ----- hero : trame de points façon impression ----- */
+html[data-theme="collage"] .hero::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(circle, rgba(20, 28, 68, .22) 1.6px, transparent 2px) 0 0 / 11px 11px;
+  -webkit-mask-image: radial-gradient(ellipse at 85% 85%, #000 0, transparent 55%);
+  mask-image: radial-gradient(ellipse at 85% 85%, #000 0, transparent 55%);
+}
+html[data-theme="collage"] .pill { transform: rotate(-3deg); background: var(--paper); border-color: var(--c-navy); color: var(--c-navy); }
+html[data-theme="collage"] .label { font: 400 1.05rem var(--font-marker); letter-spacing: .02em; text-transform: none; transform: rotate(-3deg); }
+
+/* ----- photos posées de travers, avec un morceau de scotch ----- */
+html[data-theme="collage"] .frame { transition: rotate .4s; }
+html[data-theme="collage"] .blk:nth-child(4n + 1) .fig:nth-child(odd) .frame,
+html[data-theme="collage"] .blk:nth-child(4n + 2) .fig:nth-child(even) .frame { rotate: -1.6deg; }
+html[data-theme="collage"] .blk:nth-child(4n + 3) .frame,
+html[data-theme="collage"] .blk:nth-child(4n + 1) .fig:nth-child(even) .frame { rotate: 1.3deg; }
+html[data-theme="collage"] .frame:hover { rotate: 0deg; }
+html[data-theme="collage"] .frame img { box-shadow: 0 10px 24px -14px rgba(20, 28, 68, .55); }
+html[data-theme="collage"] .frame:not(.bk)::before {
+  content: ""; position: absolute; z-index: 3; top: -11px; left: 50%; width: 74px; height: 22px;
+  translate: -50% 0; rotate: -4deg; background: var(--tape);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .08);
+}
+
+/* ----- pastilles jaunes qui débordent sur certaines œuvres (au lieu du rectangle décalé) ----- */
+html[data-theme="collage"] .frame.bk::before {
+  inset: -7% -7% auto auto; width: 62%; height: 62%; transform: none; z-index: 2; pointer-events: none;
+  background: radial-gradient(circle, var(--hl) 0 46%, transparent 48%) 0 0 / 25% 25%;
+  -webkit-mask-image: linear-gradient(225deg, #000 35%, transparent 75%);
+  mask-image: linear-gradient(225deg, #000 35%, transparent 75%);
+}
+
+/* ----- mini-cartels écrits à la main, avec une flèche ----- */
+html[data-theme="collage"] .cap { rotate: -2deg; }
+html[data-theme="collage"] .n,
+html[data-theme="collage"] .ar { font-family: var(--font-marker); font-weight: 400; letter-spacing: .02em; text-transform: none; }
+html[data-theme="collage"] .ar { font-size: .85rem; opacity: .9; }
+html[data-theme="collage"] .ti { font-size: 1.3rem; }
+html[data-theme="collage"] .c-b .cap::before,
+html[data-theme="collage"] .c-bo .cap::before {
+  content: ""; flex: none; align-self: flex-start; width: 26px; height: 30px; margin-right: .2rem; background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 30' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 28C8 26 5 16 9 4'/%3E%3Cpath d='M4 9l5-6 5 5'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 30' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 28C8 26 5 16 9 4'/%3E%3Cpath d='M4 9l5-6 5 5'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+/* ----- citations : bandes de papier découpées ----- */
+html[data-theme="collage"] .q blockquote { rotate: -1.5deg; }
+html[data-theme="collage"] .q p {
+  display: inline; padding: .08em .3em; line-height: 1.42; font-weight: 700;
+  font-size: clamp(1.45rem, 3.2vw, 2.6rem);
+  background: var(--paper); color: var(--c-navy);
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+}
+html[data-theme="collage"] .q footer { font-size: 1.3rem; margin-top: .9rem; }
+
+/* ----- remerciements : titre souligné au feutre ----- */
+html[data-theme="collage"] .thx h2 { text-decoration: underline wavy var(--accent-dark) .06em; text-underline-offset: .18em; text-decoration-skip-ink: none; }
+
+/* ----- cartel complet ----- */
+html[data-theme="collage"] .ma { font-size: 1.35rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  html[data-theme="collage"] .frame:hover { rotate: inherit; }
+}

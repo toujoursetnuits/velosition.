@@ -102,8 +102,8 @@ a { color: inherit; }
 
 /* ============ BLOCS DE COULEUR ============ */
 /* chaque bloc fixe ses propres encres ; html[data-tone] ne sert qu'à la barre du haut */
-.zone { --ink: var(--ink-light); --accent: var(--accent-light); position: relative; background: var(--zb); color: var(--ink); }
-.zone.dark { --ink: var(--ink-dark); --accent: var(--accent-dark); }
+.zone { --tone: light; --ink: var(--ink-light); --accent: var(--accent-light); position: relative; background: var(--zb); color: var(--ink); }
+.zone.dark { --tone: dark; --ink: var(--ink-dark); --accent: var(--accent-dark); }
 /* bord irrégulier (papier déchiré) en haut de chaque bloc ; la découpe est calculée en JS */
 .zone.e::before {
   content: ""; position: absolute; left: 0; right: 0;
