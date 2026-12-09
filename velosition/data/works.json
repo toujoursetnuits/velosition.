@@ -443,5 +443,250 @@
       "fr": "",
       "en": ""
     }
+  },
+  {
+    "id": 17,
+    "type": "drawing",
+    "series": {
+      "layout": "row",
+      "items": [
+        {
+          "image": "images/works/17a",
+          "ratio": 0.64,
+          "alt": {
+            "fr": "Dessin : une cycliste vue de face, silhouette bleu nuit sur une roue verte, encadrée de rouge, sur un fond semé de petites croix.",
+            "en": "Drawing: a cyclist seen from the front, a navy silhouette on a green wheel, framed in red, on a background scattered with small crosses."
+          }
+        },
+        {
+          "image": "images/works/17b",
+          "ratio": 0.69,
+          "alt": {
+            "fr": "Dessin : un vélo bordeaux vu de trois quarts, grande roue aux rayons bleus, encadré de bleu, sur un fond à pois rouges.",
+            "en": "Drawing: a burgundy bike seen at an angle, a large wheel with blue spokes, framed in blue, on a red polka-dot background."
+          }
+        },
+        {
+          "image": "images/works/17c",
+          "ratio": 0.69,
+          "alt": {
+            "fr": "Dessin : une cycliste vue d'en haut, short bleu et jambes rouges, guidon au premier plan, encadrée de bordeaux, sous une pluie de traits verts.",
+            "en": "Drawing: a cyclist seen from above, blue shorts and red legs, handlebars in the foreground, framed in burgundy, under a rain of green dashes."
+          }
+        }
+      ]
+    },
+    "title": {
+      "fr": "Triptyque cycliste",
+      "en": "Triptyque cycliste"
+    },
+    "artist": "Salomé",
+    "year": 2025,
+    "technique": {
+      "fr": "",
+      "en": ""
+    },
+    "text": {
+      "fr": "Ce triptyque emblématique marque un tournant dans le travail de l'artiste. Elle le considère comme le point de départ d'une série consacrée au vélo, motif qui deviendra central dans son œuvre. Particulièrement cher à ses yeux, il a longtemps été exposé dans l'appartement qu'elle partageait avec ses colocataires, s'inscrivant ainsi dans leur quotidien et leur histoire commune.",
+      "en": "This emblematic triptych marks a turning point in the artist's work. She sees it as the starting point of a series devoted to the bicycle, a motif that would become central to her practice. Particularly dear to her, it hung for a long time in the flat she shared with her flatmates, becoming part of their daily life and shared history."
+    }
+  },
+  {
+    "id": 18,
+    "type": "photo",
+    "series": {
+      "layout": "grid",
+      "items": [
+        {
+          "image": "images/works/18a",
+          "ratio": 1.34,
+          "alt": {
+            "fr": "Deux cyclistes en ponchos de pluie, capuche sur la tête, sur un bac, sous un ciel nuageux.",
+            "en": "Two cyclists in rain ponchos, hoods up, on a ferry under a cloudy sky."
+          }
+        },
+        {
+          "image": "images/works/18b",
+          "ratio": 1.34,
+          "alt": {
+            "fr": "Un groupe de cyclistes avec un drapeau à un carrefour de campagne, près des panneaux Bourg et Le Rigalet.",
+            "en": "A group of cyclists with a flag at a country crossroads, by the signs for Bourg and Le Rigalet."
+          }
+        },
+        {
+          "image": "images/works/18c",
+          "ratio": 1.34,
+          "alt": {
+            "fr": "Pause en terrasse : cinq cyclistes souriantes autour d'une table de café, un casque posé au milieu.",
+            "en": "A café stop: five smiling cyclists around a terrace table, a helmet in the middle."
+          }
+        },
+        {
+          "image": "images/works/18d",
+          "ratio": 1.33,
+          "alt": {
+            "fr": "Vue floue vers le bas sur une pédale et une sacoche bleue, la route défilant sous le vélo.",
+            "en": "A blurred view down at a pedal and a blue pannier, the road rushing beneath the bike."
+          }
+        },
+        {
+          "image": "images/works/18e",
+          "ratio": 0.75,
+          "alt": {
+            "fr": "Vue plongeante sur une roue avant et un porte-bagages chargé d'un sac jaune, au bord de l'herbe.",
+            "en": "Looking down at a front wheel and a rack loaded with a yellow bag, at the edge of the grass."
+          }
+        },
+        {
+          "image": "images/works/18f",
+          "ratio": 1.33,
+          "alt": {
+            "fr": "Ravitaillement au coucher du soleil : une bénévole en veste rouge sert des boissons aux cyclistes casquées, près d'un panneau vélo.",
+            "en": "A refreshment stop at sunset: a volunteer in a red jacket serves drinks to helmeted cyclists, next to a bike-route sign."
+          }
+        },
+        {
+          "image": "images/works/18g",
+          "ratio": 1.42,
+          "alt": {
+            "fr": "Photo de groupe des participant·es devant un mur peint « C'était le Vire Girondin 2025 ».",
+            "en": "Group photo of the participants in front of a mural reading “C'était le Vire Girondin 2025”."
+          }
+        }
+      ],
+      "rows": [
+        3,
+        4
+      ]
+    },
+    "title": {
+      "fr": "AVMC",
+      "en": "AVMC"
+    },
+    "artist": "Salomé, V.B.",
+    "year": 2025,
+    "technique": {
+      "fr": "Série de photographies numériques",
+      "en": "Series of digital photographs"
+    },
+    "text": {
+      "fr": "Cette série retrace les trois jours de l'édition 2025 « À vélo contre la muco », course girondine, menés au profit de la recherche contre la mucoviscidose. Au-delà de la performance sportive, ces images témoignent surtout d'une aventure collective faisant du vélo un instrument de solidarité et d'engagement.",
+      "en": "This series follows the three days of the 2025 edition of “À vélo contre la muco”, a ride across the Gironde held to raise funds for cystic fibrosis research. Beyond the sporting achievement, these images above all bear witness to a collective adventure that makes the bike an instrument of solidarity and commitment."
+    }
+  },
+  {
+    "id": 19,
+    "type": "print",
+    "image": "images/works/19",
+    "ratio": 1.37,
+    "alt": {
+      "fr": "Quatre impressions de linogravure noires sur papier jaune, chacune montrant un vélo aux roues en spirale ; les encrages sont irréguliers.",
+      "en": "Four black linocut prints on yellow paper, each showing a bike with spiral wheels; the inking is uneven."
+    },
+    "title": {
+      "fr": "Lino façon pop art",
+      "en": "Lino façon pop art"
+    },
+    "artist": "Salomé",
+    "year": 2026,
+    "technique": {
+      "fr": "Linogravure sur papier",
+      "en": "Linocut on paper"
+    },
+    "text": {
+      "fr": "Inspirée par l'esthétique du pop art, l'œuvre marque aussi un retour à une pratique directe et spontanée. Les encrages irréguliers, les impressions brouillonnes et les essais manqués sont volontairement exposés : loin d'être dissimulés, ces accidents témoignent du processus de création.",
+      "en": "Inspired by the pop art aesthetic, the work also marks a return to a direct, spontaneous practice. The uneven inking, messy prints and failed attempts are deliberately on show: far from being hidden, these accidents bear witness to the creative process."
+    }
+  },
+  {
+    "id": 20,
+    "type": "photo",
+    "series": {
+      "layout": "grid",
+      "items": [
+        {
+          "image": "images/works/20a",
+          "ratio": 1.5,
+          "alt": {
+            "fr": "Dans un cortège de manifestation, un homme pousse un vélo noir au milieu de la foule, un drapeau vert flotte à droite.",
+            "en": "In a protest march, a man pushes a black bike through the crowd, a green flag flying on the right."
+          }
+        },
+        {
+          "image": "images/works/20b",
+          "ratio": 1.5,
+          "alt": {
+            "fr": "Des manifestant·es s'embrassent et discutent sur le trottoir, un vélo blanc à leurs côtés.",
+            "en": "Protesters hug and chat on the pavement, a white bike beside them."
+          }
+        },
+        {
+          "image": "images/works/20c",
+          "ratio": 1.5,
+          "alt": {
+            "fr": "Devant une banque, des cyclistes, dont un enfant casqué, distribuent des tracts.",
+            "en": "In front of a bank, cyclists, including a child in a helmet, hand out leaflets."
+          }
+        },
+        {
+          "image": "images/works/20d",
+          "ratio": 1.5,
+          "alt": {
+            "fr": "Un jeune homme fait une roue arrière sur un vélo bleu devant la foule d'un rassemblement.",
+            "en": "A young man pulls a wheelie on a blue bike in front of a rally crowd."
+          }
+        },
+        {
+          "image": "images/works/20e",
+          "ratio": 1.5,
+          "alt": {
+            "fr": "Le même cycliste en roue arrière, souriant, devant les drapeaux du rassemblement.",
+            "en": "The same cyclist mid-wheelie, smiling, in front of the rally flags."
+          }
+        }
+      ],
+      "rows": [
+        3,
+        2
+      ]
+    },
+    "title": {
+      "fr": "Sans nom",
+      "en": "Sans nom"
+    },
+    "artist": "Clara",
+    "year": "2023–2025",
+    "technique": {
+      "fr": "Série photographique, Bordeaux",
+      "en": "Photographic series, Bordeaux"
+    },
+    "text": {
+      "fr": "Prises lors de différentes manifestations à Bordeaux, ces photographies montrent le vélo au cœur des mobilisations collectives. Moyen de déplacement, compagnon de cortège ou support de revendication, il devient un acteur à part entière de l'espace public.",
+      "en": "Taken at various protests in Bordeaux, these photographs show the bike at the heart of collective action. A means of transport, a companion in the march or a support for demands, it becomes a full player in public space."
+    }
+  },
+  {
+    "id": 21,
+    "type": "drawing",
+    "image": "images/works/21",
+    "ratio": 0.8,
+    "alt": {
+      "fr": "Dessin aux feutres violet et rose : une personne à vélo porte une baguette géante, au-dessus d'une grille de calendrier.",
+      "en": "Purple and pink marker drawing: a person on a bike carries a giant baguette, above a calendar grid."
+    },
+    "title": {
+      "fr": "Calendrier",
+      "en": "Calendrier"
+    },
+    "artist": "Salomé",
+    "year": 2025,
+    "technique": {
+      "fr": "Dessin aux feutres",
+      "en": "Marker drawing"
+    },
+    "text": {
+      "fr": "",
+      "en": ""
+    }
   }
 ]

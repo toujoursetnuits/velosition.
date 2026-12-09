@@ -72,7 +72,7 @@ const modal = initModal({ works, order, getLang: () => lang });
 route.addEventListener("click", e => {
   const t = e.target.closest("[data-open]");
   // dans une série, on ouvre le cartel sur l'image cliquée
-  if (t) modal.open(+t.dataset.open, t.closest("figure")?.querySelector(".bike"), +(e.target.closest(".sub")?.dataset.k || 0));
+  if (t) modal.open(+t.dataset.open, t.closest("figure")?.querySelector(".bike"), +(e.target.closest(".si")?.dataset.k || 0));
 });
 
 /* ===== Langue ===== */

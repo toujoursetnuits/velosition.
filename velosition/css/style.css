@@ -209,8 +209,11 @@ a { color: inherit; }
 .frame.series { aspect-ratio: auto; display: flex; gap: var(--series-gap); }
 .s-row { align-items: flex-start; }
 .s-stack { flex-direction: column; }
-.sub { position: relative; aspect-ratio: var(--r); }
-.s-row .sub { flex: var(--r) 1 0; min-width: 0; }
+.si { position: relative; aspect-ratio: var(--r); }
+.s-row .si { flex: var(--r) 1 0; min-width: 0; }
+.s-grid { flex-direction: column; align-items: center; }
+.srow { display: flex; gap: var(--series-gap); }
+.srow .si { flex: var(--r) 1 0; min-width: 0; }
 /* icône lecture sur les vidéos */
 .frame.v::after {
   content: ""; position: absolute; z-index: 2; left: 50%; top: 50%; transform: translate(-35%, -50%);

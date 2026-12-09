@@ -22,8 +22,17 @@ export function workRatio(work) {
   if (!work.series) return work.ratio;
   const items = work.series.items;
   if (work.series.layout === "stack") return 1 / items.reduce((s, it) => s + 1 / it.ratio, 0);
+  // en grille, chaque ligne a la même hauteur : largeur = ligne la plus large
+  if (work.series.layout === "grid") return Math.max(...gridRows(work.series).map(sumRatio)) / work.series.rows.length;
   // en ligne, toutes les images ont la même hauteur : les largeurs s'additionnent
   return items.reduce((s, it) => s + it.ratio, 0);
+}
+
+const sumRatio = items => items.reduce((s, it) => s + it.ratio, 0);
+/* découpe une série "grid" en lignes, selon "rows" (ex. [3, 4, 3]) */
+export function gridRows(series) {
+  let i = 0;
+  return series.rows.map(n => series.items.slice(i, (i += n))).filter(r => r.length);
 }
 
 /* largeur sur mobile : élargie par défaut, ou valeur "wm" fixée dans layout.json */
@@ -60,12 +69,20 @@ function figure(work, pos, { accent, share, block, eager, lang }) {
   const frameCls = `frame${accent ? " bk" : ""}${work.type === "video" ? " v" : ""}`;
   let media;
   if (work.series) {
-    const items = work.series.items, row = work.series.layout !== "stack";
-    const subs = items.map((it, k) => {
-      const subShare = row ? share * (it.ratio / ratio) : share;
-      return `<div class="sub" data-k="${k}" style="--r:${it.ratio}">${picture(work, it, k, { share: subShare, block, eager: eager && k === 0, lang })}</div>`;
-    }).join("");
-    media = `<div class="${frameCls} series s-${row ? "row" : "stack"}" data-open="${work.id}">${subs}</div>`;
+    const layout = work.series.layout;
+    const sub = (it, k, subShare) =>
+      `<div class="si" data-k="${k}" style="--r:${it.ratio}">${picture(work, it, k, { share: subShare, block, eager: eager && k === 0, lang })}</div>`;
+    let subs;
+    if (layout === "grid") {
+      // lignes de même hauteur, centrées : la largeur de chaque ligne suit la somme de ses proportions
+      const rows = gridRows(work.series), max = Math.max(...rows.map(sumRatio));
+      let k = 0;
+      subs = rows.map(r => `<div class="srow" style="width:${(sumRatio(r) / max * 100).toFixed(3)}%">${
+        r.map(it => sub(it, k++, share * it.ratio / max)).join("")}</div>`).join("");
+    } else {
+      subs = work.series.items.map((it, k) => sub(it, k, layout === "stack" ? share : share * (it.ratio / ratio))).join("");
+    }
+    media = `<div class="${frameCls} series s-${layout === "stack" ? "stack" : layout === "grid" ? "grid" : "row"}" data-open="${work.id}">${subs}</div>`;
   } else {
     media = `<div class="${frameCls}" data-open="${work.id}">${picture(work, mediaItems(work)[0], 0, { share, block, eager, lang })}</div>`;
   }
