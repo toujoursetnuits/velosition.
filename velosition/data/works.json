@@ -3,588 +3,168 @@
     "id": 1,
     "type": "photo",
     "image": "images/works/01",
-    "ratio": 0.8,
+    "ratio": 2.72,
     "alt": {
-      "fr": "Un cycliste file dans une rue parisienne baignée par la lumière rasante du petit matin.",
-      "en": "A cyclist rides along a Paris street bathed in low early-morning light."
+      "fr": "Diptyque nocturne : deux personnes près de vélos garés contre une barrière, rue Buhan à Bordeaux, puis deux cyclistes flous sous les lumières de la ville.",
+      "en": "Night diptych: two people by bikes parked against a railing on rue Buhan in Bordeaux, then two blurred cyclists under the city lights."
     },
     "title": {
-      "fr": "Le matin, 7h42",
-      "en": "Morning, 7:42"
+      "fr": "Salida del Chicho",
+      "en": "Salida del Chicho"
     },
-    "artist": "Camille Roche",
-    "year": 2024,
+    "artist": "Margaux V.",
+    "year": 2025,
     "technique": {
-      "fr": "Photographie argentique, tirage pigmentaire",
-      "en": "Analog photograph, pigment print"
+      "fr": "Photographie numérique, Bordeaux",
+      "en": "Digital photograph, Bordeaux"
     },
     "text": {
-      "fr": "Un cycliste file dans la lumière rasante de la rue de Charonne, juste avant que la ville ne s'éveille tout à fait.",
-      "en": "A cyclist glides through the low light of rue de Charonne, just before the city fully wakes up."
+      "fr": "",
+      "en": ""
     }
   },
   {
     "id": 2,
-    "type": "painting",
+    "type": "photo",
     "image": "images/works/02",
-    "ratio": 0.8,
+    "ratio": 0.75,
     "alt": {
-      "fr": "Peinture en aplats colorés d'un vélo à la selle réglée très bas.",
-      "en": "Painting in flat colours of a bicycle with a very low saddle."
+      "fr": "Affichette sur une porte verte : « Merci de ne pas poser votre vélo sur la façade ».",
+      "en": "Sign on a green door: “Please do not lean your bike against the façade”."
     },
     "title": {
-      "fr": "Selle basse",
-      "en": "Low Saddle"
+      "fr": "Vélophobie",
+      "en": "Vélophobie"
     },
-    "artist": "Inès Marchetti",
-    "year": 2023,
+    "artist": "Salomé",
+    "year": 2025,
     "technique": {
-      "fr": "Huile sur toile, 80 × 100 cm",
-      "en": "Oil on canvas, 80 × 100 cm"
+      "fr": "Photographie numérique, Bordeaux",
+      "en": "Digital photograph, Bordeaux"
     },
     "text": {
-      "fr": "Une selle réglée trop bas, comme un souvenir d'enfance qui refuse de grandir. Les aplats de couleur rappellent les vélos peints à la main.",
-      "en": "A saddle set too low, like a childhood memory that refuses to grow up. The flat areas of colour recall hand-painted bikes."
+      "fr": "",
+      "en": ""
     }
   },
   {
     "id": 3,
-    "type": "sculpture",
+    "type": "photo",
     "image": "images/works/03",
-    "ratio": 1,
+    "ratio": 0.75,
     "alt": {
-      "fr": "Sculpture en métal assemblée à partir de pièces de Vélib' usagées.",
-      "en": "Metal sculpture assembled from parts of used Vélib' bikes."
+      "fr": "Vélo garé dans l'herbe, une sacoche accrochée au porte-bagages remplie de branches de mimosa.",
+      "en": "Bike parked on the grass, a pannier on the rack filled with sprigs of mimosa."
     },
     "title": {
-      "fr": "Vélib' couinant",
-      "en": "Squeaky Vélib'"
+      "fr": "Cycliste amoureux.se",
+      "en": "Cycliste amoureux.se"
     },
-    "artist": "Anton Weiss",
+    "artist": "Salomé",
     "year": 2025,
     "technique": {
-      "fr": "Sculpture, métal de récupération",
-      "en": "Sculpture, reclaimed metal"
+      "fr": "Photographie numérique, Pessac",
+      "en": "Digital photograph, Pessac"
     },
     "text": {
-      "fr": "Assemblée à partir de pièces de vélos en libre-service retirées de la circulation, cette sculpture semble grincer encore.",
-      "en": "Assembled from parts of retired shared bikes, this sculpture seems to creak still."
+      "fr": "",
+      "en": ""
     }
   },
   {
     "id": 4,
     "type": "photo",
     "image": "images/works/04",
-    "ratio": 1.35,
+    "ratio": 0.75,
     "alt": {
-      "fr": "Gros plan sur des mocassins posés sur les pédales d'un vélo.",
-      "en": "Close-up of loafers resting on bicycle pedals."
+      "fr": "Vélos turquoise à panier en osier alignés contre un muret de pierres, sous des pins.",
+      "en": "Turquoise bikes with wicker baskets lined up against a low stone wall, under pine trees."
     },
     "title": {
-      "fr": "Mocassins",
-      "en": "Loafers"
+      "fr": "Sans nom",
+      "en": "Sans nom"
     },
-    "artist": "Léa Dumont",
+    "artist": "Salomé",
     "year": 2024,
     "technique": {
-      "fr": "Photographie numérique",
-      "en": "Digital photograph"
+      "fr": "Photographie numérique, Île de Bréhat",
+      "en": "Digital photograph, Île de Bréhat"
     },
     "text": {
-      "fr": "Des chaussures de ville sur des pédales : on ne se change pas pour aller pédaler, on pédale comme on est.",
-      "en": "City shoes on pedals: you don't change to go cycling, you ride as you are."
+      "fr": "",
+      "en": ""
     }
   },
   {
     "id": 5,
     "type": "painting",
     "image": "images/works/05",
-    "ratio": 1.35,
+    "ratio": 0.67,
     "alt": {
-      "fr": "Toile montrant un panneau sens interdit rouge et une flèche hésitante.",
-      "en": "Canvas showing a red no-entry sign and a hesitant arrow."
+      "fr": "Collage de papier bleu marine découpé sur fond jaune : un cycliste au chapeau vu de face, silhouette simplifiée bordée de blanc.",
+      "en": "Collage of cut navy paper on a yellow background: a cyclist in a hat seen from the front, a simplified silhouette edged in white."
     },
     "title": {
-      "fr": "Sens interdit",
-      "en": "No Entry"
+      "fr": "Vélo bleu sur fond jaune",
+      "en": "Vélo bleu sur fond jaune"
     },
-    "artist": "Yanis Benali",
-    "year": 2022,
+    "artist": "Baptiste",
+    "year": 2026,
     "technique": {
-      "fr": "Acrylique sur toile, 90 × 120 cm",
-      "en": "Acrylic on canvas, 90 × 120 cm"
+      "fr": "Collage",
+      "en": "Collage"
     },
     "text": {
-      "fr": "Un panneau rouge, une flèche qui hésite : la ville dessine des règles, le vélo les contourne avec élégance.",
-      "en": "A red sign, a hesitant arrow: the city draws rules, the bike slips around them with elegance."
+      "fr": "Cette œuvre reproduit un collage réalisé un an plus tôt par la sœur de l'artiste, au Hamburger Bahnhof. L'original ayant été égaré, elle lui a demandé de le recréer à partir d'une photographie. Entre copie et réinterprétation, ce nouveau collage fait revivre une œuvre disparue tout en témoignant d'un lien fraternel.",
+      "en": "This work reproduces a collage made a year earlier by the artist's sister at the Hamburger Bahnhof. As the original had been lost, she asked him to recreate it from a photograph. Somewhere between copy and reinterpretation, this new collage brings a vanished work back to life while bearing witness to a bond between siblings."
     }
   },
   {
     "id": 6,
-    "type": "photo",
+    "type": "painting",
     "image": "images/works/06",
-    "ratio": 0.8,
+    "ratio": 1.36,
     "alt": {
-      "fr": "Cycliste à l'arrêt au feu rouge, un pied posé au sol.",
-      "en": "Cyclist stopped at a red light, one foot on the ground."
+      "fr": "Vélo découpé dans du papier noir et rouge, au cadre orné d'étoiles blanches et argentées, collé sur une page de carnet.",
+      "en": "Bicycle cut from black and red paper, its frame decorated with white and silver stars, glued onto a sketchbook page."
     },
     "title": {
-      "fr": "Feu rouge",
-      "en": "Red Light"
+      "fr": "Vélo pour cubiste",
+      "en": "Vélo pour cubiste"
     },
-    "artist": "Mathilde Noël",
-    "year": 2025,
+    "artist": "Salomé",
+    "year": 2026,
     "technique": {
-      "fr": "Photographie numérique",
-      "en": "Digital photograph"
+      "fr": "Technique mixte",
+      "en": "Mixed media"
     },
     "text": {
-      "fr": "Quelques secondes d'attente, un pied au sol, et toute la rue en suspens.",
-      "en": "A few seconds of waiting, one foot on the ground, and the whole street holding its breath."
+      "fr": "",
+      "en": ""
     }
   },
   {
     "id": 7,
-    "type": "sculpture",
+    "type": "painting",
     "image": "images/works/07",
-    "ratio": 0.8,
+    "ratio": 1.37,
     "alt": {
-      "fr": "Sculpture d'un pignon de vélo agrandi, en acier peint.",
-      "en": "Sculpture of an enlarged bicycle sprocket in painted steel."
+      "fr": "Linogravure gris foncé sur papier beige : trois vélos identiques alignés, dans un cadre ondulé façon timbre-poste.",
+      "en": "Dark grey linocut on beige paper: three identical bikes in a row, inside a wavy frame like a postage stamp."
     },
     "title": {
-      "fr": "Pignon",
-      "en": "Sprocket"
+      "fr": "D'étapes en étapes",
+      "en": "D'étapes en étapes"
     },
-    "artist": "Octave Pellerin",
-    "year": 2023,
+    "artist": "Morgane",
+    "year": 2026,
     "technique": {
-      "fr": "Sculpture, acier peint",
-      "en": "Sculpture, painted steel"
+      "fr": "Linogravure sur papier",
+      "en": "Linocut on paper"
     },
     "text": {
-      "fr": "Un pignon agrandi, posé comme un soleil. L'objet technique devient un motif.",
-      "en": "An enlarged sprocket, set like a sun. The technical object becomes a pattern."
-    }
-  },
-  {
-    "id": 8,
-    "type": "painting",
-    "image": "images/works/08",
-    "ratio": 1,
-    "alt": {
-      "fr": "Aquarelle aux couleurs diluées évoquant des reflets sur la chaussée mouillée.",
-      "en": "Watercolour with diluted colours evoking reflections on a wet road."
-    },
-    "title": {
-      "fr": "Pluie fine",
-      "en": "Drizzle"
-    },
-    "artist": "Sarah Kim",
-    "year": 2024,
-    "technique": {
-      "fr": "Aquarelle sur papier",
-      "en": "Watercolour on paper"
-    },
-    "text": {
-      "fr": "Les couleurs se diluent comme les reflets sur le bitume mouillé.",
-      "en": "The colours dissolve like reflections on wet asphalt."
-    }
-  },
-  {
-    "id": 9,
-    "type": "video",
-    "image": "images/works/09",
-    "ratio": 1.78,
-    "alt": {
-      "fr": "Image fixe de la vidéo : flux de cyclistes sur le boulevard Voltaire à l'heure de pointe.",
-      "en": "Still from the video: a stream of cyclists on boulevard Voltaire at rush hour."
-    },
-    "title": {
-      "fr": "Boulevard Voltaire, 18h",
-      "en": "Boulevard Voltaire, 6 p.m."
-    },
-    "artist": "Hugo Lefèvre",
-    "year": 2025,
-    "technique": {
-      "fr": "Vidéo, 3 min, avec son",
-      "en": "Video, 3 min, with sound"
-    },
-    "text": {
-      "fr": "Un plan fixe sur l'heure de pointe : le flux des vélos, les sonnettes, le souffle de la ville.",
-      "en": "A fixed shot of rush hour: the flow of bikes, the bells, the breath of the city."
-    },
-    "video": {
-      "src": "",
-      "poster": "",
-      "hasSound": true,
-      "captions": ""
-    }
-  },
-  {
-    "id": 10,
-    "type": "photo",
-    "image": "images/works/10",
-    "ratio": 0.8,
-    "alt": {
-      "fr": "Photographie en noir et blanc d'une sonnette de vélo sur un guidon.",
-      "en": "Black-and-white photograph of a bicycle bell on a handlebar."
-    },
-    "title": {
-      "fr": "Sonnette",
-      "en": "Bell"
-    },
-    "artist": "Nora Aït",
-    "year": 2023,
-    "technique": {
-      "fr": "Photographie argentique",
-      "en": "Analog photograph"
-    },
-    "text": {
-      "fr": "Un petit objet, un grand pouvoir : se faire entendre sans hausser le ton.",
-      "en": "A small object, a great power: making yourself heard without raising your voice."
-    }
-  },
-  {
-    "id": 11,
-    "type": "painting",
-    "image": "images/works/11",
-    "ratio": 0.8,
-    "alt": {
-      "fr": "Peinture d'un cycliste remontant une rue à contre-sens parmi des plans de ville superposés.",
-      "en": "Painting of a cyclist riding against the traffic among layered city maps."
-    },
-    "title": {
-      "fr": "Contre-sens",
-      "en": "Contraflow"
-    },
-    "artist": "Paul Girard",
-    "year": 2024,
-    "technique": {
-      "fr": "Huile sur toile, 100 × 125 cm",
-      "en": "Oil on canvas, 100 × 125 cm"
-    },
-    "text": {
-      "fr": "Un cycliste remonte une rue à contre-courant, au milieu de plans de ville superposés.",
-      "en": "A cyclist rides up a street against the flow, among layered city maps."
-    }
-  },
-  {
-    "id": 12,
-    "type": "photo",
-    "image": "images/works/12",
-    "ratio": 1.35,
-    "alt": {
-      "fr": "Un ralentisseur photographié depuis le guidon d'un vélo.",
-      "en": "A speed bump photographed from a bicycle's handlebars."
-    },
-    "title": {
-      "fr": "Bosse",
-      "en": "Speed Bump"
-    },
-    "artist": "Élise Ferrand",
-    "year": 2022,
-    "technique": {
-      "fr": "Photographie numérique",
-      "en": "Digital photograph"
-    },
-    "text": {
-      "fr": "Le ralentisseur vu du guidon : un petit saut, un sourire, et la journée repart.",
-      "en": "The speed bump seen from the handlebars: a small jump, a smile, and the day carries on."
-    }
-  },
-  {
-    "id": 13,
-    "type": "sculpture",
-    "image": "images/works/13",
-    "ratio": 1,
-    "alt": {
-      "fr": "Panier de vélo en céramique émaillée, vide.",
-      "en": "Empty bicycle basket made of glazed ceramic."
-    },
-    "title": {
-      "fr": "Panier",
-      "en": "Basket"
-    },
-    "artist": "Joséphine Aubry",
-    "year": 2025,
-    "technique": {
-      "fr": "Céramique émaillée",
-      "en": "Glazed ceramic"
-    },
-    "text": {
-      "fr": "Un panier de vélo en céramique, rempli de rien et de tout ce qu'on voudra y mettre.",
-      "en": "A ceramic bike basket, filled with nothing and with everything you might put in it."
-    }
-  },
-  {
-    "id": 14,
-    "type": "photo",
-    "image": "images/works/14",
-    "ratio": 1.35,
-    "alt": {
-      "fr": "Balade à vélo le long du canal Saint-Martin un dimanche.",
-      "en": "A Sunday bike ride along the Canal Saint-Martin."
-    },
-    "title": {
-      "fr": "Dimanche, canal Saint-Martin",
-      "en": "Sunday, Canal Saint-Martin"
-    },
-    "artist": "Malik Diallo",
-    "year": 2024,
-    "technique": {
-      "fr": "Photographie argentique",
-      "en": "Analog photograph"
-    },
-    "text": {
-      "fr": "La balade du dimanche, sans destination ni montre.",
-      "en": "The Sunday ride, with no destination and no watch."
-    }
-  },
-  {
-    "id": 15,
-    "type": "photo",
-    "image": "images/works/15",
-    "ratio": 0.8,
-    "alt": {
-      "fr": "Un grand-père et sa petite-fille roulent côte à côte à vélo.",
-      "en": "A grandfather and his granddaughter riding side by side."
-    },
-    "title": {
-      "fr": "Papy Daniel et moi",
-      "en": "Grandpa Daniel and Me"
-    },
-    "artist": "Clara Vidal",
-    "year": 2023,
-    "technique": {
-      "fr": "Photographie, tirage argentique",
-      "en": "Photograph, analog print"
-    },
-    "text": {
-      "fr": "Deux générations, deux vélos, un même rythme tranquille.",
-      "en": "Two generations, two bikes, one gentle pace."
-    }
-  },
-  {
-    "id": 16,
-    "type": "sculpture",
-    "image": "images/works/16",
-    "ratio": 0.8,
-    "alt": {
-      "fr": "Guidon de vélo sculpté dans le bois, aux poignées en caoutchouc.",
-      "en": "Bicycle handlebar carved in wood with rubber grips."
-    },
-    "title": {
-      "fr": "Guidon",
-      "en": "Handlebar"
-    },
-    "artist": "Théo Marchand",
-    "year": 2024,
-    "technique": {
-      "fr": "Bois et caoutchouc",
-      "en": "Wood and rubber"
-    },
-    "text": {
-      "fr": "Un guidon sculpté dans le bois, poli par les mains de celui ou celle qui l'a tenu.",
-      "en": "A handlebar carved in wood, polished by the hands that held it."
-    }
-  },
-  {
-    "id": 17,
-    "type": "painting",
-    "image": "images/works/17",
-    "ratio": 1,
-    "alt": {
-      "fr": "Toile aux lignes rayonnantes rappelant les rayons d'une roue en mouvement.",
-      "en": "Canvas of radiating lines recalling the spokes of a spinning wheel."
-    },
-    "title": {
-      "fr": "Rayons",
-      "en": "Spokes"
-    },
-    "artist": "Anaïs Colin",
-    "year": 2023,
-    "technique": {
-      "fr": "Acrylique et encre sur toile",
-      "en": "Acrylic and ink on canvas"
-    },
-    "text": {
-      "fr": "Des lignes qui tournent, un motif qui vibre : la vitesse devenue couleur.",
-      "en": "Lines that turn, a pattern that vibrates: speed turned into colour."
-    }
-  },
-  {
-    "id": 18,
-    "type": "photo",
-    "image": "images/works/18",
-    "ratio": 0.8,
-    "alt": {
-      "fr": "Antivol attaché à un poteau de rue, le soir.",
-      "en": "Bike lock fastened to a street post in the evening."
-    },
-    "title": {
-      "fr": "Cadenas",
-      "en": "Lock"
-    },
-    "artist": "Samir Haddad",
-    "year": 2025,
-    "technique": {
-      "fr": "Photographie numérique",
-      "en": "Digital photograph"
-    },
-    "text": {
-      "fr": "Un antivol noué à un poteau, dernier geste avant de rentrer chez soi.",
-      "en": "A lock fastened to a post, the last gesture before heading home."
-    }
-  },
-  {
-    "id": 19,
-    "type": "painting",
-    "image": "images/works/19",
-    "ratio": 1.35,
-    "alt": {
-      "fr": "Peinture d'un vélo à l'arrêt, pneu crevé, au bord d'un trottoir.",
-      "en": "Painting of a stopped bicycle with a flat tyre at the kerb."
-    },
-    "title": {
-      "fr": "Crevaison",
-      "en": "Flat Tyre"
-    },
-    "artist": "Lucie Besson",
-    "year": 2022,
-    "technique": {
-      "fr": "Huile sur toile, 90 × 65 cm",
-      "en": "Oil on canvas, 90 × 65 cm"
-    },
-    "text": {
-      "fr": "Quand le vélo s'arrête, la ville retrouve ses détails.",
-      "en": "When the bike stops, the city gets its details back."
-    }
-  },
-  {
-    "id": 20,
-    "type": "video",
-    "image": "images/works/20",
-    "ratio": 1.78,
-    "alt": {
-      "fr": "Image fixe de la vidéo : des jambes qui pédalent au ralenti.",
-      "en": "Still from the video: legs pedalling in slow motion."
-    },
-    "title": {
-      "fr": "Pédale douce",
-      "en": "Soft Pedal"
-    },
-    "artist": "Victor Lambert",
-    "year": 2024,
-    "technique": {
-      "fr": "Vidéo, 2 min, sans son",
-      "en": "Video, 2 min, silent"
-    },
-    "text": {
-      "fr": "Un travelling sur des jambes qui pédalent sans bruit, comme dans un rêve.",
-      "en": "A tracking shot of pedalling legs, without a sound, like a dream."
-    },
-    "video": {
-      "src": "",
-      "poster": "",
-      "hasSound": false,
-      "captions": ""
-    }
-  },
-  {
-    "id": 21,
-    "type": "sculpture",
-    "image": "images/works/21",
-    "ratio": 0.8,
-    "alt": {
-      "fr": "Sculpture en laiton et fil de fer reproduisant un dérailleur.",
-      "en": "Brass and wire sculpture reproducing a derailleur."
-    },
-    "title": {
-      "fr": "Dérailleur",
-      "en": "Derailleur"
-    },
-    "artist": "Margaux Tessier",
-    "year": 2023,
-    "technique": {
-      "fr": "Sculpture, laiton et fil de fer",
-      "en": "Sculpture, brass and wire"
-    },
-    "text": {
-      "fr": "Un mécanisme minutieux, devenu bijou de métal.",
-      "en": "A meticulous mechanism turned into a metal jewel."
-    }
-  },
-  {
-    "id": 22,
-    "type": "photo",
-    "image": "images/works/22",
-    "ratio": 1,
-    "alt": {
-      "fr": "Une rangée de vélos garés rue de Charonne.",
-      "en": "A row of parked bikes on rue de Charonne."
-    },
-    "title": {
-      "fr": "Rue de Charonne",
-      "en": "Rue de Charonne"
-    },
-    "artist": "Romain Faure",
-    "year": 2025,
-    "technique": {
-      "fr": "Photographie argentique",
-      "en": "Analog photograph"
-    },
-    "text": {
-      "fr": "Une file de vélos garés, comme une partition.",
-      "en": "A row of parked bikes, like a musical score."
-    }
-  },
-  {
-    "id": 23,
-    "type": "painting",
-    "image": "images/works/23",
-    "ratio": 0.8,
-    "alt": {
-      "fr": "Peinture d'un casque de vélo posé sur une table.",
-      "en": "Painting of a bicycle helmet resting on a table."
-    },
-    "title": {
-      "fr": "Casque",
-      "en": "Helmet"
-    },
-    "artist": "Yasmine Cherif",
-    "year": 2024,
-    "technique": {
-      "fr": "Huile sur toile, 60 × 80 cm",
-      "en": "Oil on canvas, 60 × 80 cm"
-    },
-    "text": {
-      "fr": "Un casque posé sur une table : l'attente avant le départ.",
-      "en": "A helmet resting on a table: the wait before setting off."
-    }
-  },
-  {
-    "id": 24,
-    "type": "photo",
-    "image": "images/works/24",
-    "ratio": 1.35,
-    "alt": {
-      "fr": "Roue de vélo en mouvement à la tombée de la nuit.",
-      "en": "A bicycle wheel turning at nightfall."
-    },
-    "title": {
-      "fr": "Dernier tour",
-      "en": "Last Ride"
-    },
-    "artist": "Étienne Roux",
-    "year": 2023,
-    "technique": {
-      "fr": "Photographie argentique",
-      "en": "Analog photograph"
-    },
-    "text": {
-      "fr": "La nuit tombe, la roue tourne encore un peu.",
-      "en": "Night falls, the wheel keeps turning a little longer."
+      "fr": "Librement inspirée de trois balades à vélo effectuées par l'artiste (aux Pays-Bas, à Annecy et au lac du Bourget), cette œuvre se présente comme une carte postale, un souvenir de vacances qui invite à prendre l'air, à prendre la route et à s'évader.",
+      "en": "Loosely inspired by three bike rides the artist took (in the Netherlands, in Annecy and at Lac du Bourget), this work takes the form of a postcard, a holiday keepsake that invites you to get some fresh air, hit the road and get away."
     }
   }
 ]

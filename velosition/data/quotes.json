@@ -9,49 +9,5 @@
       "fr": "La commissaire",
       "en": "The curator"
     }
-  },
-  {
-    "id": 2,
-    "text": {
-      "fr": "Je fais ce trajet tous les matins. Un jour, j'ai eu envie de garder la trace de ce que je ne regardais plus.",
-      "en": "I ride this route every morning. One day, I wanted to keep a trace of what I had stopped noticing."
-    },
-    "who": {
-      "fr": "Camille Roche",
-      "en": "Camille Roche"
-    }
-  },
-  {
-    "id": 3,
-    "text": {
-      "fr": "Le vélo, c'est la seule façon de traverser Paris en gardant les yeux grands ouverts.",
-      "en": "The bike is the only way to cross Paris with your eyes wide open."
-    },
-    "who": {
-      "fr": "Hugo Lefèvre",
-      "en": "Hugo Lefèvre"
-    }
-  },
-  {
-    "id": 4,
-    "text": {
-      "fr": "Mon vélo n'est pas rapide. Il est à moi, et c'est largement suffisant.",
-      "en": "My bike isn't fast. It's mine, and that's more than enough."
-    },
-    "who": {
-      "fr": "Inès Marchetti",
-      "en": "Inès Marchetti"
-    }
-  },
-  {
-    "id": 5,
-    "text": {
-      "fr": "On croit que le vélo mène quelque part. Il nous ramène surtout à nous.",
-      "en": "We think the bike takes us somewhere. Mostly, it brings us back to ourselves."
-    },
-    "who": {
-      "fr": "Étienne Roux",
-      "en": "Étienne Roux"
-    }
   }
 ]
