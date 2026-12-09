@@ -23,6 +23,7 @@ export function workRatio(work) {
   const items = work.series.items;
   if (work.series.layout === "stack") return 1 / items.reduce((s, it) => s + 1 / it.ratio, 0);
   // en grille, chaque ligne a la même hauteur : largeur = ligne la plus large
+  if (work.series.layout === "grid" && work.series.justify) return 1 / gridRows(work.series).reduce((s, r) => s + 1 / sumRatio(r), 0);
   if (work.series.layout === "grid") return Math.max(...gridRows(work.series).map(sumRatio)) / work.series.rows.length;
   // en ligne, toutes les images ont la même hauteur : les largeurs s'additionnent
   return items.reduce((s, it) => s + it.ratio, 0);
@@ -75,10 +76,14 @@ function figure(work, pos, { accent, share, block, eager, lang }) {
     let subs;
     if (layout === "grid") {
       // lignes de même hauteur, centrées : la largeur de chaque ligne suit la somme de ses proportions
-      const rows = gridRows(work.series), max = Math.max(...rows.map(sumRatio));
+      // "justify" : chaque ligne occupe toute la largeur (une ligne de peu d'images est donc plus haute)
+      const rows = gridRows(work.series), max = Math.max(...rows.map(sumRatio)), just = !!work.series.justify;
       let k = 0;
-      subs = rows.map(r => `<div class="srow" style="width:${(sumRatio(r) / max * 100).toFixed(3)}%">${
-        r.map(it => sub(it, k++, share * it.ratio / max)).join("")}</div>`).join("");
+      subs = rows.map(r => {
+        const tot = just ? sumRatio(r) : max;
+        return `<div class="srow" style="width:${just ? 100 : (sumRatio(r) / max * 100).toFixed(3)}%">${
+          r.map(it => sub(it, k++, share * it.ratio / tot)).join("")}</div>`;
+      }).join("");
     } else {
       subs = work.series.items.map((it, k) => sub(it, k, layout === "stack" ? share : share * (it.ratio / ratio))).join("");
     }

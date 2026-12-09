@@ -688,5 +688,152 @@
       "fr": "",
       "en": ""
     }
+  },
+  {
+    "id": 22,
+    "type": "photo",
+    "series": {
+      "layout": "row",
+      "items": [
+        {
+          "image": "images/works/22a",
+          "ratio": 1.5,
+          "alt": {
+            "fr": "Dans une rue de Bordeaux, deux jeunes femmes souriantes en écharpe, l'une à pied, l'autre sur un vélo à panier.",
+            "en": "On a Bordeaux street, two smiling young women in scarves, one walking, the other on a bike with a basket."
+          }
+        },
+        {
+          "image": "images/works/22b",
+          "ratio": 1.5,
+          "alt": {
+            "fr": "De profil, une jeune femme emmitouflée dans une grande écharpe pousse son vélo à panier devant une façade en pierre.",
+            "en": "In profile, a young woman wrapped in a large scarf walks her basket bike past a stone façade."
+          }
+        }
+      ]
+    },
+    "title": {
+      "fr": "Sans nom",
+      "en": "Sans nom"
+    },
+    "artist": "Clara",
+    "year": 2024,
+    "technique": {
+      "fr": "",
+      "en": ""
+    },
+    "text": {
+      "fr": "",
+      "en": ""
+    }
+  },
+  {
+    "id": 23,
+    "type": "sculpture",
+    "image": "images/works/23",
+    "ratio": 1.18,
+    "alt": {
+      "fr": "Petite sculpture de vélo en fil de fer accrochée à une porte blanche ; le cadre est entouré de fil bleu et une perle orange orne le guidon.",
+      "en": "Small wire bicycle sculpture hung on a white door; the frame is wrapped in blue thread and an orange bead decorates the handlebars."
+    },
+    "title": {
+      "fr": "Fer vêtu",
+      "en": "Fer vêtu"
+    },
+    "artist": "Salomé",
+    "year": 2026,
+    "technique": {
+      "fr": "",
+      "en": ""
+    },
+    "text": {
+      "fr": "Cette sculpture explore la matérialité du vélo à travers un jeu de matières et de couleurs. Le fil de fer évoque le métal du cadre, tandis que les fils colorés rappellent les vélos qui peuplent l'univers de l'artiste.",
+      "en": "This sculpture explores the materiality of the bike through an interplay of materials and colours. The wire evokes the metal of the frame, while the coloured threads recall the bikes that populate the artist's world."
+    }
+  },
+  {
+    "id": 24,
+    "type": "photo",
+    "series": {
+      "layout": "grid",
+      "items": [
+        {
+          "image": "images/works/24a",
+          "ratio": 0.75,
+          "alt": {
+            "fr": "Le pont d'un ferry sous un ciel bleu, chaises et tables vides face à la mer.",
+            "en": "A ferry deck under a blue sky, empty chairs and tables facing the sea."
+          }
+        },
+        {
+          "image": "images/works/24b",
+          "ratio": 1.33,
+          "alt": {
+            "fr": "Une jeune femme en lunettes de soleil de sport sourit sur le pont du ferry.",
+            "en": "A young woman in sports sunglasses smiles on the ferry deck."
+          }
+        },
+        {
+          "image": "images/works/24c",
+          "ratio": 0.75,
+          "alt": {
+            "fr": "Vue d'en haut d'un petit-déjeuner de camping sur une table de pique-nique : muesli, café, réchaud.",
+            "en": "Top-down view of a camping breakfast on a picnic table: muesli, coffee, camping stove."
+          }
+        },
+        {
+          "image": "images/works/24d",
+          "ratio": 0.75,
+          "alt": {
+            "fr": "Assise sur une passerelle au-dessus d'un ruisseau, une jeune femme prépare son repas sur un réchaud.",
+            "en": "Sitting on a footbridge over a stream, a young woman prepares her meal on a camping stove."
+          }
+        },
+        {
+          "image": "images/works/24e",
+          "ratio": 1.33,
+          "alt": {
+            "fr": "Au camping, une jeune femme mange assise dans l'herbe, devant deux vélos chargés et une tente.",
+            "en": "At a campsite, a young woman eats sitting on the grass, in front of two loaded bikes and a tent."
+          }
+        },
+        {
+          "image": "images/works/24f",
+          "ratio": 0.75,
+          "alt": {
+            "fr": "Deux amies souriantes posent avec leurs vélos chargés de sacoches sur la pelouse d'un camping.",
+            "en": "Two smiling friends pose with their pannier-laden bikes on a campsite lawn."
+          }
+        },
+        {
+          "image": "images/works/24g",
+          "ratio": 0.75,
+          "alt": {
+            "fr": "Des vélos garés en désordre devant une façade de briques à Copenhague.",
+            "en": "Bikes parked haphazardly in front of a brick façade in Copenhagen."
+          }
+        }
+      ],
+      "rows": [
+        2,
+        5
+      ],
+      "justify": true
+    },
+    "title": {
+      "fr": "Hambourg à Copenhague",
+      "en": "Hambourg à Copenhague"
+    },
+    "artist": "Salomé",
+    "year": 2026,
+    "technique": {
+      "fr": "Série de photographies numériques, Allemagne, Danemark",
+      "en": "Series of digital photographs, Germany, Denmark"
+    },
+    "text": {
+      "fr": "Cette série est constituée d'archives personnelles du premier « vrai » voyage à vélo de l'artiste, avec son amie Chloé. Entre challenge sportif, surtout l'occasion de traverser deux pays, de découvrir les joies de prendre le temps, et de vivre dehors le temps d'une semaine.",
+      "en": "This series is made up of personal archives from the artist's first “real” cycling trip, with her friend Chloé. Part sporting challenge, it was above all a chance to cross two countries, to discover the joys of taking one's time, and to live outdoors for a week."
+    }
   }
 ]
