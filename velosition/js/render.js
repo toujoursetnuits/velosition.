@@ -95,13 +95,11 @@ function figure(work, pos, { accent, share, block, eager, lang, num }) {
   } else {
     media = `<div class="${frameCls}" data-open="${work.id}">${picture(work, mediaItems(work)[0], 0, { share, block, eager, lang })}</div>`;
   }
-  // œuvre mise en avant : étiquette au-dessus, texte du cartel affiché sous l'œuvre
-  const feat = block.feature
-    ? `<p class="kick" data-w="${work.id}" data-f="kicker">${esc(UI[lang].feature)}</p>` : "";
+  // œuvre mise en avant : texte du cartel affiché sous l'œuvre
   const ftxt = block.feature && pick(work.text, lang)
     ? `<p class="ftxt" data-w="${work.id}" data-f="text">${esc(pick(work.text, lang))}</p>` : "";
   return `<figure class="fig c-${pos}${block.feature ? " feat" : ""}" data-i="${work.id}" style="--r:${ratio}">
-    ${feat}${media}
+    ${media}
     ${caption(work, lang, num)}${ftxt}
   </figure>`;
 }
@@ -164,7 +162,6 @@ export function translateRoute(root, data, lang) {
     if (el.dataset.f === "title") el.textContent = title;
     else if (el.dataset.f === "alt") el.alt = pick(mediaItems(w)[+el.dataset.k || 0].alt, lang);
     else if (el.dataset.f === "text") el.textContent = pick(w.text, lang);
-    else if (el.dataset.f === "kicker") el.textContent = u.feature;
     else if (el.dataset.f === "open") el.setAttribute("aria-label", `${u.open} ${title}`);
   });
   root.querySelectorAll("[data-q]").forEach(el => {
