@@ -185,7 +185,7 @@ a { color: inherit; }
 .bouton-hero:hover { transform: translate(-50%, calc(-50% - 4px)); }
 
 /* ============ LA RÉTROSPECTIVE (repris de l'aperçu du flyer) ============ */
-.retro { --zb: var(--c-white); padding: 5rem 0 7rem; }
+.retro { --zb: var(--c-white); padding: 5rem 0 3.5rem; }
 .retro-row { display: flex; align-items: center; gap: 2rem; }
 .retro-texte { flex: 1; display: flex; flex-direction: column; align-items: flex-start; gap: 1.5rem; }
 .retro h2 { color: var(--c-flyer); font-weight: 700; font-size: clamp(2.6rem, 5.2vw, 4.6rem); line-height: .9; }
@@ -197,10 +197,8 @@ a { color: inherit; }
 .adresse { font-style: normal; color: var(--c-flyer); font-size: 1.5rem; font-weight: 700; line-height: 1.35; }
 .adresse span { display: block; }
 
-/* bande de couleur « Voir le catalogue » : une seule couleur, sans motif */
-.cta { --zb: var(--c-sky); padding: 6rem 0; text-align: center; }
-/* premier bloc du parcours : bord droit et plus d'air sous la bande */
-.flow > section.zone:first-of-type { padding-top: 9rem; }
+/* bande « Voir le catalogue » : blanche, dans la continuité de « Rétrospective » */
+.cta { --zb: var(--c-white); padding: 0 0 4.5rem; text-align: center; }
 .bouton-grand { font-size: 1.9rem; }
 
 /* carrousel : photos prises pendant l'exposition */
@@ -365,7 +363,7 @@ dialog::backdrop { background: rgba(20, 28, 68, .72); }
   .hero-texte { flex-direction: column; align-items: flex-start; gap: 1.25rem; }
   .title, .sub { flex: none; }
   .hero-image { height: 360px; }
-  .retro { padding: 2.5rem 0 5rem; }
+  .retro { padding: 2.5rem 0 2.5rem; }
   .retro-row { flex-direction: column; align-items: stretch; }
   .carrousel { flex: none; width: 100%; }
   .bouton-hero, .bouton-grand { font-size: 1.5rem; }
@@ -375,8 +373,7 @@ dialog::backdrop { background: rgba(20, 28, 68, .72); }
 @media (max-width: 720px) {
   :root { --ds: .62; --gm: .62; --bar-h: 3.1rem; }
   .flow .zone { padding: 5rem 0; }
-  .flow > section.zone:first-of-type { padding-top: 6rem; }
-  .cta { padding: 4rem 0; }
+  .cta { padding: 0 0 3.5rem; }
   .blk { width: calc(var(--wm) * 1%); margin-left: calc((100% - var(--wm) * 1%) * var(--x)); }
   .thx { padding: 7rem 0 4rem; }
   /* cartels latéraux : passent sous l'image */
