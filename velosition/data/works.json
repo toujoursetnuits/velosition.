@@ -1035,5 +1035,35 @@
       "fr": "Cette œuvre collective réunit dix-sept dessins réalisés par les dix-sept élèves de moyenne et grande sections de l'école de Stosswihr, sous la conduite de leur enseignante, Margaux. Par la diversité des formes, des couleurs et des regards, elle montre combien le vélo occupe, dès l'enfance, une place particulière dans l'imaginaire.",
       "en": "This collective work brings together seventeen drawings made by the seventeen pupils in the middle and upper kindergarten classes at the Stosswihr school, under the guidance of their teacher, Margaux. Through the diversity of its shapes, colours and perspectives, it shows how the bike holds a special place in the imagination from childhood onwards."
     }
+  },
+  {
+    "id": 26,
+    "type": "video",
+    "image": "images/works/26",
+    "ratio": 1.29,
+    "alt": {
+      "fr": "Vidéo filmée à vélo : roue avant et asphalte qui défile, cyclistes chargés de sacoches sur une route de campagne, sous le titre « pneus sur asphalte ».",
+      "en": "Video filmed from a bike: front wheel and passing asphalt, cyclists with panniers on a country road, under the caption “pneus sur asphalte”."
+    },
+    "title": {
+      "fr": "Expérimentation vidéo",
+      "en": "Expérimentation vidéo"
+    },
+    "artist": "Salomé",
+    "year": 2025,
+    "technique": {
+      "fr": "Vidéo",
+      "en": "Video"
+    },
+    "text": {
+      "fr": "",
+      "en": ""
+    },
+    "video": {
+      "src": "videos/26.mp4?v=2026-12-15",
+      "poster": "",
+      "hasSound": true,
+      "captions": ""
+    }
   }
 ]
