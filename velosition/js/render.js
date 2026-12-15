@@ -14,7 +14,7 @@ const MAX_WRAP = 1240; // doit correspondre à --wrap
 /* chemins des deux tailles d'une image (voir scripts/optimize-images.mjs) */
 /* IMG_V : à changer quand on remplace une image par une autre du même nom,
    pour que les navigateurs ne gardent pas l'ancienne en cache */
-export const IMG_V = "2026-12-09b";
+export const IMG_V = "2026-12-15";
 export const imageSet = base => ({ small: `${base}-1000.webp?v=${IMG_V}`, large: `${base}-2400.webp?v=${IMG_V}` });
 
 /* images d'une œuvre : une seule, ou une série (2 ou 3 images, en ligne ou empilées) */
@@ -93,7 +93,10 @@ function figure(work, pos, { accent, share, block, eager, lang, num }) {
     const sg = work.series.gap != null ? ` style="--series-gap:${work.series.gap}rem"` : "";
     media = `<div class="${frameCls} series s-${layout === "stack" ? "stack" : layout === "grid" ? "grid" : "row"}" data-open="${work.id}"${sg}>${subs}</div>`;
   } else {
-    media = `<div class="${frameCls}" data-open="${work.id}">${picture(work, mediaItems(work)[0], 0, { share, block, eager, lang })}</div>`;
+    // vidéo : lue en boucle, sans son, quand elle passe à l'écran (voir main.js)
+    const loop = work.type === "video" && work.video?.src
+      ? `<video class="loop" muted loop playsinline preload="none" data-src="${esc(work.video.src)}" aria-hidden="true"></video>` : "";
+    media = `<div class="${frameCls}" data-open="${work.id}">${picture(work, mediaItems(work)[0], 0, { share, block, eager, lang })}${loop}</div>`;
   }
   // œuvre mise en avant : texte du cartel affiché sous l'œuvre
   const ftxt = block.feature && pick(work.text, lang)

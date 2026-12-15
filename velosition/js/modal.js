@@ -131,7 +131,8 @@ export function initModal({ works, order, getLang }) {
       btn.type = "button";
       btn.className = "play";
       if (work.video.src) {
-        btn.innerHTML = `${PLAY_ICON}<span>${t.play}</span>`;
+        btn.innerHTML = PLAY_ICON;
+        btn.setAttribute("aria-label", t.play);
         btn.addEventListener("click", () => startVideo(work));
       } else {
         btn.disabled = true;

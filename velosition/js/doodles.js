@@ -110,13 +110,5 @@ export function blockDoodles(seed, gap, { stickers = true, corner = "tl" } = {})
   return out;
 }
 
-/* ===== Compositions fixes (remerciements) ===== */
-export const SCENES = {
-  thx: () =>
-    doodle("sun", 200, "a", -8, "top:4rem;right:6vw", { rough: true }) +
-    doodle("grid", 110, "a", 0, "bottom:9rem;left:5vw") +
-    doodle("polka", 120, "a", 0, "bottom:1rem;right:4vw")
-};
-
 /* petite icône de vélo dessinée à la main (bouton du mini-cartel) */
 export const BIKE_ICON = `<svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M8 68 C7 56 18 49 28 51 C40 54 45 68 38 78 C30 88 13 86 9 75"/><path d="M60 68 C59 56 70 49 80 51 C92 54 97 68 90 78 C82 88 65 86 61 75"/><path d="M24 68 L44 38 L72 38 L78 68"/><path d="M24 68 L50 68 L72 38"/><path d="M44 38 L50 68"/><path d="M72 38 L70 27 L82 25"/><path d="M36 32 L52 31"/></svg>`;

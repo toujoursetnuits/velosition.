@@ -4,7 +4,7 @@
    ===================================================================== */
 import { initialLang, rememberLang, applyStatic, LANGS } from "./i18n.js";
 import { renderRoute, translateRoute, routeOrder, pad } from "./render.js";
-import { SCENES, edge } from "./doodles.js";
+import { edge } from "./doodles.js";
 import { initModal } from "./modal.js";
 
 const root = document.documentElement;
@@ -23,7 +23,6 @@ const order = routeOrder(layout);
 const route = document.getElementById("route");
 renderRoute(route, data, { lang });
 document.querySelectorAll("[data-edge]").forEach(el => el.style.setProperty("--edge", edge(+el.dataset.edge)));
-document.querySelectorAll("[data-scene]").forEach(el => { el.innerHTML = SCENES[el.dataset.scene](); });
 applyStatic(lang);
 syncLangButtons();
 
@@ -35,7 +34,30 @@ const revealables = document.querySelectorAll(".blk, .dd");
 if (reduceMotion.matches) revealables.forEach(el => el.classList.add("in"));
 else revealables.forEach(el => reveal.observe(el));
 
-/* ===== Carrousel « La rétrospective » ===== */
+/* ===== Vidéos du parcours : lecture automatique (sans son) quand elles sont à l'écran ===== */
+const loops = [...document.querySelectorAll("video.loop")];
+if (loops.length && !reduceMotion.matches) {
+  const vio = new IntersectionObserver(entries => {
+    for (const e of entries) {
+      const v = e.target;
+      if (e.isIntersecting) {
+        if (!v.src) v.src = v.dataset.src;
+        v.play().then(() => v.parentElement.classList.add("playing")).catch(() => {});
+      } else if (!v.paused) v.pause();
+    }
+  }, { threshold: 0.5 });
+  loops.forEach(v => vio.observe(v));
+  // en pause pendant que le cartel est ouvert, reprise à la fermeture
+  const dlg = document.getElementById("dlg");
+  new MutationObserver(() => {
+    loops.forEach(v => {
+      if (dlg.open) v.pause();
+      else if (v.src) { vio.unobserve(v); vio.observe(v); } // l'observateur relance si elle est à l'écran
+    });
+  }).observe(dlg, { attributes: true, attributeFilter: ["open"] });
+}
+
+/* ===== Carrousel « Rétrospective » ===== */
 (function carousel() {
   const box = document.querySelector(".carrousel");
   if (!box) return;

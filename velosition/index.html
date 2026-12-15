@@ -80,23 +80,22 @@
       </div>
     </section>
 
-    <!-- ========== LA RÉTROSPECTIVE (texte + carrousel de photos de l'expo) ========== -->
+    <!-- ========== RÉTROSPECTIVE (texte + carrousel de photos de l'expo) ========== -->
     <section class="retro zone" id="retro" data-zone="white" aria-labelledby="retro-title">
       <div class="wrap retro-row">
         <div class="retro-texte">
-          <p class="pastille" data-i18n="pill">Exposition virtuelle</p>
-          <h2 id="retro-title" data-i18n="retro">La rétrospective</h2>
+          <p class="pastille" data-i18n="date">18 au 29 novembre 2026</p>
+          <h2 id="retro-title" data-i18n="retro">Rétrospective</h2>
           <p data-i18n="c1">Sortir du vélo-sport, voire vélo-performance, et célébrer le tous.tes-à-vélo, toujours-vélo. Du vélo-matin à la vélo-balade, en vélo-mocassins, ou en vélib-couinant. Vélo-vélo-vélo.</p>
           <p data-i18n="c2">Telle était l'ambition de la Vélo'sition, qui a exposé une vingtaine d'œuvres soigneusement sélectionnées pour leur illustration des plus diverses de la pratique cycliste urbaine.</p>
-          <address class="adresse"><span data-i18n="addr1">ÉTAGE VOLTAIRE,</span><span data-i18n="addr2">210 Bd Voltaire, Paris 11.</span><span class="dates" data-i18n="date">Du 18 au 29 novembre 2026</span></address>
-          <a href="#route" class="bouton" id="enter"><span data-i18n="enter">Entrer dans l'expo</span> <span aria-hidden="true">↓</span></a>
+          <address class="adresse"><span data-i18n="addr1">ÉTAGE VOLTAIRE,</span><span data-i18n="addr2">210 Bd Voltaire, Paris 11.</span></address>
         </div>
 
         <div class="carrousel" role="group" aria-roledescription="carrousel" aria-label="Photos de l'exposition" data-i18n-aria="carousel">
-          <div class="diapo active"><img src="images/expo/expo-1-1000.webp" srcset="images/expo/expo-1-1000.webp 1000w, images/expo/expo-1-1600.webp 1600w" sizes="(max-width: 767px) 90vw, 560px" width="750" height="1000" alt="Une quinzaine de personnes rassemblées autour d'une table basse, papiers et ciseaux en main, sous des dessins de vélos accrochés au mur." data-i18n-alt="ph1"></div>
-          <div class="diapo"><img src="images/expo/expo-2-1000.webp" srcset="images/expo/expo-2-1000.webp 1000w, images/expo/expo-2-1600.webp 1600w" sizes="(max-width: 767px) 90vw, 560px" width="1000" height="750" alt="Cinq visiteurs debout, bras croisés ou mains dans les poches, regardent attentivement une œuvre." data-i18n-alt="ph2" loading="lazy"></div>
-          <div class="diapo"><img src="images/expo/expo-3-1000.webp" srcset="images/expo/expo-3-1000.webp 1000w, images/expo/expo-3-1600.webp 1600w" sizes="(max-width: 767px) 90vw, 560px" width="750" height="1000" alt="Une personne, verre à la main, parle devant les œuvres accrochées au mur." data-i18n-alt="ph3" loading="lazy"></div>
-          <div class="diapo"><img src="images/expo/expo-4-1000.webp" srcset="images/expo/expo-4-1000.webp 1000w, images/expo/expo-4-1600.webp 1600w" sizes="(max-width: 767px) 90vw, 560px" width="750" height="1000" alt="Accrochage au mur : plusieurs photographies de cyclistes et leurs cartels." data-i18n-alt="ph4" loading="lazy"></div>
+          <div class="diapo active"><img src="images/expo/expo-1-1000.webp?v=2" srcset="images/expo/expo-1-1000.webp?v=2 1000w, images/expo/expo-1-1600.webp?v=2 1600w" sizes="(max-width: 767px) 90vw, 560px" width="750" height="1000" alt="Une quinzaine de personnes rassemblées autour d'une table basse, papiers et ciseaux en main, sous des dessins de vélos accrochés au mur." data-i18n-alt="ph1"></div>
+          <div class="diapo"><img src="images/expo/expo-2-1000.webp?v=2" srcset="images/expo/expo-2-1000.webp?v=2 1000w, images/expo/expo-2-1600.webp?v=2 1600w" sizes="(max-width: 767px) 90vw, 560px" width="1000" height="750" alt="Cinq visiteurs debout, bras croisés ou mains dans les poches, regardent attentivement une œuvre." data-i18n-alt="ph2" loading="lazy"></div>
+          <div class="diapo"><img src="images/expo/expo-3-1000.webp?v=2" srcset="images/expo/expo-3-1000.webp?v=2 1000w, images/expo/expo-3-1600.webp?v=2 1600w" sizes="(max-width: 767px) 90vw, 560px" width="750" height="1000" alt="Une personne, verre à la main, parle devant les œuvres accrochées au mur." data-i18n-alt="ph3" loading="lazy"></div>
+          <div class="diapo"><img src="images/expo/expo-4-1000.webp?v=2" srcset="images/expo/expo-4-1000.webp?v=2 1000w, images/expo/expo-4-1600.webp?v=2 1600w" sizes="(max-width: 767px) 90vw, 560px" width="750" height="1000" alt="Accrochage au mur : plusieurs photographies de cyclistes et leurs cartels." data-i18n-alt="ph4" loading="lazy"></div>
 
           <button class="fleche fleche-gauche" type="button" aria-label="Photo précédente" data-i18n-aria="prevPhoto">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
@@ -108,6 +107,11 @@
       </div>
     </section>
 
+    <!-- ========== BANDE « VOIR LE CATALOGUE » ========== -->
+    <section class="cta zone" data-zone="sky">
+      <a href="#route" class="bouton bouton-grand" id="enter"><span data-i18n="enter">Voir le catalogue</span> <span aria-hidden="true">↓</span></a>
+    </section>
+
     <!-- ========== PARCOURS (construit depuis data/*.json) ========== -->
     <section class="flow" id="route" tabindex="-1" aria-labelledby="route-title">
       <h2 class="sr-only" id="route-title" data-i18n="route">Le parcours des œuvres</h2>
@@ -116,7 +120,6 @@
 
     <!-- ========== REMERCIEMENTS ========== -->
     <section class="thx zone e dark" data-zone="navy" data-edge="9" aria-labelledby="thx-title">
-      <div class="dd-layer" data-scene="thx"></div>
       <div class="wrap">
         <h2 id="thx-title" data-i18n="thx">Remerciements</h2>
         <p data-i18n="t1">Un immense merci à tous.tes les artistes qui ont confié leurs œuvres à la Vélo’sition, ainsi qu’à tous.tes les curieux.ses venu.e.s au vernissage.</p>
@@ -129,7 +132,7 @@
   <footer class="end zone dark" data-zone="navy">
     <div class="wrap">
       <div>
-        <p>© 2026 Étage Voltaire · <span data-i18n="rights">Œuvres et photographies © les artistes</span></p>
+        <p>© 2026 Étage Voltaire</p>
         <a href="#top"><span data-i18n="top">Retour en haut</span> <span aria-hidden="true">↑</span></a>
       </div>
     </div>
