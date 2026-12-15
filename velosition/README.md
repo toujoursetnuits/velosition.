@@ -75,7 +75,7 @@ Si le nombre d'œuvres change, `npm run placeholders` recrée les images proviso
 |---|---|
 | Cartels (titre, artiste, année, technique, texte, texte alternatif) | `data/works.json` |
 | Citations et leur source | `data/quotes.json` |
-| Textes de la page (sous-titre, mot de la commissaire, remerciements, boutons…) | `js/i18n.js` |
+| Textes de la page (sous-titre, « La rétrospective », remerciements, boutons, descriptions des photos du carrousel…) | `js/i18n.js` |
 
 Chaque texte traduisible s'écrit `{ "fr": "…", "en": "…" }`. Si la version anglaise manque, la page affiche le français.
 
@@ -103,7 +103,7 @@ Chaque texte traduisible s'écrit `{ "fr": "…", "en": "…" }`. Si la version 
 
 Le nombre de vidéos dépend uniquement des données : toute œuvre `"type": "video"` avec un bloc `"video"` devient une vidéo.
 
-- `src` : adresse du fichier MP4 (de préférence hébergé ailleurs que dans le dépôt : Vercel Blob, Cloudflare R2, Bunny…). Tant que `src` est vide, le cartel affiche « Vidéo bientôt disponible ».
+- `src` : adresse du fichier MP4. Les petites vidéos peuvent aller dans `videos/` (ex. `videos/26.mp4`, 5 Mo) ; au-delà de quelques dizaines de Mo, mieux vaut un hébergement externe (Vercel Blob, Cloudflare R2, Bunny…). Tant que `src` est vide, le cartel affiche « Vidéo bientôt disponible ».
 - `poster` : image affichée avant la lecture. Vide = l'image de l'œuvre.
 - `hasSound` : affiche le bouton « Activer le son ». La vidéo démarre toujours **au clic et sans son**.
 - `captions` : fichier de sous-titres WebVTT (`.vtt`), soit une seule adresse, soit `{ "fr": "…", "en": "…" }`.
@@ -119,7 +119,7 @@ Tout est en tête de `css/style.css` :
 - `--ds` : taille des gribouillis ; `--gm` : espaces verticaux du parcours (tous deux réduits sur mobile) ;
 - `--zoom` : grossissement du zoom (2,4 par défaut).
 
-Les blocs du parcours (rose, lilas, ciel, cobalt) se choisissent dans `data/layout.json` par leur nom (`"color": "lilac"`) ; `"dark": true` passe le texte en clair. Le hero (rose flyer), le mot de la commissaire (blush) et les remerciements (marine) sont fixes.
+Les blocs du parcours (rose, lilas, ciel, cobalt) se choisissent dans `data/layout.json` par leur nom (`"color": "lilac"`) ; `"dark": true` passe le texte en clair. Le hero (rose flyer), « La rétrospective » (blanc) et les remerciements (marine) sont fixes. Le haut de la page reprend la mise en page du flyer : photos du carrousel dans `images/expo/` (WebP, 1000 et 1600 px), textes dans `js/i18n.js`.
 
 Contraste vérifié (WCAG AA) : texte marine sur rose flyer 6,5:1, blush 13,9:1, rose 10,8:1, lilas 10,9:1, ciel 8,6:1 ; texte ivoire sur cobalt 8,2:1 et sur marine 15,4:1. Si vous changez une couleur, vérifiez-la, par exemple sur <https://webaim.org/resources/contrastchecker/>.
 

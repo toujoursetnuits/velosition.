@@ -34,7 +34,8 @@
   /* blocs de fond, dans l'ordre du parcours */
   --c-paper: #fbf7f0;  /* zone de l'œuvre phare */
   --c-flyer: #ff65e7;   /* 1. rose du flyer (hero) */
-  --c-blush: #fde6ee;   /* 2. blush (mot de la commissaire) */
+  --c-white: #ffffff;   /* 2. blanc (la rétrospective, comme sur le flyer) */
+  --c-blush: #fde6ee;   /* blush */
   --c-rose: #f8c3dc;    /* 3. rose */
   --c-lilac: #dccbf5;   /* 4. lilas */
   --c-sky: #9dbcf5;     /* 5. bleu ciel */
@@ -160,29 +161,55 @@ a { color: inherit; }
 .js .dd.in .f { transform: scale(1); }
 .dd-layer { position: absolute; inset: 0; pointer-events: none; overflow: clip; }
 
-/* ============ HERO ============ */
-.hero .wrap { width: 100%; }
-.hero { --zb: var(--c-flyer); min-height: 100svh; display: flex; flex-direction: column; justify-content: flex-end; padding: 6rem 0 3rem; }
-.title {
-  font-weight: 800; font-size: clamp(3.2rem, 14.6vw, 14rem); letter-spacing: -.05em; line-height: .85;
-  white-space: nowrap; margin-left: -.04em; position: relative; z-index: 1;
+/* ============ BOUTON ROSE (même format que sur le flyer) ============ */
+.bouton {
+  display: inline-block; padding: 1rem 2.2rem; border-radius: 999px;
+  background: var(--c-flyer); color: #fff;
+  font: 700 1.4rem var(--font); line-height: 1.2; text-decoration: none; white-space: nowrap;
+  transition: transform .15s;
 }
-.hero-row { display: flex; justify-content: space-between; align-items: flex-end; gap: 2rem; margin-top: 2.2rem; position: relative; z-index: 1; }
-.sub { max-width: 30ch; font-size: clamp(1.1rem, 2vw, 1.55rem); font-weight: 500; line-height: 1.3; }
-.info { display: flex; flex-direction: column; align-items: flex-end; gap: 1rem; text-align: right; }
-.pill {
-  display: inline-block; border: 3px solid var(--ink); border-radius: 999px; padding: .45rem 1.3rem;
-  font-weight: 700; font-size: clamp(1.05rem, 2.2vw, 1.6rem); white-space: nowrap;
-}
-.addr { font-style: normal; font-weight: 700; font-size: clamp(1rem, 1.8vw, 1.35rem); line-height: 1.25; }
-.addr span { display: block; }
+.bouton:hover { transform: translateY(-4px); }
+.bouton:focus-visible { outline-color: var(--c-navy); }
 
-/* ============ MOT DE LA COMMISSAIRE ============ */
-.intro { --zb: var(--c-blush); padding: 9rem 0 6rem; }
-.intro .wrap { display: grid; grid-template-columns: 1fr 3fr; gap: 2rem; }
-.label { font-size: .78rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; padding-top: .7rem; line-height: 1.4; }
-.big { font-size: clamp(1.35rem, 2.6vw, 2.15rem); font-weight: 500; line-height: 1.25; letter-spacing: -.01em; max-width: 30em; position: relative; z-index: 1; }
-.big + .big { margin-top: 1.4rem; }
+/* ============ HERO (repris du flyer) ============ */
+.hero { --zb: var(--c-flyer); padding: calc(var(--bar-h) + clamp(2rem, 5vw, 4rem)) 0 0; }
+.hero-texte { display: flex; align-items: flex-end; gap: 2rem; padding-bottom: 2.5rem; }
+.title {
+  flex: 65; font-weight: 700; font-size: clamp(3.5rem, 11vw, 9.3rem); line-height: .8;
+  white-space: nowrap; margin-left: -.04em;
+}
+.sub { flex: 35; font-size: 1.5rem; line-height: 1.5; }
+.hero-image { position: relative; height: 540px; }
+.hero-image img { width: 100%; height: 100%; object-fit: cover; object-position: center 35%; }
+.bouton-hero { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); font-size: 1.9rem; }
+.bouton-hero:hover { transform: translate(-50%, calc(-50% - 4px)); }
+
+/* ============ LA RÉTROSPECTIVE (repris de l'aperçu du flyer) ============ */
+.retro { --zb: var(--c-white); padding: 5rem 0 7rem; }
+.retro-row { display: flex; align-items: center; gap: 2rem; }
+.retro-texte { flex: 1; display: flex; flex-direction: column; align-items: flex-start; gap: 1.5rem; }
+.retro h2 { color: var(--c-flyer); font-weight: 700; font-size: clamp(2.6rem, 5.2vw, 4.6rem); line-height: .9; }
+.retro-texte p { font-size: 1.25rem; }
+.retro-texte .pastille {
+  border: 3px solid var(--c-flyer); border-radius: 999px; padding: .5rem 1.25rem;
+  color: var(--c-flyer); font-size: 1.5rem; font-weight: 700; line-height: 1.3;
+}
+.adresse { font-style: normal; color: var(--c-flyer); font-size: 1.5rem; font-weight: 700; line-height: 1.35; }
+.adresse span { display: block; }
+.adresse .dates { margin-top: .4rem; }
+
+/* carrousel : photos prises pendant l'exposition */
+.carrousel { flex: 1; position: relative; aspect-ratio: 1 / 1; overflow: hidden; }
+.diapo { position: absolute; inset: 0; opacity: 0; visibility: hidden; transition: opacity .8s ease, visibility 0s .8s; }
+.diapo.active { opacity: 1; visibility: visible; transition: opacity .8s ease; }
+.diapo img { width: 100%; height: 100%; object-fit: cover; }
+.fleche {
+  position: absolute; bottom: 24px; z-index: 1; width: 48px; height: 48px; border-radius: 50%;
+  background: var(--c-flyer); color: #fff; display: grid; place-items: center;
+}
+.fleche-gauche { right: calc(50% + 6px); }
+.fleche-droite { left: calc(50% + 6px); }
+.fleche:focus-visible { outline-color: #fff; box-shadow: 0 0 0 6px var(--c-navy); }
 
 /* ============ PARCOURS ============ */
 /* --w largeur (%), --wm largeur mobile (%), --x position horizontale (0→1), --g espace au-dessus (rem) */
@@ -323,15 +350,22 @@ dialog::backdrop { background: rgba(20, 28, 68, .72); }
 .mnav { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: auto; padding-top: 1rem; }
 .mnav .pillbtn { padding: .5rem 1.1rem; font-size: .9rem; }
 
+/* ============ TÉLÉPHONE (< 768 px, comme sur le flyer) ============ */
+@media (max-width: 767px) {
+  .hero-texte { flex-direction: column; align-items: flex-start; gap: 1.25rem; }
+  .title, .sub { flex: none; }
+  .hero-image { height: 360px; }
+  .retro { padding: 2.5rem 0 5rem; }
+  .retro-row { flex-direction: column; align-items: stretch; }
+  .carrousel { flex: none; width: 100%; }
+  .bouton-hero { font-size: 1.5rem; }
+}
+
 /* ============ MOBILE (< 720 px) ============ */
 @media (max-width: 720px) {
   :root { --ds: .62; --gm: .62; --bar-h: 3.1rem; }
   .flow .zone { padding: 5rem 0; }
   .blk { width: calc(var(--wm) * 1%); margin-left: calc((100% - var(--wm) * 1%) * var(--x)); }
-  .hero-row { flex-direction: column; align-items: flex-start; }
-  .info { align-items: flex-start; text-align: left; }
-  .intro { padding: 7rem 0 4.5rem; }
-  .intro .wrap { grid-template-columns: 1fr; gap: 1rem; }
   .thx { padding: 7rem 0 4rem; }
   .thx p { margin-right: 0; }
   /* cartels latéraux : passent sous l'image */
@@ -354,6 +388,8 @@ dialog::backdrop { background: rgba(20, 28, 68, .72); }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
+  .bouton:hover { transform: none; }
+  .bouton-hero:hover { transform: translate(-50%, -50%); }
   .js .blk { opacity: 1; transform: none; }
   .js .dd { opacity: 1; }
   .js .dd path { stroke-dashoffset: 0; }

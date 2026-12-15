@@ -110,18 +110,8 @@ export function blockDoodles(seed, gap, { stickers = true, corner = "tl" } = {})
   return out;
 }
 
-/* ===== Compositions fixes (hero, mot de la commissaire, remerciements) ===== */
+/* ===== Compositions fixes (remerciements) ===== */
 export const SCENES = {
-  hero: () =>
-    doodle("sun", 190, "a", 6, "top:8%;right:5vw", { rough: true }) +
-    doodle("grid", 110, "a", 0, "top:14%;left:40vw") +
-    doodle("squig", 160, "i", -8, "top:24%;left:5vw", { rough: true }) +
-    doodle("ring", 90, "i", 12, "top:26%;right:30vw") +
-    doodle("polka", 120, "a", 0, "top:36%;right:12vw"),
-  intro: () =>
-    doodle("hatch", 90, "a", 0, "top:3rem;right:9vw") +
-    doodle("loops", 190, "i", -6, "bottom:-2rem;left:8vw", { rough: true }) +
-    doodle("dots", 100, "a", 0, "top:2.5rem;left:52vw"),
   thx: () =>
     doodle("sun", 200, "a", -8, "top:4rem;right:6vw", { rough: true }) +
     doodle("grid", 110, "a", 0, "bottom:9rem;left:5vw") +

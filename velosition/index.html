@@ -68,29 +68,42 @@
   <!-- Les textes ci-dessous sont un repli en français (page lisible avant le JavaScript) :
        la source à modifier est js/i18n.js -->
   <main id="main">
-    <!-- ========== HERO ========== -->
+    <!-- ========== HERO (même mise en page que le flyer) ========== -->
     <section class="hero zone" id="top" data-zone="flyer">
-      <div class="dd-layer" data-scene="hero"></div>
-      <div class="wrap">
+      <div class="wrap hero-texte">
         <h1 class="title">Vélo'sition</h1>
-        <div class="hero-row">
-          <p class="sub" data-i18n="sub">Une exposition intimiste pour les amoureux.ses du vélo et de ce qu'il représente : liberté, créativité, évasion.</p>
-          <div class="info">
-            <p class="pill" data-i18n="date">18 au 29 novembre 2026</p>
-            <address class="addr"><span data-i18n="addr1">ÉTAGE VOLTAIRE,</span><span data-i18n="addr2">210 Bd Voltaire, Paris 11.</span></address>
-          </div>
-        </div>
+        <p class="sub" data-i18n="sub">Une exposition intimiste pour les amoureux.ses du vélo et de ce qu'il représente : liberté, créativité, évasion.</p>
+      </div>
+      <div class="hero-image">
+        <img src="images/expo/hero.webp" width="736" height="552" alt="" fetchpriority="high">
+        <a href="#retro" class="bouton bouton-hero" data-i18n="more">En savoir plus</a>
       </div>
     </section>
 
-    <!-- ========== MOT DE LA COMMISSAIRE ========== -->
-    <section class="intro zone e" data-zone="blush" data-edge="1" aria-labelledby="intro-title">
-      <div class="dd-layer" data-scene="intro"></div>
-      <div class="wrap">
-        <h2 class="label" id="intro-title" data-i18n="cur">Mot de la commissaire</h2>
-        <div>
-          <p class="big" data-i18n="c1">Sortir du vélo-sport, voire vélo-performance, et célébrer le tous.tes-à-vélo, toujours-vélo. Du vélo-matin à la vélo-balade, en vélo-mocassins, ou en vélib-couinant. Vélo-vélo-vélo.</p>
-          <p class="big" data-i18n="c2">Telle est l'ambition de la Vélo'sition, qui expose une vingtaine d'œuvres soigneusement sélectionnées pour leur illustration des plus diverses de la pratique cycliste urbaine.</p>
+    <!-- ========== LA RÉTROSPECTIVE (texte + carrousel de photos de l'expo) ========== -->
+    <section class="retro zone" id="retro" data-zone="white" aria-labelledby="retro-title">
+      <div class="wrap retro-row">
+        <div class="retro-texte">
+          <p class="pastille" data-i18n="pill">Exposition virtuelle</p>
+          <h2 id="retro-title" data-i18n="retro">La rétrospective</h2>
+          <p data-i18n="c1">Sortir du vélo-sport, voire vélo-performance, et célébrer le tous.tes-à-vélo, toujours-vélo. Du vélo-matin à la vélo-balade, en vélo-mocassins, ou en vélib-couinant. Vélo-vélo-vélo.</p>
+          <p data-i18n="c2">Telle était l'ambition de la Vélo'sition, qui a exposé une vingtaine d'œuvres soigneusement sélectionnées pour leur illustration des plus diverses de la pratique cycliste urbaine.</p>
+          <address class="adresse"><span data-i18n="addr1">ÉTAGE VOLTAIRE,</span><span data-i18n="addr2">210 Bd Voltaire, Paris 11.</span><span class="dates" data-i18n="date">Du 18 au 29 novembre 2026</span></address>
+          <a href="#route" class="bouton" id="enter"><span data-i18n="enter">Entrer dans l'expo</span> <span aria-hidden="true">↓</span></a>
+        </div>
+
+        <div class="carrousel" role="group" aria-roledescription="carrousel" aria-label="Photos de l'exposition" data-i18n-aria="carousel">
+          <div class="diapo active"><img src="images/expo/expo-1-1000.webp" srcset="images/expo/expo-1-1000.webp 1000w, images/expo/expo-1-1600.webp 1600w" sizes="(max-width: 767px) 90vw, 560px" width="750" height="1000" alt="Une quinzaine de personnes rassemblées autour d'une table basse, papiers et ciseaux en main, sous des dessins de vélos accrochés au mur." data-i18n-alt="ph1"></div>
+          <div class="diapo"><img src="images/expo/expo-2-1000.webp" srcset="images/expo/expo-2-1000.webp 1000w, images/expo/expo-2-1600.webp 1600w" sizes="(max-width: 767px) 90vw, 560px" width="1000" height="750" alt="Cinq visiteurs debout, bras croisés ou mains dans les poches, regardent attentivement une œuvre." data-i18n-alt="ph2" loading="lazy"></div>
+          <div class="diapo"><img src="images/expo/expo-3-1000.webp" srcset="images/expo/expo-3-1000.webp 1000w, images/expo/expo-3-1600.webp 1600w" sizes="(max-width: 767px) 90vw, 560px" width="750" height="1000" alt="Une personne, verre à la main, parle devant les œuvres accrochées au mur." data-i18n-alt="ph3" loading="lazy"></div>
+          <div class="diapo"><img src="images/expo/expo-4-1000.webp" srcset="images/expo/expo-4-1000.webp 1000w, images/expo/expo-4-1600.webp 1600w" sizes="(max-width: 767px) 90vw, 560px" width="750" height="1000" alt="Accrochage au mur : plusieurs photographies de cyclistes et leurs cartels." data-i18n-alt="ph4" loading="lazy"></div>
+
+          <button class="fleche fleche-gauche" type="button" aria-label="Photo précédente" data-i18n-aria="prevPhoto">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <button class="fleche fleche-droite" type="button" aria-label="Photo suivante" data-i18n-aria="nextPhoto">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
         </div>
       </div>
     </section>

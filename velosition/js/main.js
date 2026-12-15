@@ -35,6 +35,29 @@ const revealables = document.querySelectorAll(".blk, .dd");
 if (reduceMotion.matches) revealables.forEach(el => el.classList.add("in"));
 else revealables.forEach(el => reveal.observe(el));
 
+/* ===== Carrousel « La rétrospective » ===== */
+(function carousel() {
+  const box = document.querySelector(".carrousel");
+  if (!box) return;
+  const slides = [...box.querySelectorAll(".diapo")];
+  let cur = 0, paused = false;
+  const show = n => {
+    slides[cur].classList.remove("active");
+    cur = (n + slides.length) % slides.length; // revient au début après la dernière
+    slides[cur].classList.add("active");
+    slides[cur].querySelector("img").loading = "eager";
+  };
+  box.querySelector(".fleche-gauche").addEventListener("click", () => show(cur - 1));
+  box.querySelector(".fleche-droite").addEventListener("click", () => show(cur + 1));
+  // défilement automatique toutes les 4 secondes, en pause au survol ou au clavier
+  if (reduceMotion.matches) return;
+  setInterval(() => { if (!paused && !document.hidden) show(cur + 1); }, 4000);
+  box.addEventListener("mouseenter", () => (paused = true));
+  box.addEventListener("mouseleave", () => (paused = false));
+  box.addEventListener("focusin", () => (paused = true));
+  box.addEventListener("focusout", () => (paused = false));
+})();
+
 /* ===== Barre : couleur du bloc courant, progression, compteur ===== */
 const zones = [...document.querySelectorAll(".zone")];
 const figs = [...document.querySelectorAll(".fig")];
