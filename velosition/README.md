@@ -119,7 +119,7 @@ Tout est en tête de `css/style.css` :
 - `--ds` : taille des gribouillis ; `--gm` : espaces verticaux du parcours (tous deux réduits sur mobile) ;
 - `--zoom` : grossissement du zoom (2,4 par défaut).
 
-Les blocs du parcours (rose, lilas, ciel, cobalt) se choisissent dans `data/layout.json` par leur nom (`"color": "lilac"`) ; `"dark": true` passe le texte en clair. Le hero (rose flyer), « Rétrospective » (blanc), la bande « Voir le catalogue » (dégradé ciel) et les remerciements (marine) sont fixes. Les vidéos du parcours se lisent seules, sans son, quand elles passent à l'écran. Le haut de la page reprend la mise en page du flyer : photos du carrousel dans `images/expo/` (WebP, 1000 et 1600 px), textes dans `js/i18n.js`.
+Les blocs du parcours (rose, lilas, ciel, cobalt) se choisissent dans `data/layout.json` par leur nom (`"color": "lilac"`) ; `"dark": true` passe le texte en clair. Le hero (rose flyer), « Rétrospective » (blanc), la bande « Voir le catalogue » (bleu ciel uni) et les remerciements (marine) sont fixes. Les vidéos du parcours se lisent seules, sans son, quand elles passent à l'écran. Le haut de la page reprend la mise en page du flyer : photos du carrousel dans `images/expo/` (WebP, 1000 et 1600 px), textes dans `js/i18n.js`.
 
 Contraste vérifié (WCAG AA) : texte marine sur rose flyer 6,5:1, blush 13,9:1, rose 10,8:1, lilas 10,9:1, ciel 8,6:1 ; texte ivoire sur cobalt 8,2:1 et sur marine 15,4:1. Si vous changez une couleur, vérifiez-la, par exemple sur <https://webaim.org/resources/contrastchecker/>.
 

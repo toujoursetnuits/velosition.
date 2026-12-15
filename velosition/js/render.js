@@ -113,7 +113,8 @@ export function blockHTML(block, data, { lang, first = false, editable = false, 
   const seed = block.type === "quote" ? 1000 + block.id : block.ids[0] * 31 + block.ids.length;
   // autocollant sur le coin haut gauche, ou haut droit si un cartel occupe le haut à gauche
   const corner = block.captions?.[0] === "t" ? "tr" : "tl";
-  const dd = editable ? "" : blockDoodles(seed, block.gap, { stickers: block.type !== "quote", corner });
+  // pas de gribouillis sur le tout premier bloc : il suit directement la bande « Voir le catalogue »
+  const dd = editable || index === 0 ? "" : blockDoodles(seed, block.gap, { stickers: block.type !== "quote", corner });
   const attrs = `class="blk${block.type === "quote" ? " q" : ""}" style="${style}" data-b="${index}"`;
 
   if (block.type === "quote") {
@@ -148,7 +149,7 @@ export function renderRoute(container, data, { lang, editable = false }) {
   data = { ...data, nums: new Map(routeOrder(data.layout).map((id, i) => [id, i + 1])) };
   container.innerHTML = data.layout.zones.map((zone, z) => {
     const blocks = zone.blocks.map(b => blockHTML(b, data, { lang, editable, first: index === 0, index: index++ })).join("");
-    return `<section class="zone e${zone.dark ? " dark" : ""}" data-zone="${zone.color}" data-z="${z}" style="--zb:var(--c-${zone.color});--edge:${edge(z + 3)}">
+    return `<section class="zone${z ? " e" : ""}${zone.dark ? " dark" : ""}" data-zone="${zone.color}" data-z="${z}" style="--zb:var(--c-${zone.color});--edge:${edge(z + 3)}">
       <div class="wrap">${blocks}</div>
     </section>`;
   }).join("");
